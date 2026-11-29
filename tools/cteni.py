@@ -72,26 +72,27 @@ _KRESTNI = {
     "frantiska": "francisca franziska", "klara": "clara", "judita": "judith", "kristina": "christina",
 }
 KRESTNI = {_tvar(v): _tvar(k) for k, vs in _KRESTNI.items() for v in vs.split()}
+# Mužská a ženská křestní jména (české tvary a jejich latinské a německé obdoby); ženské české jméno končí na -a
+# nebo -e.
+MUZSKA = {k for k in KRESTNI.values() if not k.endswith(("a", "e"))}
+MUZSKA |= {v for v, k in KRESTNI.items() if k in MUZSKA}
+ZENSKA = {k for k in KRESTNI.values() if k.endswith(("a", "e"))}
+ZENSKA |= {v for v, k in KRESTNI.items() if k in ZENSKA}
 
 
-def _bez_koncovky(t):
-    """Bez ženské přípony a pádové koncovky (Langová, Langovi → lani; Anny → ann)."""
-    for konc in ("ova", "ovi", "em", "ou", "a", "e", "i", "o", "u"):
-        if t.endswith(konc) and len(t) - len(konc) >= 3:
-            return t[: -len(konc)]
-    return t
-
-
-def jmena(osoby):
-    """Jména ve sloupci osoby (slova s velkým písmenem, mimo hranaté závorky) v podobě k porovnání."""
-    out = set()
-    for slovo in re.findall(r"[^\W\d_]+", re.sub(r"\[[^\]]*\]", " ", osoby)):
-        if len(slovo) < 2 or not slovo[0].isupper():
+def muzske_jmeno(text):
+    """Mužské křestní jméno v textu (Jan, Franciscus, Wenzel), před kterým není ženské; jinak prázdné („Veronika
+    Štefan“ je žena s příjmením v mužském tvaru). Zkratky („Frant.“) nepozná. Doplněk v hranatých závorkách uvnitř
+    slova se připojí (Johan[na] → Johanna), jinak se text v závorkách a v uvozovkách („doslova …“) přeskočí."""
+    text = re.sub(r"(?<=[^\W\d_])\[([^\W\d_]+)\]", r"\1", text)
+    for slovo in re.findall(r"[^\W\d_]+", re.sub(r"\[[^\]]*\]|\([^)]*(?:\)|$)|„[^“]*(?:“|$)", " ", text)):
+        if not slovo[0].isupper():
             continue
-        t = _tvar(slovo)
-        t = KRESTNI.get(t) or KRESTNI.get(_bez_koncovky(t)) or t
-        out.add(_bez_koncovky(t)[:5])
-    return out
+        if _tvar(slovo) in ZENSKA:
+            return ""
+        if _tvar(slovo) in MUZSKA:
+            return slovo
+    return ""
 
 
 def stav(cteni):

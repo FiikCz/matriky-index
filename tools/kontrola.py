@@ -23,7 +23,7 @@ import yaml
 
 # Kontrola běží s -I (nástroje z main na datech pull requestu); sdílené funkce bere ze své vlastní složky.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from cteni import MODEL_EFFORT, PRODUKT, ctenar, kdo_cetl, lide_v_cetl  # noqa: E402
+from cteni import MODEL_EFFORT, PRODUKT, ctenar, kdo_cetl, lide_v_cetl, muzske_jmeno  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 KNIHY = ROOT / "knihy"
@@ -91,6 +91,7 @@ POSOUDIT = {
     "vyklad-v-osobach": "osoby nebo ostatni obsahují slovo výkladu (příbuzenství, ztotožnění)",
     "nizka-jistota": "velký podíl zápisů s nízkou jistotou",
     "slaby-model": "starý zápis čtený slabším modelem nebo s nízkým effortem",
+    "baba-muz": "porodní bába s mužským křestním jménem",
 }
 VELKY_PR = 150
 NIZKA_JISTOTA_PODIL = 0.3
@@ -102,6 +103,12 @@ VYKLAD_SLOVA = re.compile(r"\b(sestr(?:a|y|u|o|ou|ám|ách|ami)|sester|sestř(?:
                           r"neteř\w*|synov[ec]\w*|sestřenic\w*|bratran\w*|totožn\w*|ztotožn\w*|před(?:ek|k\w+)|"
                           r"praděd\w*|prabab\w*|prapra\w*|rodokmen\w*|pravděpodobně|nejspíš|tentýž|tatáž|náš|naše\w*|"
                           r"můj|moje\w*)\b", re.I)
+# Porodní bába je vždy žena. Matrika ji ale často píše v mužském tvaru („(zk.) Kohout Frant.“, „Anna Havlíček“) a
+# mužské křestní jméno v zápisu pak bývá chybné čtení (František Kohout místo Františka Kohoutová). Bere se jen text
+# za slovem bába / obstetrix / Hebamme do konce pole (čárka, středník, |, /, další [rubrika]) nebo do slova, za kterým
+# následuje manžel báby či jiná osoba (žena Jana…, Eheweib des…, křtil…, otec…).
+BABA = re.compile(r"\b(?:bába|obstetrix|hebamme)\b[\]:\s]*(.*?)(?=[;,|/]|\s\[|\b(?:žena|manželka|vdova|po|des|nach|dem|"
+                  r"eheweib|weib|witwe|uxor|vidua|křtil|bapt\w*|otec|vater|vatter)\b|$)", re.I)
 # Před rokem 1800 čte slabší model nebo nízký effort staré písmo citelně hůř.
 SLABY_MODEL = re.compile(r"haiku|/(none|minimal|low)\b", re.I)
 STARY_ZAPIS = 1800
@@ -529,6 +536,11 @@ def posouzeni_pr(zaklad, zmeny, pridane, h):
             h.posud("duplicita", kde, f"zápis {snimek} {datum} {typ} se stejnými osobami od téhož čtenáře už v knize je")
         if m := VYKLAD_SLOVA.search(f"{osoby} {ostatni}"):
             h.posud("vyklad-v-osobach", kde, f"„{m[0]}“ – je to v zápisu, nebo výklad?")
+        for m in BABA.finditer(f"{osoby}; {ostatni}"):
+            if jmeno := muzske_jmeno(m[1]):
+                h.posud("baba-muz", kde, f"bába „{m[1].strip()}“ – „{jmeno}“ je mužské jméno, bába je žena "
+                                         f"(„Kohout Frant.“ = Františka Kohoutová)")
+                break
         if SLABY_MODEL.search(cetl) and roky_zapisu and min(roky_zapisu) < STARY_ZAPIS:
             h.posud("slaby-model", kde, f"zápis z roku {min(roky_zapisu)} četl {cetl}")
         nizka += jistota.startswith("nízká")
