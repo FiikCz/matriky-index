@@ -109,6 +109,11 @@ VYKLAD_SLOVA = re.compile(r"\b(sestr(?:a|y|u|o|ou|ám|ách|ami)|sester|sestř(?:
 # následuje manžel báby či jiná osoba (žena Jana…, Eheweib des…, křtil…, otec…).
 BABA = re.compile(r"\b(?:bába|obstetrix|hebamme)\b[\]:\s]*(.*?)(?=[;,|/]|\s\[|\b(?:žena|manželka|vdova|po|des|nach|dem|"
                   r"eheweib|weib|witwe|uxor|vidua|křtil|bapt\w*|otec|vater|vatter)\b|$)", re.I)
+# Společná rubrika křtitele a báby („křtitel, bába: Ondřej Budík, farář; Anna Kovalová“, „Kněz, porodní bába“, „Name
+# des taufenden Priesters samt Hebamme“): napřed stojí kněz, bába až za středníkem. Kněz se před hledáním báby vypustí.
+KNEZ_BABA = re.compile(r"\b(?:křtitel\w*|kněz\w*|priester\w*)\b[^;|\[\]]{0,25}?\b(?:bába|hebamme)\b[^;|]*;?", re.I)
+# „Heb. Heinrich“ = bába zapsaná jen příjmením po zkratce Hebamme; samotné příjmení se nehlásí.
+BABA_JEN_PRIJMENI = re.compile(r"\s*Heb\.\s*[^\W\d_]+[\s–-]*", re.I)
 # Před rokem 1800 čte slabší model nebo nízký effort staré písmo citelně hůř.
 SLABY_MODEL = re.compile(r"haiku|/(none|minimal|low)\b", re.I)
 STARY_ZAPIS = 1800
@@ -536,7 +541,9 @@ def posouzeni_pr(zaklad, zmeny, pridane, h):
             h.posud("duplicita", kde, f"zápis {snimek} {datum} {typ} se stejnými osobami od téhož čtenáře už v knize je")
         if m := VYKLAD_SLOVA.search(f"{osoby} {ostatni}"):
             h.posud("vyklad-v-osobach", kde, f"„{m[0]}“ – je to v zápisu, nebo výklad?")
-        for m in BABA.finditer(f"{osoby}; {ostatni}"):
+        for m in BABA.finditer(KNEZ_BABA.sub("bába:", f"{osoby}; {ostatni}")):
+            if BABA_JEN_PRIJMENI.fullmatch(m[1]):
+                continue
             if jmeno := muzske_jmeno(m[1]):
                 h.posud("baba-muz", kde, f"bába „{m[1].strip()}“ – „{jmeno}“ je mužské jméno, bába je žena "
                                          f"(„Kohout Frant.“ = Františka Kohoutová)")
