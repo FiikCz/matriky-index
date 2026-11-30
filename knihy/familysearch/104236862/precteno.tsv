@@ -1,6 +1,6 @@
 snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 50L	1775	S	Mistřín 7	držitel 1775: Václav Křibek (?) (půlláník); držitel v katastru: týž	pořadí 1; číslo katastru 1; plný popis půllánu: role v 10 tratích 57 měr, ovocný a zelný sad 1 m., nově vzdělané 1 m., 2 fůry, kontribuce 21 zl, úrok sv. Václav 1 zl 42 kr, 4 slepice, 12 vajec	střední	docek + claude-opus-5-5/medium 2026-11-04	
-50L	1775	S	Mistřín 8	držitel 1775: Anna Zvarušková (?) (půlláník); držitel v katastru: Josef Lehol (?)	pořadí 2; číslo katastru 2; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
+50L	1775	S	Mistřín 8	držitel 1775: Anna Zvarušková (?) (půlláník); držitel v katastru: Josef Lehol (?)	pořadí 2; číslo katastru 2	střední	docek + claude-opus-5-5/medium 2026-11-04	
 50R	1775	S	Mistřín 9	držitel 1775: Jan Dvořák (?) (půlláník); držitel v katastru: týž	pořadí 3; číslo katastru 3	střední	docek + claude-opus-5-5/medium 2026-11-04	
 50R	1775	S	Mistřín 10	držitel 1775: Pavel Vogel (?) (půlláník); držitel v katastru: Matiáš Ledvinka (?)	pořadí 4; číslo katastru 4	střední	docek + claude-opus-5-5/medium 2026-11-04	
 50R	1775	S	Mistřín 12	držitel 1775: Jiří Sedláček (půlláník); držitel v katastru: Josef Sedláček	pořadí 5; číslo katastru 5	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
@@ -57,65 +57,65 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 54R	1775	S	Mistřín 46	držitel 1775: Martin Vašulka (pův. čteno Mašulka) (nový domkář (není v katastru))	pořadí 1	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 54R	1775	S	Mistřín 36	držitel 1775: Rosina Šindlerka (?) (nový domkář)	pořadí 2	střední	docek + claude-opus-5-5/medium 2026-11-04	
 57L	1775	S	Svatobořice	držitel 1775: Anton Marek (?) (půlláník); držitel v katastru: Jan Mrázek (?)	pořadí 1/42; číslo katastru 1; plný popis povinností: role ve 3 tratích 48 měr, ovocný a zelný sad 3 měr., víno/ úrok sv. Václav 1 zl 11 kr, 3 slepice, 24 vajec, kontribuce 19 zl 12 kr	střední	docek + claude-opus-5-5/medium 2026-11-04	
-57L	1775	S	Svatobořice	držitel 1775: Jan Bím (?) (půlláník); držitel v katastru: Matiáš Frolec (?)	pořadí 2/43; číslo katastru 6; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-57R	1775	S	Svatobořice	držitel 1775: vdova Plevková (Wittib Plevkin) (půlláník); držitel v katastru: Pavel Plevka	pořadí 3/44; číslo katastru 12; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-57R	1775	S	Svatobořice	držitel 1775: Pavel Mišalec (?) (půlláník); držitel v katastru: Pavel Mastihuba	pořadí 4/45; číslo katastru 13; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-57R	1775	S	Svatobořice	držitel 1775: Tomáš Hrubošek (?) (půlláník); držitel v katastru: Jan Lotoch (?)	pořadí 5/47; číslo katastru 14; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-57R	1775	S	Svatobořice	držitel 1775: Tomáš Domanský a Martin Hrubošek (?) (půlláník); držitel v katastru: František Nimec (?)	pořadí 6/48; číslo katastru 15; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
+57L	1775	S	Svatobořice	držitel 1775: Jan Bím (?) (půlláník); držitel v katastru: Matiáš Frolec (?)	pořadí 2/43; číslo katastru 6	střední	docek + claude-opus-5-5/medium 2026-11-04	
+57R	1775	S	Svatobořice	držitel 1775: vdova Plevková (Wittib Plevkin) (půlláník); držitel v katastru: Pavel Plevka	pořadí 3/44; číslo katastru 12	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+57R	1775	S	Svatobořice	držitel 1775: Pavel Mišalec (?) (půlláník); držitel v katastru: Pavel Mastihuba	pořadí 4/45; číslo katastru 13	střední	docek + claude-opus-5-5/medium 2026-11-04	
+57R	1775	S	Svatobořice	držitel 1775: Tomáš Hrubošek (?) (půlláník); držitel v katastru: Jan Lotoch (?)	pořadí 5/47; číslo katastru 14	střední	docek + claude-opus-5-5/medium 2026-11-04	
+57R	1775	S	Svatobořice	držitel 1775: Tomáš Domanský a Martin Hrubošek (?) (půlláník); držitel v katastru: František Nimec (?)	pořadí 6/48; číslo katastru 15	střední	docek + claude-opus-5-5/medium 2026-11-04	
 57R	1775	S	Svatobořice	držitel 1775: Jan Diska (?) (půlláník)	pořadí 7/55	střední	docek + claude-opus-5-5/medium 2026-11-04	
-57R	1775	S	Svatobořice	držitel 1775: Pavel Brandis (půlláník); držitel v katastru: Martin Zubal (?)	pořadí ?/56; číslo katastru 16; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-57R	1775	S	Svatobořice	držitel 1775: František Klimeš (půlláník); držitel v katastru: František Kazita (?)	pořadí 8/57; číslo katastru 17; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-57R	1775	S	Svatobořice	držitel 1775: Václav Vrubel (?) (půlláník); držitel v katastru: Josef Hrnčíř (?)	pořadí 9/57; číslo katastru 18; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-57R	1775	S	Svatobořice	držitel 1775: Jan Mareček (?) (půlláník); držitel v katastru: Jan Banovský (?)	pořadí 10/60; číslo katastru 19; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58L	1775	S	Svatobořice	držitel 1775: Jan Košťálek (?) (půlláník); držitel v katastru: Pavel Armošík (?)	pořadí 11/63; číslo katastru 20; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58L	1775	S	Svatobořice	držitel 1775: Cyril Vodzák (?) (půlláník); držitel v katastru: František Novotný	pořadí 12/64; číslo katastru 21; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58L	1775	S	Svatobořice	držitel 1775: Ondřej Inger (půlláník); držitel v katastru: Jan Čarvat (?)	pořadí 13/65; číslo katastru 22; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-58L	1775	S	Svatobořice	držitel 1775: Jan Marada (půlláník); držitel v katastru: František Latta (?)	pořadí 14/66; číslo katastru 23; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-58L	1775	S	Svatobořice	držitel 1775: Josef Franek (?) (půlláník); držitel v katastru: František Zubal (?)	pořadí 15/68; číslo katastru 24; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58L	1775	S	Svatobořice	držitel 1775: Pavel Kamišík (?) (půlláník); držitel v katastru: Martin Lotoch (?)	pořadí 16/69; číslo katastru 25; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58L	1775	S	Svatobořice	držitel 1775: Josef Linhart (?) (půlláník); držitel v katastru: Václav Dvořák (?)	pořadí 17/70; číslo katastru 26; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58L	1775	S	Svatobořice	držitel 1775: Pavel Neduchal (půlláník); držitel v katastru: František Dvořák (?)	pořadí 18/76; číslo katastru 27; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-58L	1775	S	Svatobořice	držitel 1775: František Vlčevčík (?) (půlláník); držitel v katastru: Jan Münster (?)	pořadí 19/80; číslo katastru 28; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58R	1775	S	Svatobořice	držitel 1775: František Komžal (?) (půlláník); držitel v katastru: Johann Holinka (?)	pořadí 20/81; číslo katastru 29; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58R	1775	S	Svatobořice	držitel 1775: Jan Kralik (půlláník); držitel v katastru: Pavel Neduchal	pořadí 21/17; číslo katastru 30; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-58R	1775	S	Svatobořice	držitel 1775: Anton Holenc (?) (půlláník); držitel v katastru: Matěj Linhart (?)	pořadí 22/19; číslo katastru 31; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58R	1775	S	Svatobořice	držitel 1775: Ondřej Lišťák (?) (půlláník); držitel v katastru: Jan Lippert (?)	pořadí 23/35; číslo katastru 41; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-58R	1775	S	Svatobořice	držitel 1775: Pavel Pekárek (půlláník); držitel v katastru: Martin Uherek (?)	pořadí 24/36; číslo katastru 42; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+57R	1775	S	Svatobořice	držitel 1775: Pavel Brandis (půlláník); držitel v katastru: Martin Zubal (?)	pořadí ?/56; číslo katastru 16	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+57R	1775	S	Svatobořice	držitel 1775: František Klimeš (půlláník); držitel v katastru: František Kazita (?)	pořadí 8/57; číslo katastru 17	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+57R	1775	S	Svatobořice	držitel 1775: Václav Vrubel (?) (půlláník); držitel v katastru: Josef Hrnčíř (?)	pořadí 9/57; číslo katastru 18	střední	docek + claude-opus-5-5/medium 2026-11-04	
+57R	1775	S	Svatobořice	držitel 1775: Jan Mareček (?) (půlláník); držitel v katastru: Jan Banovský (?)	pořadí 10/60; číslo katastru 19	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58L	1775	S	Svatobořice	držitel 1775: Jan Košťálek (?) (půlláník); držitel v katastru: Pavel Armošík (?)	pořadí 11/63; číslo katastru 20	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58L	1775	S	Svatobořice	držitel 1775: Cyril Vodzák (?) (půlláník); držitel v katastru: František Novotný	pořadí 12/64; číslo katastru 21	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58L	1775	S	Svatobořice	držitel 1775: Ondřej Inger (půlláník); držitel v katastru: Jan Čarvat (?)	pořadí 13/65; číslo katastru 22	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+58L	1775	S	Svatobořice	držitel 1775: Jan Marada (půlláník); držitel v katastru: František Latta (?)	pořadí 14/66; číslo katastru 23	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+58L	1775	S	Svatobořice	držitel 1775: Josef Franek (?) (půlláník); držitel v katastru: František Zubal (?)	pořadí 15/68; číslo katastru 24	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58L	1775	S	Svatobořice	držitel 1775: Pavel Kamišík (?) (půlláník); držitel v katastru: Martin Lotoch (?)	pořadí 16/69; číslo katastru 25	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58L	1775	S	Svatobořice	držitel 1775: Josef Linhart (?) (půlláník); držitel v katastru: Václav Dvořák (?)	pořadí 17/70; číslo katastru 26	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58L	1775	S	Svatobořice	držitel 1775: Pavel Neduchal (půlláník); držitel v katastru: František Dvořák (?)	pořadí 18/76; číslo katastru 27	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+58L	1775	S	Svatobořice	držitel 1775: František Vlčevčík (?) (půlláník); držitel v katastru: Jan Münster (?)	pořadí 19/80; číslo katastru 28	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58R	1775	S	Svatobořice	držitel 1775: František Komžal (?) (půlláník); držitel v katastru: Johann Holinka (?)	pořadí 20/81; číslo katastru 29	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58R	1775	S	Svatobořice	držitel 1775: Jan Kralik (půlláník); držitel v katastru: Pavel Neduchal	pořadí 21/17; číslo katastru 30	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+58R	1775	S	Svatobořice	držitel 1775: Anton Holenc (?) (půlláník); držitel v katastru: Matěj Linhart (?)	pořadí 22/19; číslo katastru 31	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58R	1775	S	Svatobořice	držitel 1775: Ondřej Lišťák (?) (půlláník); držitel v katastru: Jan Lippert (?)	pořadí 23/35; číslo katastru 41	střední	docek + claude-opus-5-5/medium 2026-11-04	
+58R	1775	S	Svatobořice	držitel 1775: Pavel Pekárek (půlláník); držitel v katastru: Martin Uherek (?)	pořadí 24/36; číslo katastru 42	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 58R	1775	S	Svatobořice	držitel 1775: Jakub Liborčan (?) (čtvrtláník); držitel v katastru: (stejné jméno?)	pořadí 1/67; číslo katastru 2; plný popis čtvrtlánu: role ve 3 tratích 24 měr, ovocný sad 3, nově vzdělané role 5 měr	střední	docek + claude-opus-5-5/medium 2026-11-04	
 59L	1775	S	Svatobořice	držitel 1775: Jakub Liborčan (?) (čtvrtláník)	pořadí 1/67 (pokr.); číslo katastru 2; pokr. popisu: dobytčí pastva jako jiní, ½ fůry, kontribuce 9 zl 30 kr, úrok sv. Václav 35½ kr, 1½ slepice, 12 vajec	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59L	1775	S	Svatobořice	držitel 1775: Josef Macek (?) (čtvrtláník); držitel v katastru: (stejné jméno?)	pořadí 2/71; číslo katastru 3; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59L	1775	S	Svatobořice	držitel 1775: Matouš Domanský (čtvrtláník); držitel v katastru: František Moltšík (?)	pořadí 3/73; číslo katastru 5; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-59L	1775	S	Svatobořice	držitel 1775: vdova Kubelčíková (?) (čtvrtláník); držitel v katastru: Matiáš Frolec (?)	pořadí 4/74; číslo katastru 6; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59L	1775	S	Svatobořice	držitel 1775: Martin Ašbat (?) (čtvrtláník); držitel v katastru: Martin Hlavač (?)	pořadí 5/75; číslo katastru 7; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59L	1775	S	Svatobořice	držitel 1775: Karel Lurda (?) (čtvrtláník); držitel v katastru: (stejné jméno?)	pořadí 6/74; číslo katastru 8; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59L	1775	S	Svatobořice	držitel 1775: Václav Vrtal (?) (čtvrtláník); držitel v katastru: Jan Mikšíček (?)	pořadí 7/15; číslo katastru 9; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59R	1775	S	Svatobořice	držitel 1775: František Dvořák (?) (čtvrtláník); držitel v katastru: Matiáš Linhart (?)	pořadí 8/16; číslo katastru 10; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59R	1775	S	Svatobořice	držitel 1775: Matouš Tomian (?) (čtvrtláník); držitel v katastru: Jan Šohaj	pořadí 9/18; číslo katastru 11; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59R	1775	S	Svatobořice	držitel 1775: vdova Linhartová (?) (čtvrtláník); držitel v katastru: František Klimeš (?)	pořadí 10/20; číslo katastru 32; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59R	1775	S	Svatobořice	držitel 1775: Jan Gabrišek (?) (čtvrtláník); držitel v katastru: Jan Košťálek (?)	pořadí 11/21; číslo katastru 33; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59R	1775	S	Svatobořice	držitel 1775: vdova Vlčevčíková (?) (čtvrtláník); držitel v katastru: Martin Šebr (?)	pořadí 12/22; číslo katastru 34; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59R	1775	S	Svatobořice	držitel 1775: Martin Domanský (čtvrtláník); držitel v katastru: Martin Hrubošek (?)	pořadí 13/23; číslo katastru 35; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-59R	1775	S	Svatobořice	držitel 1775: Václav Macek (?) (čtvrtláník); držitel v katastru: Matiáš Moravec (?)	pořadí 14/27; číslo katastru 38; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-59R	1775	S	Svatobořice	držitel 1775: František Domanský (čtvrtláník); držitel v katastru: Jan Drošták (?)	pořadí 15/28; číslo katastru 37; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-59R	1775	S	Svatobořice	držitel 1775: Jan Košťálek (?) (čtvrtláník); držitel v katastru: vdova Mikšíčková (?)	pořadí 16/29; číslo katastru 40; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60L	1775	S	Svatobořice	držitel 1775: Matiáš Linhart (?) (čtvrtláník); držitel v katastru: Václav Košťálek (?)	pořadí 17/30; číslo katastru 43; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60L	1775	S	Svatobořice	držitel 1775: Pavel Strobák (?) (čtvrtláník); držitel v katastru: Martin Diska (?)	pořadí 18/31; číslo katastru 44; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60L	1775	S	Svatobořice	držitel 1775: František Maděra (čtvrtláník); držitel v katastru: Martin Patočka (?)	pořadí 19/34; číslo katastru 45; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-60L	1775	S	Svatobořice	držitel 1775: Pavel Neduchal (čtvrtláník); držitel v katastru: František Šebr (?)	pořadí 20/37; číslo katastru 46; jako předchozí (druhý grunt Pavla Neduchala?)	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-60L	1775	S	Svatobořice	držitel 1775: Karel Vodzák (?) (čtvrtláník); držitel v katastru: Václav Fabián (?)	pořadí 21/38; číslo katastru 47; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60L	1775	S	Svatobořice	držitel 1775: vdova Lišťačková (?) (čtvrtláník); držitel v katastru: Václav Wrgošík (?)	pořadí 22/39; číslo katastru 48; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60L	1775	S	Svatobořice	držitel 1775: František Brandis (čtvrtláník); držitel v katastru: Jiří Domanský	pořadí 23/40; číslo katastru 49; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+59L	1775	S	Svatobořice	držitel 1775: Josef Macek (?) (čtvrtláník); držitel v katastru: (stejné jméno?)	pořadí 2/71; číslo katastru 3	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59L	1775	S	Svatobořice	držitel 1775: Matouš Domanský (čtvrtláník); držitel v katastru: František Moltšík (?)	pořadí 3/73; číslo katastru 5	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+59L	1775	S	Svatobořice	držitel 1775: vdova Kubelčíková (?) (čtvrtláník); držitel v katastru: Matiáš Frolec (?)	pořadí 4/74; číslo katastru 6	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59L	1775	S	Svatobořice	držitel 1775: Martin Ašbat (?) (čtvrtláník); držitel v katastru: Martin Hlavač (?)	pořadí 5/75; číslo katastru 7	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59L	1775	S	Svatobořice	držitel 1775: Karel Lurda (?) (čtvrtláník); držitel v katastru: (stejné jméno?)	pořadí 6/74; číslo katastru 8	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59L	1775	S	Svatobořice	držitel 1775: Václav Vrtal (?) (čtvrtláník); držitel v katastru: Jan Mikšíček (?)	pořadí 7/15; číslo katastru 9	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59R	1775	S	Svatobořice	držitel 1775: František Dvořák (?) (čtvrtláník); držitel v katastru: Matiáš Linhart (?)	pořadí 8/16; číslo katastru 10	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59R	1775	S	Svatobořice	držitel 1775: Matouš Tomian (?) (čtvrtláník); držitel v katastru: Jan Šohaj	pořadí 9/18; číslo katastru 11	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59R	1775	S	Svatobořice	držitel 1775: vdova Linhartová (?) (čtvrtláník); držitel v katastru: František Klimeš (?)	pořadí 10/20; číslo katastru 32	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59R	1775	S	Svatobořice	držitel 1775: Jan Gabrišek (?) (čtvrtláník); držitel v katastru: Jan Košťálek (?)	pořadí 11/21; číslo katastru 33	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59R	1775	S	Svatobořice	držitel 1775: vdova Vlčevčíková (?) (čtvrtláník); držitel v katastru: Martin Šebr (?)	pořadí 12/22; číslo katastru 34	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59R	1775	S	Svatobořice	držitel 1775: Martin Domanský (čtvrtláník); držitel v katastru: Martin Hrubošek (?)	pořadí 13/23; číslo katastru 35	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+59R	1775	S	Svatobořice	držitel 1775: Václav Macek (?) (čtvrtláník); držitel v katastru: Matiáš Moravec (?)	pořadí 14/27; číslo katastru 38	střední	docek + claude-opus-5-5/medium 2026-11-04	
+59R	1775	S	Svatobořice	držitel 1775: František Domanský (čtvrtláník); držitel v katastru: Jan Drošták (?)	pořadí 15/28; číslo katastru 37	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+59R	1775	S	Svatobořice	držitel 1775: Jan Košťálek (?) (čtvrtláník); držitel v katastru: vdova Mikšíčková (?)	pořadí 16/29; číslo katastru 40	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60L	1775	S	Svatobořice	držitel 1775: Matiáš Linhart (?) (čtvrtláník); držitel v katastru: Václav Košťálek (?)	pořadí 17/30; číslo katastru 43	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60L	1775	S	Svatobořice	držitel 1775: Pavel Strobák (?) (čtvrtláník); držitel v katastru: Martin Diska (?)	pořadí 18/31; číslo katastru 44	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60L	1775	S	Svatobořice	držitel 1775: František Maděra (čtvrtláník); držitel v katastru: Martin Patočka (?)	pořadí 19/34; číslo katastru 45	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+60L	1775	S	Svatobořice	držitel 1775: Pavel Neduchal (čtvrtláník); držitel v katastru: František Šebr (?)	pořadí 20/37; číslo katastru 46	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+60L	1775	S	Svatobořice	držitel 1775: Karel Vodzák (?) (čtvrtláník); držitel v katastru: Václav Fabián (?)	pořadí 21/38; číslo katastru 47	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60L	1775	S	Svatobořice	držitel 1775: vdova Lišťačková (?) (čtvrtláník); držitel v katastru: Václav Wrgošík (?)	pořadí 22/39; číslo katastru 48	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60L	1775	S	Svatobořice	držitel 1775: František Brandis (čtvrtláník); držitel v katastru: Jiří Domanský	pořadí 23/40; číslo katastru 49	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 60L	1775	S	Svatobořice	držitel 1775: Anton Vilč (?) (domkář bez polí na poddanském gruntu); držitel v katastru: Ondra Vilč (?)	pořadí 1/2; číslo katastru 1; plný popis: kontribuce 1 kr, úrok sv. Václav 30 kr	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60R	1775	S	Svatobořice	držitel 1775: Jan Němečanský (?) (domkář); držitel v katastru: Martin Koprácký (?)	pořadí 2/49; číslo katastru 2; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60R	1775	S	Svatobořice	držitel 1775: Jiří Kříž (?) (domkář); držitel v katastru: Václav Koprácký (?)	pořadí 3/50; číslo katastru 3; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60R	1775	S	Svatobořice	držitel 1775: Jan Vrtal (?) (domkář); držitel v katastru: Jiří Kuchlang (?)	pořadí 4/51; číslo katastru 4; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60R	1775	S	Svatobořice	držitel 1775: Matouš Vlčevčík (?) (domkář); držitel v katastru: Matiáš Domanský	pořadí 5/62; číslo katastru 5; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60R	1775	S	Svatobořice	držitel 1775: František Bereš (?) (domkář); držitel v katastru: Jakub Šťok (?)	pořadí 6/77; číslo katastru 6; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60R	1775	S	Svatobořice	držitel 1775: Jan Foltýnek (?) (domkář); držitel v katastru: Martin Domanský	pořadí 7/78; číslo katastru 7; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-60R	1775	S	Svatobořice	držitel 1775: Václav Merhšík (?) (domkář); držitel v katastru: Matěj Brandis	pořadí 8/6; číslo katastru 8; jako předchozí	střední	docek + claude-opus-5-5/medium 2026-11-04	
-61L	1775	S	Svatobořice	držitel 1775: Josef Kralík (domkář); držitel v katastru: Pavel Vrtmužný (?)	pořadí 9/7; číslo katastru 9; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-61L	1775	S	Svatobořice	držitel 1775: Jiří Domanský (domkář); držitel v katastru: František Maděra	pořadí 10/8; číslo katastru 10; jako předchozí	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-61L	1775	S	Svatobořice	držitel 1775: Karel Damašek (?) (nový domkář (není v katastru))	pořadí 1/9; platí jako předchozí, v katastru nezapsán	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60R	1775	S	Svatobořice	držitel 1775: Jan Němečanský (?) (domkář); držitel v katastru: Martin Koprácký (?)	pořadí 2/49; číslo katastru 2	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60R	1775	S	Svatobořice	držitel 1775: Jiří Kříž (?) (domkář); držitel v katastru: Václav Koprácký (?)	pořadí 3/50; číslo katastru 3	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60R	1775	S	Svatobořice	držitel 1775: Jan Vrtal (?) (domkář); držitel v katastru: Jiří Kuchlang (?)	pořadí 4/51; číslo katastru 4	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60R	1775	S	Svatobořice	držitel 1775: Matouš Vlčevčík (?) (domkář); držitel v katastru: Matiáš Domanský	pořadí 5/62; číslo katastru 5	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60R	1775	S	Svatobořice	držitel 1775: František Bereš (?) (domkář); držitel v katastru: Jakub Šťok (?)	pořadí 6/77; číslo katastru 6	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60R	1775	S	Svatobořice	držitel 1775: Jan Foltýnek (?) (domkář); držitel v katastru: Martin Domanský	pořadí 7/78; číslo katastru 7	střední	docek + claude-opus-5-5/medium 2026-11-04	
+60R	1775	S	Svatobořice	držitel 1775: Václav Merhšík (?) (domkář); držitel v katastru: Matěj Brandis	pořadí 8/6; číslo katastru 8	střední	docek + claude-opus-5-5/medium 2026-11-04	
+61L	1775	S	Svatobořice	držitel 1775: Josef Kralík (domkář); držitel v katastru: Pavel Vrtmužný (?)	pořadí 9/7; číslo katastru 9	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+61L	1775	S	Svatobořice	držitel 1775: Jiří Domanský (domkář); držitel v katastru: František Maděra	pořadí 10/8; číslo katastru 10	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+61L	1775	S	Svatobořice	držitel 1775: Karel Damašek (?) (nový domkář (není v katastru))	pořadí 1/9	střední	docek + claude-opus-5-5/medium 2026-11-04	
 61L	1775	S	Svatobořice	držitel 1775: Jan Franek (?) (nový domkář)	pořadí 2/10	střední	docek + claude-opus-5-5/medium 2026-11-04	
 61L	1775	S	Svatobořice	držitel 1775: Jakub Domanský (nový domkář)	pořadí 3/11	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 61L	1775	S	Svatobořice	držitel 1775: Tomáš Kříštek (?) (nový domkář)	pořadí 4/24	střední	docek + claude-opus-5-5/medium 2026-11-04	
@@ -200,12 +200,12 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 60	1775	S	Svatobořice	pořadí / dům: 20 / 37; držitel: Paul Neduchal; v katastru: Nro 46. Frantz Šebr (?); povinnosti: und wie der vorige	datum v zápisu: 1775	střední	docek + claude-opus-5-5/medium 2026-11-04	
 60	1775	S	Svatobořice	pořadí / dům: 23 / 40; držitel: Frantz Brandis; v katastru: Nro 49. Georg Domanský; povinnosti: und wie der vorige	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 52	1775	S	Mistřín	pořadí / dům: 11 / 55; držitel: Frantz Marada; v katastru: Nro 34. derselbe; povinnosti: und wie der vorige	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
-52	1775	S	Mistřín	pořadí / dům: 3 / 24; držitel: Jacob Marada; v katastru: Nro 29. Ondra Neduchal; povinnosti: und wie der erste; následuje 4 / 36: Wittib Waschulkin – Nro 31. Wentzl Brhel	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+52	1775	S	Mistřín	pořadí / dům: 3 / 24; držitel: Jacob Marada; v katastru: Nro 29. Ondra Neduchal; povinnosti: und wie der erste	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 51	1775	S	Mistřín	12 / 25: Paul Marada – In Catastro Nro 12 derselbe, und wie der vorige; 13 / 40: Martin Bručka (?) – Nro 22 Matiaš Hromožanský (?); 14 / 42: Wazlaw Kašan – Nro 14 Jan Marada, und wie der vorige; 15 / 43: Martin Železník – Nro 13 Paul Michalec; 16 / 53: Frantz Marada – Nro 21 Matiaš Marianek (?); 17 / 56: Josef Kašan – Nro 19 Mikula Kašan, und wie der vorige	datum v zápisu: 1775	střední	docek + claude-opus-5-5/medium 2026-11-04	
 50	1775	S	Mistřín	pořadí / dům: 9 / 18; držitel: Martin Pekarek; v katastru: Nro 9. Jacob Kašan; povinnosti: und wie der vorige	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 52	1775	S	Mistřín	pořadí / dům: 10 / 54; držitel: Paul Pekarek; v katastru: Nro 35. Martin Klimčan (?); povinnosti: und wie der vorige	datum v zápisu: 1775	střední	docek + claude-opus-5-5/medium 2026-11-04	
 53	1775	S	Mistřín	pořadí / dům: 4 / 44; držitel: Georg Inger; v katastru: Nro 38. Paul Vrbčík (?); povinnosti: und wie der vorige	datum v zápisu: 1775	střední	docek + claude-opus-5-5/medium 2026-11-04	
-51	1775	S	Mistřín	pořadí / dům: 18 / 58; držitel: Paul Stiasnÿ; v katastru: In Catastro Nro 20. Peter Slezak, und wie der 1te; následuje 19 / 59: Anton Waschulka	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
+51	1775	S	Mistřín	pořadí / dům: 18 / 58; držitel: Paul Stiasnÿ; v katastru: In Catastro Nro 20. Peter Slezak, und wie der 1te	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 50	1775	S	Mistřín	pořadí / dům: 10 / 19; držitel: Paul Klimeš; v katastru: Nro 10. Michael Klimeš; povinnosti: und wie der vorige	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 11	1775	S	Vacenovice	pořadí / dům: 7 / 51; držitel: Paul Grufík; v katastru: Nro 7 ebenso; povinnosti: ut supra	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
 12	1775	S	Vacenovice	pořadí / dům: 17 / 24; držitel: Jann Klimeš; v katastru: Nro 17 ebenso; povinnosti: und wie oben	datum v zápisu: 1775	vysoká	docek + claude-opus-5-5/medium 2026-11-04	
