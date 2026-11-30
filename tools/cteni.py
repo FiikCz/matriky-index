@@ -94,6 +94,29 @@ def jmena(osoby):
     return out
 
 
+# Mužská a ženská křestní jména (české tvary a jejich latinské a německé obdoby); ženské české jméno končí na -a
+# nebo -e.
+MUZSKA = {k for k in KRESTNI.values() if not k.endswith(("a", "e"))}
+MUZSKA |= {v for v, k in KRESTNI.items() if k in MUZSKA}
+ZENSKA = {k for k in KRESTNI.values() if k.endswith(("a", "e"))}
+ZENSKA |= {v for v, k in KRESTNI.items() if k in ZENSKA}
+
+
+def muzske_jmeno(text):
+    """Mužské křestní jméno v textu (Jan, Franciscus, Wenzel), před kterým není ženské; jinak prázdné („Veronika
+    Štefan“ je žena s příjmením v mužském tvaru). Zkratky („Frant.“) nepozná. Doplněk v hranatých závorkách uvnitř
+    slova se připojí (Johan[na] → Johanna), jinak se text v závorkách a v uvozovkách („doslova …“) přeskočí."""
+    text = re.sub(r"(?<=[^\W\d_])\[([^\W\d_]+)\]", r"\1", text)
+    for slovo in re.findall(r"[^\W\d_]+", re.sub(r"\[[^\]]*\]|\([^)]*(?:\)|$)|„[^“]*(?:“|$)", " ", text)):
+        if not slovo[0].isupper():
+            continue
+        if _tvar(slovo) in ZENSKA:
+            return ""
+        if _tvar(slovo) in MUZSKA:
+            return slovo
+    return ""
+
+
 def stav(cteni):
     """Stav zápisu z jeho čtení [(cetl, osoby)]: („shoda“ | „rozpor“ | „“, počet čtenářů)."""
     ctenari = {}
