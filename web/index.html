@@ -525,9 +525,9 @@ async function mapa(param) {
     const paleta = ["--s1", "--s2", "--s3", "--s4", "--s5"].map(barvaMapy), prsten = barvaMapy("--ring"), text = barvaMapy("--text");
     const sedaSpravce = barvaMapy("--s-spravce"), sedaOstatni = barvaMapy("--s0"), spravce = C.indexOf(SPRAVCE);
     // Barva patří přispěvateli, ne pořadí v místě: pět přispěvatelů s nejvíc zápisy v celém indexu, správce je šedý
-    // podklad. Modely mají trojici barev, která se rozliší ve všech dvojicích.
+    // podklad. Modely mají trojici barev, která se rozliší ve všech dvojicích; čtení bez modelu je neutrální šedá.
     const barvaKdo = new Map(C.map((_, i) => i).filter(i => i !== spravce).slice(0, 5).map((c, i) => [c, paleta[i]]));
-    const barvyModelu = [paleta[0], paleta[3], paleta[4]];
+    const barvyModelu = [paleta[0], paleta[3], paleta[4], sedaOstatni];
     const kategorie = f.barva === "model" ? M.map((m, i) => ({ nazev: m, barva: barvyModelu[i] }))
       : vybrany !== null ? [{ nazev: C[vybrany], barva: barvaKdo.get(vybrany) || paleta[0] }, { nazev: "bez zápisů přispěvatele", barva: sedaSpravce }]
       : [...(spravce >= 0 ? [{ nazev: `${SPRAVCE} (správce indexu)`, barva: sedaSpravce }] : []),
@@ -536,7 +536,7 @@ async function mapa(param) {
     const prevlada = (pary) => pary.reduce((a, x) => (x[1] > a[1] ? x : a), [null, 0])[0];
     const mista = [], znacky = [];
     for (const b of MAPA.body) {
-      const kdo = new Map(), typ = new Map(), model = [0, 0, 0];
+      const kdo = new Map(), typ = new Map(), model = M.map(() => 0);
       let n = 0, rokOd = null, rokDo = null;
       for (const [c, m, t, d, pocet] of b.g) {
         if (f.typ && t !== f.typ) continue;

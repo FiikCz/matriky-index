@@ -27,7 +27,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from cteni import MODEL_EFFORT, kdo_cetl, stavy  # noqa: E402
+from cteni import MODEL_EFFORT, PRODUKT, kdo_cetl, stavy  # noqa: E402
 from mapa import kniha as kniha_mapy  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
@@ -35,7 +35,7 @@ RUIAN = REPO / "ciselniky" / "ruian_casti_obci.tsv"
 RUIAN_BODY = REPO / "ciselniky" / "ruian_casti_obci_body.tsv"
 FARY = REPO / "ciselniky" / "fary.tsv"
 SPRAVCE = "pe-pan"
-MODELY = ("Opus", "Sonnet", "jiný model")
+MODELY = ("Opus", "Sonnet", "jiný model", "očima (bez modelu)")
 csv.field_size_limit(10_000_000)
 
 # Region of the country an archive covers; the national archive and FamilySearch hold books from everywhere.
@@ -203,9 +203,11 @@ def poloha(klic, vaha, ruian, polohy):
 
 
 def model_cteni(cetl):
-    """Index do MODELY podle prvního modelu v cetl."""
+    """Index do MODELY podle prvního modelu v cetl; produkt bez id modelu (ChatGPT, Copilot) je jiný model."""
     m = MODEL_EFFORT.search(cetl)
-    nazev = m[0].lower() if m else ""
+    if not m:
+        return 2 if PRODUKT.search(cetl) else 3
+    nazev = m[0].lower()
     return 0 if "opus" in nazev else 1 if "sonnet" in nazev else 2
 
 
