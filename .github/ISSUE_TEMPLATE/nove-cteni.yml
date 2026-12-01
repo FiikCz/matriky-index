@@ -1,31 +1,36 @@
 name: Nové čtení
-description: Pošlete přečtené zápisy bez gitu – správce z nich udělá pull request.
-title: "Čtení: <archiv>/<kniha>"
+description: Pošlete přečtené zápisy bez gitu, z jedné nebo více knih – pull request z nich vznikne sám.
+title: "Čtení: <obce nebo knihy>"
 labels: ["nové čtení"]
 body:
-  - type: input
-    id: kniha
+  - type: markdown
     attributes:
-      label: Archiv a kniha
-      description: Archiv, signatura nebo název knihy a odkaz na knihu na portálu archivu.
-      placeholder: VČA Zámrsk, Litomyšl N 1850–1857, sign. 1309, https://aron.vychodoceskearchivy.cz/apu/…
-    validations:
-      required: true
+      value: >-
+        Formulář je pro ty, kdo nepoužívají git. S gitem nebo s AI agentem (Claude Code, Codex …) pošlete raději
+        rovnou pull request, viz [CONTRIBUTING](https://github.com/pe-pan/matriky-index/blob/main/CONTRIBUTING.md).
+        Všechny zápisy z jedné dávky patří do jednoho issue, i když jsou z více knih. Z issue se sám založí pull
+        request; když v něm kontrola najde chybu, opravte issue (Edit) a pull request se přepíše.
   - type: textarea
     id: zapisy
     attributes:
-      label: Přečtené zápisy
+      label: Knihy a zápisy
       description: >-
-        Jeden zápis na řádek: snímek, datum, typ (N/O/Z/P/S/K/J), obec a číslo domu, osoby, ostatní, jistota.
-        Klidně jako tabulka zkopírovaná z Excelu, nebo přiložte soubor. Nejistá místa označte [?].
+        Na samostatný řádek odkaz na knihu na portálu archivu; u knihy, která v indexu ještě není, za něj název
+        a roky. Pod něj zápisy té knihy, jeden na řádek, sloupce oddělené tabulátorem (tabulka zkopírovaná
+        z Excelu): snímek, datum, typ (N/O/Z/P/S/K/J), obec a číslo domu, osoby, ostatní, jistota
+        (vysoká/střední/nízká). Pak další kniha a její zápisy. Nejistá místa označte [?]. Formát sloupců je
+        v README (precteno.tsv).
+      placeholder: "https://ebadatelna.soapraha.cz/d/4478/ Bykáň 35, N 1784–1883\n78R\t1815-09-24\tN\tKřesetice 24\tdítě: Antonín; otec: Josef Polák, familiant; matka: Anna\tkmotři Jan Kříž[?] a Anna Kovinická[?]\tstřední\nhttps://www.mza.cz/actapublica/matrika/detail/5136\n333L\t1839-07-01\tN\tVacenovice 74\tdítě: Peter; otec: Joseph Domanský; matka: Josepha\tkmotři Karl Joch, Barbara\tvysoká"
     validations:
       required: true
   - type: input
     id: cetl
     attributes:
       label: Kdo a čím četl
-      description: U jazykového modelu jeho id a effort, např. claude-opus-5-5/xhigh.
-      placeholder: Jan Novák, očima + PERO OCR, 2026-11-05
+      description: >-
+        Takto se zapíše do sloupce cetl: jméno, jak chcete být uvedeni, čím se četlo (u jazykového modelu jeho id
+        a effort) a datum čtení.
+      placeholder: Jan Novák + claude-opus-5-5/xhigh 2026-11-05
     validations:
       required: true
   - type: checkboxes

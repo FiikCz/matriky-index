@@ -47,6 +47,7 @@ uživateli, že výsledek pošleš do původního repozitáře** jako pull reque
     git push -u origin HEAD
     gh pr create --repo pe-pan/matriky-index --base main --title "<archiv>/<kniha>: <co bylo přečteno>" --body "<shrnutí>"
 
+Formulář „Nové čtení“ v Issues je pro lidi bez gitu; agent posílá pull request.
 Do popisu pull requestu napiš: které knihy a snímky, kolik zápisů, čím se četlo (očima, PERO, model), jistotu a
 výsledek `tools/kontrola.py`. Kontrola u pull requestu dá štítek `kontrola-chyby` (oprav), `k-posouzeni` (projde
 správce, opravovat nic netřeba) nebo `kontrola-ok`. Má-li kniha issue „Čtu: <archiv>/<kniha>“ a pull request ji

@@ -9,8 +9,10 @@ klonu. Přečtené zápisy se hodí, i když se netýkají vaší rodiny – pr�
 1. **Pull request** (doporučeno; Claude Code nebo jiný agent ho připraví sám, viz [AGENTS.md](AGENTS.md)):
    fork repozitáře → nová větev → přidané řádky v `knihy/<archiv>/<kniha>/` → `python tools/kontrola.py` →
    pull request proti větvi `main`.
-2. **Formulář „Nové čtení“** v [Issues](../../issues/new/choose) pro ty, kdo nepoužívají git: archiv, kniha, snímky a
-   přečtené zápisy (vložený text nebo přiložený soubor). Správce z nich pull request udělá.
+2. **Formulář „Nové čtení“** v [Issues](../../issues/new/choose) pro ty, kdo nepoužívají git ani AI agenta: odkaz na
+   knihu a pod ním přečtené zápisy (tabulka zkopírovaná z Excelu), pak další kniha. Jedna dávka = jedno issue, i když
+   je z více knih. Pull request z issue založí GitHub Action sama; když kontrola najde chybu, opravte issue (Edit)
+   a pull request se přepíše. S gitem nebo s agentem pošlete pull request (cesta 1), ne formulář.
 3. **Úprava v prohlížeči**: na GitHubu otevřete `precteno.tsv` knihy, tužkou ho upravte (přidejte řádky na konec) a
    zvolte „Propose changes“ – GitHub sám vytvoří fork a pull request.
 

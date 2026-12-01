@@ -1,0 +1,109 @@
+# Issue z formuláře „Nové čtení“ → větev cteni-issue-<číslo> a pull request; úprava issue je přepíše.
+# Text issue je nedůvěryhodný: čte ho jen tools/z_issue.py (z main, python -I) ze souboru události a píše z něj jen
+# data do knihy/. Výrazy ${{ }} se v příkazech používají jen pro čísla; text issue do příkazů nepatří.
+# Pull request založený tokenem workflow nespustí kontrola-pr.yml, proto kontrolu dat a štítek dělá tento workflow.
+# Pull requesty z issues slučuje vždy správce. Repozitář musí v Settings → Actions → General povolit „Allow GitHub
+# Actions to create and approve pull requests“.
+name: Nové čtení z issue
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+concurrency:
+  group: cteni-z-issue-${{ github.event.issue.number }}
+  cancel-in-progress: true
+jobs:
+  prevod:
+    if: >-
+      github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'nové čtení') &&
+      (github.event.action != 'labeled' || github.event.label.name == 'nové čtení')
+    runs-on: ubuntu-latest
+    env:
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Převod issue na data a kontrola
+        id: prevod
+        run: |
+          set +e
+          python -I tools/z_issue.py "$GITHUB_EVENT_PATH" ../vystup
+          kod=$?
+          echo "kod=$kod" >> "$GITHUB_OUTPUT"
+          if [ "$kod" != 0 ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knihy
+          if git diff --cached --quiet; then echo "prazdne=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "Nové čtení z issue #$ISSUE"
+          python -I tools/kontrola.py --zmeny origin/main > ../vysledek.txt 2>&1
+          echo "kontrola=$?" >> "$GITHUB_OUTPUT"
+          cat ../vysledek.txt
+      - name: Pull request a komentáře
+        if: steps.prevod.outputs.kod == '0' || steps.prevod.outputs.kod == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KOD: ${{ steps.prevod.outputs.kod }}
+          PRAZDNE: ${{ steps.prevod.outputs.prazdne }}
+          KONTROLA: ${{ steps.prevod.outputs.kontrola }}
+        run: |
+          repo="$GITHUB_REPOSITORY"
+          znacka="<!-- cteni-z-issue -->"
+          vetev="cteni-issue-$ISSUE"
+          # Jeden komentář workflow v issue: založí se poprvé a dál se jen přepisuje.
+          komentuj_issue() {
+            id=$(gh api "repos/$repo/issues/$ISSUE/comments" --paginate --jq \
+              ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$znacka\"))) | .id" \
+              | tail -n 1)
+            if [ -n "$id" ]; then gh api -X PATCH "repos/$repo/issues/comments/$id" -F body=@../issue.md --silent
+            else gh api "repos/$repo/issues/$ISSUE/comments" -F body=@../issue.md --silent; fi
+          }
+          if [ "$KOD" = 1 ]; then
+            { echo "$znacka"; echo "Formulář se nepodařilo převést na zápisy indexu:"; echo
+              cat ../vystup/chyby.md; echo
+              echo "Opravte prosím issue (Edit), převod proběhne znovu sám."; } > ../issue.md
+            komentuj_issue
+            exit 0
+          fi
+          if [ "$PRAZDNE" = 1 ]; then
+            printf '%s\nVšechny zápisy z formuláře už v indexu jsou, není co přidat. Děkujeme!\n' "$znacka" > ../issue.md
+            komentuj_issue
+            exit 0
+          fi
+          hlavicka="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git -c http.extraheader="$hlavicka" push --force origin "HEAD:refs/heads/$vetev"
+          pr=$(gh pr list --repo "$repo" --head "$vetev" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$pr" ]; then
+            url=$(gh pr create --repo "$repo" --base main --head "$vetev" --title "Nové čtení z issue #$ISSUE" \
+              --body-file ../vystup/pr.md)
+            pr=${url##*/}
+          else
+            gh pr edit "$pr" --repo "$repo" --body-file ../vystup/pr.md
+          fi
+          python -I tools/kontrola_komentar.py ../vysledek.txt "$KONTROLA" "$(git rev-parse HEAD)" > ../komentar.md
+          cat ../komentar.md >> "$GITHUB_STEP_SUMMARY"
+          if [ "$KONTROLA" = 0 ]; then stitek=k-posouzeni; jiny=kontrola-chyby; else stitek=kontrola-chyby; jiny=k-posouzeni; fi
+          gh api -X DELETE "repos/$repo/issues/$pr/labels/$jiny" --silent 2>/dev/null || true
+          gh api "repos/$repo/issues/$pr/labels" -f "labels[]=$stitek" --silent
+          id=$(gh api "repos/$repo/issues/$pr/comments" --paginate --jq \
+            '.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- kontrola-pr -->"))) | .id' \
+            | tail -n 1)
+          if [ -n "$id" ]; then gh api -X PATCH "repos/$repo/issues/comments/$id" -F body=@../komentar.md --silent
+          else gh api "repos/$repo/issues/$pr/comments" -F body=@../komentar.md --silent; fi
+          if [ "$KONTROLA" = 0 ]; then
+            stav="Kontrola dat prošla bez chyb. Správce namátkou porovná několik zápisů se skeny a pull request sloučí; issue se pak zavře samo."
+          else
+            stav="Kontrola dat našla chyby (výpis je v pull requestu). Opravte je prosím v tomto issue (Edit), pull request se přepíše sám."
+          fi
+          printf '%s\nDěkujeme! Zápisy jsou v pull requestu #%s. %s\n' "$znacka" "$pr" "$stav" > ../issue.md
+          komentuj_issue
