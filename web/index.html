@@ -9,13 +9,16 @@
   --bg: #fbfaf7; --panel: #ffffff; --text: #1f2328; --muted: #646d76; --line: #e3e0d8; --accent: #8a4b16;
   --accent-bg: #f6ede3; --mark: #fff1a8; --fix: #e6f4ea; --fix-line: #2f7d46; --warn: #a3471f;
   /* Mapa čtení: tři kategorické barvy (pro body na mapě jich víc nejde rozlišit) a šedá pro ostatní. */
-  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s0: #a3a29b; --ring: #ffffff;
+  /* Pět barev přispěvatelů (všechny dvojice ověřené validátorem palety, světlý i tmavý režim), správce a ostatní šedě. */
+  --s1: #2a78d6; --s2: #1baf7a; --s3: #eda100; --s4: #008300; --s5: #e34948;
+  --s-spravce: #c2c1ba; --s0: #6f6e69; --ring: #ffffff;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #17191c; --panel: #1f2226; --text: #e6e3dd; --muted: #9aa1a8; --line: #33373c; --accent: #e3a066;
     --accent-bg: #2c241d; --mark: #5b4d12; --fix: #1d3325; --fix-line: #7ccf95; --warn: #f0a37b;
-    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s0: #6f6e69; --ring: #1f2226;
+    --s1: #3987e5; --s2: #2bb3a3; --s3: #d4a017; --s4: #1f8f1f; --s5: #e66767;
+    --s-spravce: #4d4d49; --s0: #a3a29b; --ring: #1f2226;
   }
 }
 * { box-sizing: border-box; }
@@ -86,6 +89,9 @@ nav.menu { display: flex; gap: 16px; margin-top: 6px; font-size: 14px; }
 }
 .leaflet-popup-content-wrapper, .leaflet-popup-tip, .leaflet-tooltip { background: var(--panel); color: var(--text); }
 .leaflet-popup-content { margin: 10px 12px; }
+.mapa-napoveda { position: absolute; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center;
+  background: rgba(0, 0, 0, .45); color: #fff; font-size: 18px; pointer-events: none; opacity: 0; transition: opacity .2s; }
+.mapa-napoveda.on { opacity: 1; }
 .leaflet-popup-content table { margin: 4px 0; }
 .leaflet-popup-content td { border: 0; padding: 1px 8px 1px 0; }
 td.num { text-align: right; font-variant-numeric: tabular-nums; }
@@ -429,6 +435,12 @@ function nactiLeaflet() {
 }
 
 const barvaMapy = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const SPRAVCE = "pe-pan";
+let klavesaZoom = false;  // Ctrl nebo ⌘ je držená
+const sledujKlavesu = e => { if (e.key === "Control" || e.key === "Meta") klavesaZoom = e.type === "keydown"; };
+addEventListener("keydown", sledujKlavesu);
+addEventListener("keyup", sledujKlavesu);
+addEventListener("blur", () => { klavesaZoom = false; });
 // Počty zápisů v místech sahají od 1 do desítek tisíc, plocha úměrná počtu by malá místa schovala: poloměr roste
 // s logaritmem (1 → 4 px, 10 → 9 px, 100 → 14 px, 1000 → 19 px, 10 000 → 24 px).
 const polomer = n => 4 + 5 * Math.log10(Math.max(n, 1));
@@ -466,10 +478,26 @@ async function mapa(param) {
   for (const [k, id] of Object.entries(pole)) if (o[k]) document.getElementById(id).value = o[k];
   document.getElementById("mpero").checked = o.pero === "1";
 
-  // Kolečko myši přibližuje až po kliknutí do mapy, jinak by posouvání stránky přes mapu měnilo její měřítko.
-  const mapaL = L.map("mapa", { preferCanvas: true, scrollWheelZoom: false }).fitBounds([[48.55, 12.09], [51.06, 18.86]]);
-  mapaL.on("focus", () => mapaL.scrollWheelZoom.enable());
-  mapaL.on("blur", () => mapaL.scrollWheelZoom.disable());
+  const cesko = [[48.55, 12.09], [51.06, 18.86]];
+  const mapaL = L.map("mapa", { preferCanvas: true }).fitBounds(cesko);
+  // Mapa vytvořená v ještě nevykresleném nebo skrytém okně má nulovou velikost a výřez celého světa.
+  new ResizeObserver(() => { mapaL.invalidateSize(); if (mapaL.getZoom() < 5) mapaL.fitBounds(cesko); }).observe(mapaL.getContainer());
+  // Jako vložené mapy Googlu: kolečko posouvá stránku, s Ctrl (na Macu ⌘) přibližuje mapu. Kolečko bez klávesy se
+  // zastaví ve fázi zachycení, takže k obsluze Leafletu na kontejneru nedojde a stránka se posune. Některé myši
+  // a touchpady pošlou část událostí kolečka bez příznaku Ctrl, i když je klávesa držená: proto se klávesa hlídá
+  // i z klávesnice (klavesaZoom) a kolečko těsně po přiblížení se zahodí, místo aby posunulo stránku a ukázalo nápovědu.
+  const kontejner = mapaL.getContainer();
+  const napoveda = L.DomUtil.create("div", "mapa-napoveda", kontejner);
+  napoveda.textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? "Mapu přiblížíte kolečkem se stisknutým ⌘" : "Mapu přiblížíte kolečkem se stisknutým Ctrl";
+  let skryt, posledniZoom = -Infinity;
+  kontejner.addEventListener("wheel", e => {
+    if (e.ctrlKey || e.metaKey || klavesaZoom) { posledniZoom = e.timeStamp; napoveda.classList.remove("on"); return; }
+    e.stopPropagation();
+    if (e.timeStamp - posledniZoom < 500) { e.preventDefault(); return; }
+    napoveda.classList.add("on");
+    clearTimeout(skryt);
+    skryt = setTimeout(() => napoveda.classList.remove("on"), 1200);
+  }, { capture: true, passive: false });
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19, className: "podklad",
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · obce: RÚIAN, ČÚZK (CC BY 4.0)',
@@ -494,12 +522,19 @@ async function mapa(param) {
     if (pero) vrstvaPero.addTo(mapaL); else vrstvaPero.remove();
 
     const vybrany = f.kdo === "" ? null : +f.kdo, od = f.od ? +f.od : null, doo = f.do ? +f.do : null;
-    const barvy = ["--s1", "--s2", "--s3"].map(barvaMapy), seda = barvaMapy("--s0"), prsten = barvaMapy("--ring"), text = barvaMapy("--text");
-    // Barva patří přispěvateli nebo modelu, ne pořadí v místě: tři přispěvatelé s nejvíc zápisy v celém indexu.
-    const kategorie = f.barva === "model" ? M.map((m, i) => ({ nazev: m, barva: barvy[i] }))
-      : vybrany !== null ? [{ nazev: C[vybrany], barva: barvy[0] }]
-      : C.slice(0, 3).map((c, i) => ({ nazev: c, barva: barvy[i] }));
-    const mista = [];
+    const paleta = ["--s1", "--s2", "--s3", "--s4", "--s5"].map(barvaMapy), prsten = barvaMapy("--ring"), text = barvaMapy("--text");
+    const sedaSpravce = barvaMapy("--s-spravce"), sedaOstatni = barvaMapy("--s0"), spravce = C.indexOf(SPRAVCE);
+    // Barva patří přispěvateli, ne pořadí v místě: pět přispěvatelů s nejvíc zápisy v celém indexu, správce je šedý
+    // podklad. Modely mají trojici barev, která se rozliší ve všech dvojicích.
+    const barvaKdo = new Map(C.map((_, i) => i).filter(i => i !== spravce).slice(0, 5).map((c, i) => [c, paleta[i]]));
+    const barvyModelu = [paleta[0], paleta[3], paleta[4]];
+    const kategorie = f.barva === "model" ? M.map((m, i) => ({ nazev: m, barva: barvyModelu[i] }))
+      : vybrany !== null ? [{ nazev: C[vybrany], barva: barvaKdo.get(vybrany) || paleta[0] }, { nazev: "bez zápisů přispěvatele", barva: sedaSpravce }]
+      : [...(spravce >= 0 ? [{ nazev: `${SPRAVCE} (správce indexu)`, barva: sedaSpravce }] : []),
+         ...[...barvaKdo].map(([c, barva]) => ({ nazev: C[c], barva })),
+         { nazev: `ostatní (${C.length - barvaKdo.size - (spravce >= 0 ? 1 : 0)})`, barva: sedaOstatni }];
+    const prevlada = (pary) => pary.reduce((a, x) => (x[1] > a[1] ? x : a), [null, 0])[0];
+    const mista = [], znacky = [];
     for (const b of MAPA.body) {
       const kdo = new Map(), typ = new Map(), model = [0, 0, 0];
       let n = 0, rokOd = null, rokDo = null;
@@ -512,29 +547,35 @@ async function mapa(param) {
         if (d) { rokOd = Math.min(rokOd ?? d, d); rokDo = Math.max(rokDo ?? d, d + 9); }
       }
       if (!n) continue;
-      const prevlada = (pary) => pary.reduce((a, x) => (x[1] > a[1] ? x : a), [null, 0])[0];
-      let barva = seda, popis = "ostatní", velikost = n, kontext = false;
+      const x = { b, n, kdo, typ, model, rokOd, rokDo, popis: "", pocet: n };
+      mista.push(x);
+      // Značka = kruh na mapě; v místě, kde četl správce i jiní přispěvatelé, leží barevný kruh ostatních nad šedým.
+      const znacka = (barva, velikost, vrstva) => znacky.push({ x, barva, velikost, vrstva });
       if (f.barva === "model") {
-        const i = prevlada(model.map((x, i) => [i, x]));
-        barva = barvy[i]; popis = M[i];
+        const i = prevlada(model.map((m, i) => [i, m]));
+        x.popis = M[i];
+        znacka(barvyModelu[i], n, 1);
       } else if (vybrany !== null) {
         const jeho = kdo.get(vybrany) || 0;
-        if (jeho) { barva = barvy[0]; popis = C[vybrany]; velikost = jeho; } else kontext = true;
+        x.popis = C[vybrany];
+        x.pocet = jeho;
+        if (jeho) znacka(barvaKdo.get(vybrany) || paleta[0], jeho, 1); else { x.kontext = true; znacka(sedaSpravce, 0, 0); }
       } else {
-        const i = prevlada([...kdo]);
-        if (i < 3) barva = barvy[i];
-        popis = C[i];
+        const odSpravce = kdo.get(spravce) || 0, jini = n - odSpravce;
+        const hlavni = prevlada([...kdo].filter(([c]) => c !== spravce));
+        x.popis = jini ? C[hlavni] : SPRAVCE;
+        if (odSpravce) znacka(sedaSpravce, odSpravce, 0);
+        if (jini) znacka(barvaKdo.get(hlavni) || sedaOstatni, jini, 1);
       }
-      mista.push({ b, n, kdo, typ, model, rokOd, rokDo, barva, popis, velikost, kontext });
     }
-    mista.sort((a, b) => b.velikost - a.velikost);
+    znacky.sort((a, c) => a.vrstva - c.vrstva || c.velikost - a.velikost);
     vrstva.clearLayers();
-    for (const x of mista) {
+    for (const { x, barva, velikost } of znacky) {
       const b = x.b;
       const kdo = [...x.kdo].sort((a, c) => c[1] - a[1]);
       const hledat = b.pribl ? (b.nazvy[0] || b.nazev) : b.nazev;
       L.circleMarker([b.lat, b.lon], {
-        radius: x.kontext ? 3 : polomer(x.velikost), fillColor: x.barva, fillOpacity: x.kontext ? 0.35 : 0.85,
+        radius: x.kontext ? 3 : polomer(velikost), fillColor: barva, fillOpacity: x.kontext ? 0.35 : 0.85,
         color: b.pribl ? text : prsten, weight: b.pribl ? 1.2 : 1.5, dashArray: b.pribl ? "3 3" : null,
       }).bindTooltip(`${esc(b.nazev)}: ${num(x.n)} zápisů`)
         .bindPopup(`<b>${esc(b.nazev)}</b> <span class="muted">${esc(b.okres)}</span>
@@ -549,21 +590,21 @@ async function mapa(param) {
     }
 
     const jeho = mista.filter(x => !x.kontext);
-    const zapisu = jeho.reduce((s, x) => s + x.velikost, 0), pribl = jeho.filter(x => x.b.pribl).reduce((s, x) => s + x.velikost, 0);
+    const zapisu = jeho.reduce((s, x) => s + x.pocet, 0), pribl = jeho.filter(x => x.b.pribl).reduce((s, x) => s + x.pocet, 0);
     const velikosti = [1, 10, 100, 1000, 10000].map(n => {
       const r = polomer(n);
       return `<svg width="${2 * r + 4}" height="${2 * r + 4}" aria-hidden="true"><circle cx="${r + 2}" cy="${r + 2}" r="${r}" fill="none" stroke="${text}" stroke-width="1"/></svg>${num(n)}`;
     }).join(" ");
     document.getElementById("mlegenda").innerHTML =
       kategorie.map(k => `<span><span class="dot" style="background:${k.barva}"></span>${esc(k.nazev)}</span>`).join("")
-      + (f.barva !== "model" ? `<span><span class="dot" style="background:${seda}"></span>${vybrany !== null ? "bez zápisů přispěvatele" : `ostatní (${C.length - 3})`}</span>` : "")
       + `<span><span class="pribl"></span>přibližně (fara knihy)</span>`
       + (pero ? `<span><span class="ctverec"></span>strojový text PERO</span>` : "")
       + `<span class="muted">velikost: ${velikosti}</span>`;
     document.getElementById("msouhrn").textContent = `${vybrany !== null ? C[vybrany] + ": " : "Zobrazeno "}${num(zapisu)} zápisů v ${num(jeho.length)} místech, z toho ${num(pribl)} přibližně u fary knihy. `
       + `Bez polohy ${num(MAPA.bez_polohy)} zápisů (obec není v RÚIAN – zaniklá, německý nebo starý tvar – a fara knihy také ne).`;
-    const tab = mista.filter(x => !x.kontext).sort((a, b) => b.n - a.n).slice(0, 300);
-    document.getElementById("mtab").innerHTML = `<table><thead><tr><th>Místo</th><th>Okres</th><th class="num">Zápisů</th><th>${f.barva === "model" ? "Převládá model" : "Převládá"}</th><th>Poloha</th></tr></thead><tbody>
+    const tab = jeho.sort((a, b) => b.n - a.n).slice(0, 300);
+    const sloupec = f.barva === "model" ? "Převládá model" : vybrany !== null ? "Přispěvatel" : "Převládá (bez správce)";
+    document.getElementById("mtab").innerHTML = `<table><thead><tr><th>Místo</th><th>Okres</th><th class="num">Zápisů</th><th>${sloupec}</th><th>Poloha</th></tr></thead><tbody>
       ${tab.map(x => `<tr><td><a href="#hledat/${encodeURIComponent(x.b.pribl ? (x.b.nazvy[0] || x.b.nazev) : x.b.nazev)}">${esc(x.b.nazev)}</a></td><td>${esc(x.b.okres)}</td><td class="num">${num(x.n)}</td><td>${esc(x.popis)}</td><td>${x.b.pribl ? "přibližně" : "obec"}</td></tr>`).join("")}
       </tbody></table>${mista.length > tab.length ? `<p class="small muted">Prvních ${tab.length} míst podle počtu zápisů.</p>` : ""}`;
   }

@@ -33,6 +33,7 @@ from mapa import kniha as kniha_mapy  # noqa: E402
 REPO = Path(__file__).resolve().parent.parent
 RUIAN = REPO / "ciselniky" / "ruian_casti_obci.tsv"
 RUIAN_BODY = REPO / "ciselniky" / "ruian_casti_obci_body.tsv"
+FARY = REPO / "ciselniky" / "fary.tsv"
 SPRAVCE = "pe-pan"
 MODELY = ("Opus", "Sonnet", "jiný model")
 csv.field_size_limit(10_000_000)
@@ -164,6 +165,13 @@ def nacti_polohy():
     return casti, stredy
 
 
+def nacti_fary():
+    """{klíč farnosti: bod farního kostela} z ciselniky/fary.tsv; pro fary, jejichž zápisy obec neuvádějí a jejichž
+    obec je velká (pražské Nové Město má čtyři fary)."""
+    return {klic_obce(r[0]): (r[1], klic_obce(r[0]), float(r[2]), float(r[3]), r[0])
+            for r in read_tsv(FARY) if len(r) >= 4}
+
+
 def poloha(klic, vaha, ruian, polohy):
     """Bod obce nebo fary, nebo None. Část obce se bere jen v okrese, který jí určí ostatní obce knihy (okres_obce):
     stejný název jinde v republice by tečku zanesl daleko od knihy. Jinak „obec-část“ (Praha-Nové Město) a celá obec,
@@ -274,7 +282,7 @@ def main():
     (out / "data").mkdir(parents=True)
 
     ruian = nacti_ruian()
-    polohy, mapa = nacti_polohy(), Mapa()
+    polohy, fary_body, mapa = nacti_polohy(), nacti_fary(), Mapa()
     knihy, precteno, vyklad = [], [], []
     # file key -> {"nazvy": set, "okresy": set, "precteno": [(book index, row, stav, readers)], "vyklad": [(book, row)]}
     obce = {}
@@ -335,7 +343,7 @@ def main():
         okresy = {}  # village key -> its district by this book
         mista = {}  # (snimek, datum) -> village files, to file an interpretation under its entry's villages
         body_obci = {}  # village key -> its map point by this book
-        bod_fary = poloha(farnost[1], vaha, ruian, polohy) if farnost else None
+        bod_fary = (fary_body.get(farnost[1]) or poloha(farnost[1], vaha, ruian, polohy)) if farnost else None
         body_knihy = collections.Counter()
         for r, (st, n) in zip(rows, stavy_knihy):
             obce_radku = obce_zapisu(r[3])
