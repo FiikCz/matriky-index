@@ -129,7 +129,7 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 79	1857	S	Skoronice 26b	hlava: Georg Grufik; majitel domu: Georg Grufik	narozen 1827; byt 1, řádek 1; Wohnhaft in Milotitz – nepřítomen, bydlí v Milotičích (platí pro celou rodinu); ? příjmení Grufik/Gruffik; křestní Georg	střední (příjmení grufik/gruffik; křestní georg)	docek + claude-opus-5-5/medium 2026-11-24	
 79	1857	S	Skoronice 26b	manželka: Gattin Katharina; majitel domu: Georg Grufik	narozen 1829; byt 1, řádek 2; bydlí v Milotičích; ? křestní Katharina	střední (křestní katharina)	docek + claude-opus-5-5/medium 2026-11-24	
 79	1857	S	Skoronice 26b	syn: Sohn Franz; majitel domu: Georg Grufik	narozen 1852; byt 1, řádek 3; bydlí v Milotičích	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
-81	1857	S	Skoronice pokr. 26b	hlava: Thomas Kreml; majitel domu: Georg Grufik	narozen 1802; byt 1, řádek 4; pokračovací arch čp. 26b (nahoře „26 b“), zřejmě nájemník v domě nepřítomného majitele; číslo bytu psáno „1“	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
+81	1857	S	Skoronice pokr. 26b	hlava: Thomas Kreml; majitel domu: Georg Grufik	narozen 1802; byt 1, řádek 4; číslo bytu psáno „1“	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 81	1857	S	Skoronice pokr. 26b	manželka: Gattin Theresia; majitel domu: Georg Grufik	narozen 1808; byt 1, řádek 5	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 81	1857	S	Skoronice pokr. 26b	syn: Sohn Mathias; majitel domu: Georg Grufik	narozen 1841-09-02; byt 1, řádek 6; Zur Volkszählung; stämpel- und gebührenfrei. Mathias Sohn des Kreml Thomas und der Theresia ist zu Kunewald am 2 September 1841 geboren worden. Ausgefertiget zu Milotitz am 1 Oktober 1857. Franz Weber Pfarrer [razítko]	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 81	1857	S	Skoronice pokr. 26b	syn: Johann; majitel domu: Georg Grufik	narozen 1845; byt 1, řádek 7	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
@@ -150,7 +150,7 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 88	1857	S	Skoronice 29	jiné: Waise (sirotek): Waise Anna Slezak; majitel domu: Josef Inger	narozen 1848; byt 1, řádek 4; devítiletá sirota v domě (Summe 4); ? označení „Waise“ (?)	střední (označení „waise“ (?))	docek + claude-opus-5-5/medium 2026-11-24	
 90	1857	S	Skoronice 30	hlava: Ignaz Lunga; majitel domu: Ignaz Lunga	narozen 1828; byt 1, řádek 1; majitel domu (sl. 18); Anmerkungen: „Reservemann“ (vojenská záloha)	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 90	1857	S	Skoronice 30	manželka: Gattin Anna; majitel domu: Ignaz Lunga	narozen 1838; byt 1, řádek 2	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
-90	1857	S	Skoronice 30	matka: Mutter Marianna Zlamal; majitel domu: Ignaz Lunga	narozen 1814; byt 1, řádek 3; vdova; jiné příjmení než hlava – zřejmě matka manželky Anny (roz. Zlamal?), arch neuvádí čí	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
+90	1857	S	Skoronice 30	matka: Mutter Marianna Zlamal; majitel domu: Ignaz Lunga	narozen 1814; byt 1, řádek 3; vdova; jiné příjmení než hlava	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 90	1857	S	Skoronice 30	sestra: Schwester Susanna; majitel domu: Ignaz Lunga	narozen 1842; byt 1, řádek 4; příjmení nezapsáno; ? příjmení neuvedeno	střední (příjmení neuvedeno)	docek + claude-opus-5-5/medium 2026-11-24	
 92	1857	S	Skoronice 31	hlava: Anna Dubowsky; majitel domu: Franziska Dubowsky	narozen 1809; byt 1, řádek 1; matka; vdova (stav podle Summe); ? stav 57 (vdova) nejistý	střední (stav 57 (vdova) nejistý)	docek + claude-opus-5-5/medium 2026-11-24	
 92	1857	S	Skoronice 31	syn: Sohn Michael; majitel domu: Franziska Dubowsky	narozen 1834; byt 1, řádek 2; pomocník v živnosti (sl. 23)	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
@@ -326,7 +326,7 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 179	1857	S	Skoronice 61	syn: Johann; majitel domu: Johann Hutzky	narozen 1856; byt 1, řádek 6	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 179	1857	S	Skoronice 61	dcera: Franziska Tochter; majitel domu: Johann Hutzky	narozen 1844; byt 1, řádek 7	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 181	1857	S	Skoronice 62	hlava: Johann Lunga; majitel domu: Johann Lunga	narozen 1815; byt 1, řádek 1	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
-181	1857	S	Skoronice 62	manželka: Anna Gattin; majitel domu: Johann Lunga	narozen 1832; byt 1, řádek 2; manželka o 17 let mladší, dcera 1847 nejspíš z 1. manželství (dedukce)	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
+181	1857	S	Skoronice 62	manželka: Anna Gattin; majitel domu: Johann Lunga	narozen 1832; byt 1, řádek 2	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 181	1857	S	Skoronice 62	dcera: Marianna Tochter; majitel domu: Johann Lunga	narozen 1847; byt 1, řádek 3	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 181	1857	S	Skoronice 62	dcera: Anna; majitel domu: Johann Lunga	narozen 1851; byt 1, řádek 4	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
 183	1857	S	Skoronice 63	hlava: Anton Zuber; majitel domu: Anton Zuber	narozen 1820; byt 1, řádek 1	vysoká	docek + claude-opus-5-5/medium 2026-11-24	
