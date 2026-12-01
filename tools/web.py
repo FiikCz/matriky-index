@@ -18,6 +18,7 @@ import argparse
 import collections
 import csv
 import json
+import math
 import re
 import shutil
 import sys
@@ -35,6 +36,11 @@ RUIAN = REPO / "ciselniky" / "ruian_casti_obci.tsv"
 RUIAN_BODY = REPO / "ciselniky" / "ruian_casti_obci_body.tsv"
 FARY = REPO / "ciselniky" / "fary.tsv"
 SPRAVCE = "pe-pan"
+DALEKO_OD_FARY = 40  # km
+# Váha okresů celého archivu, přidaná k váze knihy pro mapu: kniha jedné obce s víceznačným jménem (Kaplice,
+# Žižkov) sama okres neurčí, archiv ano (AHMP leží v Praze, Třeboň na jihu Čech).
+VAHA_ARCHIVU = 3
+ROZPTYL_OBLASTI = 60  # km; průměrná vzdálenost okresů archivu od jeho středu, nad ní archiv oblast nemá
 MODELY = ("Opus", "Sonnet", "jiný model", "očima (bez modelu)")
 csv.field_size_limit(10_000_000)
 
@@ -150,19 +156,25 @@ def okres_obce(klic, vaha, ruian):
 
 
 def nacti_polohy():
-    """Definiční body z RÚIAN: ({klíč části obce: [bod]}, {klíč obce: [bod]}); bod = (okres, klíč obce, lat, lon,
-    název). Bod obce je střed jejích částí."""
+    """Definiční body z RÚIAN: ({klíč místa: [bod]}, {klíč obce: [bod]}, {klíč místa: {okresy}}); bod = (okres,
+    klíč obce, lat, lon, název). Místa jsou části obcí a k nim obce, které část svého jména nemají (Beroun má části
+    Beroun-Centrum, Beroun-Město …): jinak by se město spletlo se stejnojmennou vsí jinde. Bod obce je střed jejích
+    částí."""
     body = {r[0]: (float(r[1]), float(r[2])) for r in read_tsv(RUIAN_BODY) if len(r) >= 3}
     casti, obce = collections.defaultdict(list), collections.defaultdict(list)
     for r in read_tsv(RUIAN):
         if len(r) >= 5 and r[0] in body:
             casti[klic_obce(r[1])].append((r[4], klic_obce(r[2]), *body[r[0]], r[1]))
-            obce[(r[3], r[2], r[4])].append(body[r[0]])
+            obce[(r[3], r[2], r[4])].append((klic_obce(r[1]), *body[r[0]]))
     stredy = collections.defaultdict(list)
     for (_, nazev, okres), b in obce.items():
-        stredy[klic_obce(nazev)].append((okres, klic_obce(nazev), round(sum(x[0] for x in b) / len(b), 5),
-                                         round(sum(x[1] for x in b) / len(b), 5), nazev))
-    return casti, stredy
+        klic = klic_obce(nazev)
+        stred = (okres, klic, round(sum(x[1] for x in b) / len(b), 5), round(sum(x[2] for x in b) / len(b), 5), nazev)
+        stredy[klic].append(stred)
+        if klic not in {x[0] for x in b}:
+            casti[klic].append(stred)
+    okresy = {k: {p[0] for p in v} for k, v in casti.items()}
+    return casti, stredy, okresy
 
 
 def nacti_fary():
@@ -172,32 +184,50 @@ def nacti_fary():
             for r in read_tsv(FARY) if len(r) >= 4}
 
 
-def poloha(klic, vaha, ruian, polohy):
-    """Bod obce nebo fary, nebo None. Část obce se bere jen v okrese, který jí určí ostatní obce knihy (okres_obce):
-    stejný název jinde v republice by tečku zanesl daleko od knihy. Jinak „obec-část“ (Praha-Nové Město) a celá obec,
-    obojí jen jednoznačné a v okrese, který kniha zná. Název, který nesedí celý, se zkracuje zprava („Praha Nové Město
-    – sv. Jindřich“ → Praha-Nové Město)."""
-    casti, obce = polohy
+def vzdalenost(a, b):
+    """Přibližná vzdálenost dvou bodů (okres, klíč, lat, lon, název) v km; pro Česko stačí rovinný odhad."""
+    return math.hypot((a[2] - b[2]) * 111.2, (a[3] - b[3]) * 71.5)
 
-    def v_knize(okres):
-        return not vaha or vaha.get(okres, 0) > 0
+
+def poloha(klic, vaha, polohy, blizko=None, obce_knihy=(), oblast=None):
+    """Bod obce nebo fary, nebo None. Místo se bere jen v okrese, který mu určí ostatní obce knihy (okres_obce):
+    stejný název jinde v republice by tečku zanesl daleko od knihy. Jinak „obec-část“ (Praha-Nové Město), kde název
+    sám určuje obec, a celá obec v okrese knihy (bez okresů knihy jen jednoznačná v republice). Název, který nesedí
+    celý, se zkracuje zprava („Praha Nové Město – sv. Jindřich“ → Praha-Nové Město). Víc stejnojmenných míst rozhodne
+    obec, kterou kniha zmiňuje (obce_knihy), pak blízkost k faře (blizko: Polom u Sedloňova, ne obec Polom 31 km
+    daleko) a nakonec hlavní část obce téhož jména. Kniha jedné obce s víceznačným jménem, kterou nerozhodne ani váha
+    archivu (Novosedly v MZA), dostane místo nejbližší ke středu oblasti archivu (oblast), když je do 100 km a aspoň
+    o polovinu bližší než ostatní; co rozhodnout nejde, nemá bod."""
+    casti, obce, okresy_mist = polohy
+    hlavni = max(vaha, key=vaha.get) if vaha else None
+
+    def vyber(kandidati, k):
+        if len(kandidati) > 1 and obce_knihy:
+            # Obec, pod kterou místo patří a kterou kniha zmiňuje jinde (Domašín pod Dobruškou); jméno místa samo
+            # v obcích knihy je vždy, to nerozhoduje.
+            kandidati = [p for p in kandidati if p[1] != k and p[1] in obce_knihy] or kandidati
+        if len(kandidati) > 1 and blizko:
+            kandidati = [min(kandidati, key=lambda p: vzdalenost(p, blizko))]
+        if len(kandidati) > 1:
+            kandidati = [p for p in kandidati if p[1] == k] or kandidati
+        return kandidati[0] if len(kandidati) == 1 else None
 
     slova = klic.split("-")
     for n in range(len(slova), 0, -1):
         k = "-".join(slova[:n])
-        okres = okres_obce(k, vaha, ruian)
-        kandidati = [p for p in casti.get(k, ()) if okres and p[0] == okres]
-        if len(kandidati) > 1:
-            kandidati = [p for p in kandidati if p[1] == k]
-        if len(kandidati) == 1:
-            return kandidati[0]
+        okres = okres_obce(k, vaha, okresy_mist)
+        if okres and (bod := vyber([p for p in casti.get(k, ()) if p[0] == okres], k)):
+            return bod
         for j in range(1, n):
             obec, cast = "-".join(slova[:j]), "-".join(slova[j:n])
-            kandidati = [p for p in casti.get(cast, ()) if p[1] == obec and v_knize(p[0])]
-            if len(kandidati) == 1:
-                return kandidati[0]
-        kandidati = [p for p in obce.get(k, ()) if v_knize(p[0])]
-        if len(kandidati) == 1:
+            if bod := vyber([p for p in casti.get(cast, ()) if p[1] == obec], cast):
+                return bod
+        okres_obce_knihy = okres or hlavni
+        if bod := vyber([p for p in obce.get(k, ()) if not okres_obce_knihy or p[0] == okres_obce_knihy], k):
+            return bod
+    if oblast and (kandidati := sorted(casti.get(klic, ()), key=lambda p: vzdalenost(p, oblast))):
+        prvni = vzdalenost(kandidati[0], oblast)
+        if prvni < 100 and (len(kandidati) == 1 or vzdalenost(kandidati[1], oblast) > 1.5 * prvni):
             return kandidati[0]
     return None
 
@@ -221,20 +251,24 @@ class Mapa:
         self.pero = {}  # (lat, lon) -> {"bod": …, "knihy": […]}
         self.bez_polohy = 0
 
-    def zapis(self, bod, priblizne, nazev, r):
+    def zapis(self, bod, priblizne, nazev, r, radek):
         if not bod:
             self.bez_polohy += 1
             return
         ctenar = kdo_cetl(r[7]) or SPRAVCE
-        self.ctenari[ctenar] += 1
-        b = self.body.setdefault((bod[2], bod[3], priblizne), {"bod": bod, "nazvy": set(),
+        b = self.body.setdefault((bod[2], bod[3], priblizne), {"bod": bod, "nazvy": set(), "radky": {},
                                                                 "skupiny": collections.Counter()})
         if nazev:
             b["nazvy"].add(nazev)
+        if radek in b["radky"]:
+            return
+        self.ctenari[ctenar] += 1
         rok_zapisu = re.search(r"(?<!\d)(1[4-9]\d\d)(?!\d)", r[1])
         dekada = int(rok_zapisu[1]) // 10 * 10 if rok_zapisu else 0
         typ = r[2] if r[2] in ("N", "O", "Z", "P", "S", "K") else "J"
-        b["skupiny"][(ctenar, model_cteni(r[7]), typ, dekada)] += 1
+        skupina = (ctenar, model_cteni(r[7]), typ, dekada)
+        b["skupiny"][skupina] += 1
+        b["radky"][radek] = skupina
 
     def kniha_pero(self, bod, kniha):
         if bod and kniha["ocr_radku"]:
@@ -243,14 +277,19 @@ class Mapa:
 
     def json(self):
         """{ctenari: [jméno] od nejvíc zápisů, modely, body: [{lat, lon, nazev, okres, nazvy, pribl?, g: [[čtenář,
-        model, typ, desetiletí, počet]]}], pero: [{lat, lon, nazev, okres, knihy: [[id, název, stran, řádků, oprav]]}],
-        bez_polohy}"""
+        model, typ, desetiletí, počet]], r: [řádek precteno.json], rg: [skupina řádku v g]}], pero: [{lat, lon, nazev,
+        okres, knihy: [[id, název, stran, řádků, oprav]]}], bez_polohy}. Skupinu řádku potřebuje stránka, když zápisy
+        filtruje podle jejich textu (příjmení)."""
         ctenari = [c for c, _ in self.ctenari.most_common()]
         poradi = {c: i for i, c in enumerate(ctenari)}
         body = []
         for (lat, lon, priblizne), b in self.body.items():
+            skupiny = sorted(b["skupiny"].items())
+            cislo = {s: i for i, (s, _) in enumerate(skupiny)}
+            radky = sorted(b["radky"].items())
             bod = {"lat": lat, "lon": lon, "nazev": b["bod"][4], "okres": b["bod"][0], "nazvy": sorted(b["nazvy"])[:8],
-                   "g": [[poradi[c], m, t, d, n] for (c, m, t, d), n in sorted(b["skupiny"].items())]}
+                   "g": [[poradi[c], m, t, d, n] for (c, m, t, d), n in skupiny],
+                   "r": [r for r, _ in radky], "rg": [cislo[s] for _, s in radky]}
             if priblizne:
                 bod["pribl"] = 1
             body.append(bod)
@@ -293,6 +332,7 @@ def main():
         return obce.setdefault(klic, {"nazvy": set(), "okresy": set(), "precteno": [], "vyklad": []})
 
     cteni_knih = []  # (book index, rows, their states, interpretations, parish, village keys of the book)
+    zacatky = []  # index of each book's first row in precteno (map points list their rows)
     fary = []  # parish of each book as the conversion to Mapa matrik derives it, or None
     for meta_path in sorted(REPO.glob("knihy/*/*/kniha.yaml")):
         d = meta_path.parent
@@ -303,6 +343,7 @@ def main():
         i = len(knihy)
         rows = [(r + [""])[:9] for r in read_tsv(d / "precteno.tsv") if len(r) >= 8]
         stavy_knihy = stavy(rows)
+        zacatky.append(len(precteno))
         for r, (st, n) in zip(rows, stavy_knihy):
             precteno.append([i] + r + ([st, n] if st else []))
         vyklady = [(r + [""])[:8] for r in read_tsv(d / "vyklad.tsv") if len(r) >= 7]
@@ -340,14 +381,43 @@ def main():
     for *_, farnost, klice in cteni_knih:
         if farnost:
             obce_farnosti[farnost] |= klice
+    podil_archivu = collections.defaultdict(collections.Counter)
+    for i, *_, farnost, klice in cteni_knih:
+        # Jen jednoznačná jména: víceznačné by váhu archivu rozlilo po celé republice.
+        podil_archivu[knihy[i]["archiv"]].update(next(iter(ruian[k])) for k in klice if len(ruian.get(k, ())) == 1)
+    for vahy in podil_archivu.values():
+        soucet = sum(vahy.values())
+        for okres in vahy:
+            vahy[okres] *= VAHA_ARCHIVU / soucet
+    # Střed oblasti archivu podle okresů jeho knih; archiv s knihami z celé republiky (FamilySearch, židovské
+    # matriky) střed nemá, protože by nic neříkal.
+    okresy_body = collections.defaultdict(list)
+    for mista_jmena in polohy[0].values():
+        for p in mista_jmena:
+            okresy_body[p[0]].append(p)
+    stredy_okresu = {o: (o, "", sum(p[2] for p in b) / len(b), sum(p[3] for p in b) / len(b), o)
+                     for o, b in okresy_body.items()}
+    stred_archivu = {}
+    for archiv, vahy in podil_archivu.items():
+        vahy_okresu = {o: v for o, v in vahy.items() if o in stredy_okresu}
+        soucet = sum(vahy_okresu.values())
+        if not soucet:
+            continue
+        stred = ("", "", sum(stredy_okresu[o][2] * v for o, v in vahy_okresu.items()) / soucet,
+                 sum(stredy_okresu[o][3] * v for o, v in vahy_okresu.items()) / soucet, archiv)
+        if sum(vzdalenost(stredy_okresu[o], stred) * v for o, v in vahy_okresu.items()) / soucet < ROZPTYL_OBLASTI:
+            stred_archivu[archiv] = stred
     for i, rows, stavy_knihy, vyklady, farnost, klice in cteni_knih:
         vaha = vaha_okresu(obce_farnosti[farnost] if farnost else klice, ruian)
+        vaha_mapy = vaha + podil_archivu[knihy[i]["archiv"]]
+        oblast = stred_archivu.get(knihy[i]["archiv"])
         okresy = {}  # village key -> its district by this book
         mista = {}  # (snimek, datum) -> village files, to file an interpretation under its entry's villages
         body_obci = {}  # village key -> its map point by this book
-        bod_fary = (fary_body.get(farnost[1]) or poloha(farnost[1], vaha, ruian, polohy)) if farnost else None
+        bod_fary = (fary_body.get(farnost[1]) or poloha(farnost[1], vaha_mapy, polohy, None, klice, oblast)) if farnost else None
         body_knihy = collections.Counter()
-        for r, (st, n) in zip(rows, stavy_knihy):
+        for j, (r, (st, n)) in enumerate(zip(rows, stavy_knihy)):
+            radek = zacatky[i] + j
             obce_radku = obce_zapisu(r[3])
             for klic, nazev in obce_radku.items():
                 if klic not in okresy:
@@ -360,14 +430,22 @@ def main():
                     o["okresy"].add(okres)
                 o["precteno"].append((i, r, st, n))
                 mista.setdefault((r[0], r[1]), set()).add(soubor)
+                if klic not in body_obci and bod_fary and (farnost[1] == klic or farnost[1].startswith(klic + "-")):
+                    # Zkrácené jméno farní obce („Deštné“ u fary Deštné v Orlických horách) je fara sama.
+                    body_obci[klic] = bod_fary
                 if klic not in body_obci:
-                    body_obci[klic] = poloha(klic, vaha, ruian, polohy)
+                    bod = poloha(klic, vaha_mapy, polohy, bod_fary, klice, oblast)
+                    # Místo daleko od fary je spíš stejnojmenná ves jinde než skutečné místo zápisu (zaniklé Záhořice
+                    # u Kasejovic nejsou v RÚIAN, Záhořice u Žlutic ano); zápis půjde přibližně k faře.
+                    if bod and bod_fary and vzdalenost(bod, bod_fary) > DALEKO_OD_FARY:
+                        bod = None
+                    body_obci[klic] = bod
                 bod = body_obci[klic]
                 if bod:
                     body_knihy[bod] += 1
-                mapa.zapis(bod or bod_fary, not bod, nazev, r)
+                mapa.zapis(bod or bod_fary, not bod, nazev, r, radek)
             if not obce_radku:
-                mapa.zapis(bod_fary, True, "", r)
+                mapa.zapis(bod_fary, True, "", r, radek)
         mapa.kniha_pero(bod_fary or (body_knihy.most_common(1)[0][0] if body_knihy else None), knihy[i])
         for r in vyklady:
             for soubor in sorted(mista.get((r[0], r[1]), ())):
