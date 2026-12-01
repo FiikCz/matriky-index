@@ -19,14 +19,17 @@ import unicodedata
 MODEL_EFFORT = re.compile(r"\b(?=[a-z0-9.-]*[0-9-])[a-z][a-z0-9.]*(?:-[a-z0-9.]+)*/([a-z]+|[0-9]+)\b", re.I)
 # Produkt smí stát vedle id modelu, který v něm četl („Copilot gpt-4.1/neuvedeno“).
 PRODUKT = re.compile(r"\b(chatgpt|copilot|perplexity)\b", re.I)
+# Poznámka o tom, co model četl („…, výřez claude-opus-5-5/xhigh 2026-11-04“), není jméno čtenáře.
+POZNAMKA = re.compile(r"\bvýřez\w*", re.I)
 
 
 def ctenar(cetl):
     """Jméno člověka v cetl, bez modelu, data a poznámky v závorce („Jan Novák + claude-opus-5-5/xhigh 2026-11-05“
-    → „Jan Novák“); prázdné, když řádek četl jen model."""
-    t = re.sub(r"\([^)]*\)", " ", MODEL_EFFORT.sub(" ", cetl))
-    t = PRODUKT.sub(" ", re.sub(r"\d{4}(?:-\d{2}){0,2}", " ", t))
-    return " ".join(t.replace("+", " ").replace(",", " ").split())
+    → „Jan Novák“); prázdné, když řádek četl jen model. Závorka může být neuzavřená, když „ověřil“ uvnitř ní
+    rozdělilo cetl („model (z rodokmenu, přeneseno …, ověřil model …)“)."""
+    t = re.sub(r"\([^)]*(?:\)|$)", " ", MODEL_EFFORT.sub(" ", cetl))
+    t = PRODUKT.sub(" ", POZNAMKA.sub(" ", re.sub(r"\d{4}(?:-\d{2}){0,2}", " ", t)))
+    return " ".join(t.replace("+", " ").replace(",", " ").replace(")", " ").split())
 
 
 def lide_v_cetl(cetl):
