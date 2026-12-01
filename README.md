@@ -12,7 +12,9 @@ při práci na rodokmenu mají ve sloupci `cetl` poznámku „(z rodokmenu …)�
 Skeny se neukládají (lze je kdykoli stáhnout z archivu). Plné exporty z PERO (PAGE XML s obrysy řádků) jsou mimo git.
 
 **Prohlížení bez gitu: [pe-pan.github.io/matriky-index](https://pe-pan.github.io/matriky-index/)** – knihy podle oblasti a
-archivu, hledání v přečtených zápisech, strojový text stránek s opravami a výklady. Stránku (`web/index.html`) i její data
+archivu, hledání v přečtených zápisech, strojový text stránek s opravami a výklady a
+[mapa čtení](https://pe-pan.github.io/matriky-index/#mapa) (kde leží přečtené zápisy, barva podle přispěvatele nebo
+modelu, knihy se strojovým textem). Stránku (`web/index.html`) i její data
 vyrábí `python tools/web.py` (GitHub Action `pages.yml` po každém pushi do `main`; lokálně `python tools/web.py` a
 `python -m http.server -d _site`). U zápisu přečteného víckrát (stejný snímek, datum a typ) ukazuje nejnovější čtení
 a starší na rozkliknutí.
@@ -99,6 +101,7 @@ tools/
   pero_import.py  převod exportu z PERO do knihy/…
   prehled.py      vygeneruje PREHLED.md
   z_issue.py      převod issue z formuláře Nové čtení na data (workflow cteni-z-issue.yml)
+  ruian_body.py   definiční body částí obcí z RÚIAN pro mapu čtení (ciselniky/ruian_casti_obci_body.tsv)
   web.py          vyrobí webovou stránku indexu do _site/ (GitHub Pages), i soubory po obcích s okresem podle RÚIAN
   pero/           balik.py (skeny do balíků ≤ 9,4 MB), pero.js (nahrávání a export ve stránce PERO) – viz PERO.md
   scan/           stahování skenů: pfl.py (Porta fontium podle snímku, i pozemkové knihy a urbáře adresou knihy; pf_snimky.py = snimky.tsv knihy), ebget.py (eBadatelna SOA Praha), zget.py + rzip.py (VČA Zámrsk; vcakniha.py = celá kniha pro PERO),

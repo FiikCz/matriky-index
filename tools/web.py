@@ -6,8 +6,8 @@ Writes <out>/index.html (copied from web/index.html), <out>/data/knihy.json (one
 and <out>/data/vyklad.json (all eye-read entries and interpretations, rows referring to a book by its position in
 knihy.json), <out>/data/obce/<obec>.json (one village's eye-read entries and interpretations with their books, so a
 search by village need not download precteno.json) with the list of villages <out>/data/obce.json (with vyskyty: archive
-and parish of the books the entries come from), and copies knihy/ so the page can load a book's OCR and corrections on
-demand. Run by the GitHub Action .github/workflows/pages.yml on every push to main; locally: python tools/web.py &&
+and parish of the books the entries come from), <out>/data/mapa.json (entries per village point for the map, see
+mapa_json) and copies knihy/ so the page can load a book's OCR and corrections on demand. Run by the GitHub Action .github/workflows/pages.yml on every push to main; locally: python tools/web.py &&
 python -m http.server -d _site.
 
 Villages of one name: where RÚIAN (ciselniky/ruian_casti_obci.tsv) knows the name in several districts, an entry goes
@@ -27,11 +27,14 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from cteni import stavy  # noqa: E402
+from cteni import MODEL_EFFORT, kdo_cetl, stavy  # noqa: E402
 from mapa import kniha as kniha_mapy  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 RUIAN = REPO / "ciselniky" / "ruian_casti_obci.tsv"
+RUIAN_BODY = REPO / "ciselniky" / "ruian_casti_obci_body.tsv"
+SPRAVCE = "pe-pan"
+MODELY = ("Opus", "Sonnet", "jiný model")
 csv.field_size_limit(10_000_000)
 
 # Region of the country an archive covers; the national archive and FamilySearch hold books from everywhere.
@@ -145,6 +148,107 @@ def okres_obce(klic, vaha, ruian):
     return o1 if v1 >= max(vaha.values()) / 2 and v1 > v2 else None
 
 
+def nacti_polohy():
+    """Definiční body z RÚIAN: ({klíč části obce: [bod]}, {klíč obce: [bod]}); bod = (okres, klíč obce, lat, lon,
+    název). Bod obce je střed jejích částí."""
+    body = {r[0]: (float(r[1]), float(r[2])) for r in read_tsv(RUIAN_BODY) if len(r) >= 3}
+    casti, obce = collections.defaultdict(list), collections.defaultdict(list)
+    for r in read_tsv(RUIAN):
+        if len(r) >= 5 and r[0] in body:
+            casti[klic_obce(r[1])].append((r[4], klic_obce(r[2]), *body[r[0]], r[1]))
+            obce[(r[3], r[2], r[4])].append(body[r[0]])
+    stredy = collections.defaultdict(list)
+    for (_, nazev, okres), b in obce.items():
+        stredy[klic_obce(nazev)].append((okres, klic_obce(nazev), round(sum(x[0] for x in b) / len(b), 5),
+                                         round(sum(x[1] for x in b) / len(b), 5), nazev))
+    return casti, stredy
+
+
+def poloha(klic, vaha, ruian, polohy):
+    """Bod obce nebo fary, nebo None. Část obce se bere jen v okrese, který jí určí ostatní obce knihy (okres_obce):
+    stejný název jinde v republice by tečku zanesl daleko od knihy. Jinak „obec-část“ (Praha-Nové Město) a celá obec,
+    obojí jen jednoznačné a v okrese, který kniha zná. Název, který nesedí celý, se zkracuje zprava („Praha Nové Město
+    – sv. Jindřich“ → Praha-Nové Město)."""
+    casti, obce = polohy
+
+    def v_knize(okres):
+        return not vaha or vaha.get(okres, 0) > 0
+
+    slova = klic.split("-")
+    for n in range(len(slova), 0, -1):
+        k = "-".join(slova[:n])
+        okres = okres_obce(k, vaha, ruian)
+        kandidati = [p for p in casti.get(k, ()) if okres and p[0] == okres]
+        if len(kandidati) > 1:
+            kandidati = [p for p in kandidati if p[1] == k]
+        if len(kandidati) == 1:
+            return kandidati[0]
+        for j in range(1, n):
+            obec, cast = "-".join(slova[:j]), "-".join(slova[j:n])
+            kandidati = [p for p in casti.get(cast, ()) if p[1] == obec and v_knize(p[0])]
+            if len(kandidati) == 1:
+                return kandidati[0]
+        kandidati = [p for p in obce.get(k, ()) if v_knize(p[0])]
+        if len(kandidati) == 1:
+            return kandidati[0]
+    return None
+
+
+def model_cteni(cetl):
+    """Index do MODELY podle prvního modelu v cetl."""
+    m = MODEL_EFFORT.search(cetl)
+    nazev = m[0].lower() if m else ""
+    return 0 if "opus" in nazev else 1 if "sonnet" in nazev else 2
+
+
+class Mapa:
+    """Počty zápisů po bodech mapy. Bod je část obce z RÚIAN; zápis bez dohledatelné obce jde na bod fary knihy
+    s příznakem přibližné polohy. Skupina = (čtenář, model, typ, desetiletí): stránka z nich filtruje a barví."""
+
+    def __init__(self):
+        self.ctenari = collections.Counter()
+        self.body = {}  # (lat, lon, přibližně) -> {"bod": …, "nazvy": set, "skupiny": Counter}
+        self.pero = {}  # (lat, lon) -> {"bod": …, "knihy": […]}
+        self.bez_polohy = 0
+
+    def zapis(self, bod, priblizne, nazev, r):
+        if not bod:
+            self.bez_polohy += 1
+            return
+        ctenar = kdo_cetl(r[7]) or SPRAVCE
+        self.ctenari[ctenar] += 1
+        b = self.body.setdefault((bod[2], bod[3], priblizne), {"bod": bod, "nazvy": set(),
+                                                                "skupiny": collections.Counter()})
+        if nazev:
+            b["nazvy"].add(nazev)
+        rok_zapisu = re.search(r"(?<!\d)(1[4-9]\d\d)(?!\d)", r[1])
+        dekada = int(rok_zapisu[1]) // 10 * 10 if rok_zapisu else 0
+        typ = r[2] if r[2] in ("N", "O", "Z", "P", "S", "K") else "J"
+        b["skupiny"][(ctenar, model_cteni(r[7]), typ, dekada)] += 1
+
+    def kniha_pero(self, bod, kniha):
+        if bod and kniha["ocr_radku"]:
+            self.pero.setdefault((bod[2], bod[3]), {"bod": bod, "knihy": []})["knihy"].append(
+                [kniha["id"], kniha["nazev"], kniha["ocr_stran"], kniha["ocr_radku"], kniha["opravy"]])
+
+    def json(self):
+        """{ctenari: [jméno] od nejvíc zápisů, modely, body: [{lat, lon, nazev, okres, nazvy, pribl?, g: [[čtenář,
+        model, typ, desetiletí, počet]]}], pero: [{lat, lon, nazev, okres, knihy: [[id, název, stran, řádků, oprav]]}],
+        bez_polohy}"""
+        ctenari = [c for c, _ in self.ctenari.most_common()]
+        poradi = {c: i for i, c in enumerate(ctenari)}
+        body = []
+        for (lat, lon, priblizne), b in self.body.items():
+            bod = {"lat": lat, "lon": lon, "nazev": b["bod"][4], "okres": b["bod"][0], "nazvy": sorted(b["nazvy"])[:8],
+                   "g": [[poradi[c], m, t, d, n] for (c, m, t, d), n in sorted(b["skupiny"].items())]}
+            if priblizne:
+                bod["pribl"] = 1
+            body.append(bod)
+        pero = [{"lat": lat, "lon": lon, "nazev": p["bod"][4], "okres": p["bod"][0], "knihy": p["knihy"]}
+                for (lat, lon), p in self.pero.items()]
+        return {"ctenari": ctenari, "modely": list(MODELY), "body": body, "pero": pero, "bez_polohy": self.bez_polohy}
+
+
 
 def cteni(d, ocr):
     """Machine readings of the book for the viewer: [{soubor, stranky, popis}], PERO first."""
@@ -170,6 +274,7 @@ def main():
     (out / "data").mkdir(parents=True)
 
     ruian = nacti_ruian()
+    polohy, mapa = nacti_polohy(), Mapa()
     knihy, precteno, vyklad = [], [], []
     # file key -> {"nazvy": set, "okresy": set, "precteno": [(book index, row, stav, readers)], "vyklad": [(book, row)]}
     obce = {}
@@ -229,8 +334,12 @@ def main():
         vaha = vaha_okresu(obce_farnosti[farnost] if farnost else klice, ruian)
         okresy = {}  # village key -> its district by this book
         mista = {}  # (snimek, datum) -> village files, to file an interpretation under its entry's villages
+        body_obci = {}  # village key -> its map point by this book
+        bod_fary = poloha(farnost[1], vaha, ruian, polohy) if farnost else None
+        body_knihy = collections.Counter()
         for r, (st, n) in zip(rows, stavy_knihy):
-            for klic, nazev in obce_zapisu(r[3]).items():
+            obce_radku = obce_zapisu(r[3])
+            for klic, nazev in obce_radku.items():
                 if klic not in okresy:
                     okresy[klic] = okres_obce(klic, vaha, ruian)
                 okres = okresy[klic]
@@ -241,6 +350,15 @@ def main():
                     o["okresy"].add(okres)
                 o["precteno"].append((i, r, st, n))
                 mista.setdefault((r[0], r[1]), set()).add(soubor)
+                if klic not in body_obci:
+                    body_obci[klic] = poloha(klic, vaha, ruian, polohy)
+                bod = body_obci[klic]
+                if bod:
+                    body_knihy[bod] += 1
+                mapa.zapis(bod or bod_fary, not bod, nazev, r)
+            if not obce_radku:
+                mapa.zapis(bod_fary, True, "", r)
+        mapa.kniha_pero(bod_fary or (body_knihy.most_common(1)[0][0] if body_knihy else None), knihy[i])
         for r in vyklady:
             for soubor in sorted(mista.get((r[0], r[1]), ())):
                 obec(soubor)["vyklad"].append((i, r))
@@ -286,6 +404,7 @@ def main():
             seznam[klic]["vyskyty"] = [{**v, "knihy": len(v["knihy"])}
                                        for v in sorted(vyskyty.values(), key=lambda v: (-v["zapisu"], v["farnost"]))]
     dump("obce.json", seznam)
+    dump("mapa.json", mapa.json())
     shutil.copy(REPO / "web" / "index.html", out / "index.html")
     shutil.copytree(REPO / "knihy", out / "knihy", ignore=shutil.ignore_patterns("testy"))
     (out / ".nojekyll").write_text("", encoding="utf-8")

@@ -6,3 +6,7 @@ Zdroj: ČÚZK, číselníky ISÚI (`UI_CAST_OBCE`, `UI_OBEC`, `UI_OKRES`, https:
 data pod licencí CC BY 4.0. Obnovení: zkopírovat aktuální soubor z Mapy matrik.
 
 `tools/web.py` podle něj u stejnojmenných obcí pozná okres a soubory obcí na webu pojmenuje `<obec>-<okres>`.
+
+`ruian_casti_obci_body.tsv` – definiční body částí obcí (kód, zeměpisná šířka a délka ve WGS84) pro mapu čtení na webu.
+Zdroj: mapová služba ČÚZK RÚIAN, vrstva CastObce (https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/11),
+otevřená data pod licencí CC BY 4.0, stav k 1. 12. 2026. Obnovení: `python tools/ruian_body.py`.
