@@ -92,6 +92,7 @@ POSOUDIT = {
     "nizka-jistota": "velký podíl zápisů s nízkou jistotou",
     "slaby-model": "starý zápis čtený slabším modelem nebo s nízkým effortem",
     "baba-muz": "porodní bába s mužským křestním jménem",
+    "odkaz-na-zapis": "osoby nebo ostatni berou údaj z jiného zápisu nebo ztotožňují osoby",
 }
 VELKY_PR = 150
 NIZKA_JISTOTA_PODIL = 0.3
@@ -103,6 +104,25 @@ VYKLAD_SLOVA = re.compile(r"\b(sestr(?:a|y|u|o|ou|ám|ách|ami)|sester|sestř(?:
                           r"neteř\w*|synov[ec]\w*|sestřenic\w*|bratran\w*|totožn\w*|ztotožn\w*|před(?:ek|k\w+)|"
                           r"praděd\w*|prabab\w*|prapra\w*|rodokmen\w*|pravděpodobně|nejspíš|tentýž|tatáž|náš|naše\w*|"
                           r"můj|moje\w*)\b", re.I)
+# Údaj převzatý z jiného zápisu nebo ztotožnění osob („matka podle zápisu 8/1822 dcera …“, „ženich asi Franz Pazitka
+# ze sňatku 7. 2. 1832“, „častý svědek“, „druhé dítě téže matky (1840 Anna)“, „rodina Czmiel“, „= rodina báby“) je
+# výklad. Vzory jsou úzké, protože doslovné zápisy znají „téže matky“ u dvojčat, „hlavu rodiny“ ve sčítání,
+# příjmení Rodina a „podle sn. 294“ u roku ze záhlaví sousední strany.
+ODKAZ_NA_ZAPIS = re.compile(
+    r"\bpodle\s+zápisu\s+(?:z\s+)?\d|\bpodle\s+sn\.?\s*\d+\s*:|"
+    r"\bčast(?:ý|á|é)\s+(?:svěd\w*|kmot\w*)|"
+    r"\bté[žz]e\s+(?:matky|rodiny)\b[^;|]{0,20}?\b1\d{3}\b|\b1\d{3}\s+u\s+té[žz]e\s+matky|"
+    r"(?-i:\brodin(?:a|y|u|ou)\s+[A-ZČŘŠŽ][a-zá-ž]+)|=\s*rodin\w*|\(rodin(?:a|y)\b|"
+    r"\b(?:jiná|naše|celá|stejná|tatáž|téže)\s+rodin\w*|\brodin\w*\s+(?:\w+\s+)?vymřel\w*|"
+    r"\b(?:zemřel\w*|pohřben\w*)\s+(?:týž|téhož)\s+dne?\s+jako\b|\bnespojovat\b|"
+    r"\b(?:možn\w*|asi|snad|patrně|nejspíš)\s+(?:\w+/)?příbuzn\w*|\bpříbuzn\w*\s*\?|"
+    r"\b(?:ženich|nevěsta|otec|matka|kmotr\w*|svěd\w*|zemřel\w*)\s+(?:je\s+)?(?:asi|snad|patrně|nejspíš)\s+"
+    r"(?:otec|matka|syn|dcera|bratr|sestra|manžel\w*|vdov\w*|(?-i:[A-ZČŘŠŽ][a-zá-ž]+))\b|"
+    r"\b(?:ženich|nevěsta)\s+(?:je\s+)?(?:otec|matka)\s+(?-i:[A-ZČŘŠŽ])|"
+    r"\bze?\s+sňatku\s+\d|\b1\.\s+sňatek\s+\d|"
+    r"\b(?:bratr|sestr|syn|dcer|otec|matk|manžel|vdov)\w*\s+(?:z\s+)?předchozího\b|"
+    r"\bsprávně\s+(?:asi|snad|patrně|nejspíš)\b",
+    re.I)
 # Porodní bába je vždy žena. Matrika ji ale často píše v mužském tvaru („(zk.) Kohout Frant.“, „Anna Havlíček“) a
 # mužské křestní jméno v zápisu pak bývá chybné čtení (František Kohout místo Františka Kohoutová). Bere se jen text
 # za slovem bába / obstetrix / Hebamme do konce pole (čárka, středník, |, /, další [rubrika]) nebo do slova, za kterým
@@ -541,6 +561,9 @@ def posouzeni_pr(zaklad, zmeny, pridane, h):
             h.posud("duplicita", kde, f"zápis {snimek} {datum} {typ} se stejnými osobami od téhož čtenáře už v knize je")
         if m := VYKLAD_SLOVA.search(f"{osoby} {ostatni}"):
             h.posud("vyklad-v-osobach", kde, f"„{m[0]}“ – je to v zápisu, nebo výklad?")
+        if m := ODKAZ_NA_ZAPIS.search(f"{osoby} {ostatni}"):
+            h.posud("odkaz-na-zapis", kde, f"„{m[0]}“ – údaj z jiného zápisu nebo ztotožnění osob? Do indexu patří jen "
+                                           f"to, co stojí v tomto zápisu")
         for m in BABA.finditer(KNEZ_BABA.sub("bába:", f"{osoby}; {ostatni}")):
             if BABA_JEN_PRIJMENI.fullmatch(m[1]):
                 continue
