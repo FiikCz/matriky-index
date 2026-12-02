@@ -2,9 +2,9 @@
 
 Stav k 2. 12. 2026 (generuje `python tools/prehled.py`).
 
-- **2193 knih** (matrika 2070, sčítání lidu 57, pozemková kniha 29, policejní přihlášky 13, indikační skica stabilního katastru 8, soupis poddaných 3, berní rula 3, noviny 3, kniha smluv 3, kmenové listiny (Musterlisten) 1, urbář 1, kronika 1, náhrobky 1)
+- **2216 knih** (matrika 2093, sčítání lidu 57, pozemková kniha 29, policejní přihlášky 13, indikační skica stabilního katastru 8, soupis poddaných 3, berní rula 3, noviny 3, kniha smluv 3, kmenové listiny (Musterlisten) 1, urbář 1, kronika 1, náhrobky 1)
 - **11 947 stran** převedených strojově (PERO OCR), **2 329 696 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **72 900 zápisů přečtených očima**: narození 26376, sňatky 14849, úmrtí 28117, převody gruntů 154, soupisy 2249, jiné 1115
+- **96 350 zápisů přečtených očima**: narození 38915, sňatky 17600, úmrtí 36277, převody gruntů 154, soupisy 2249, jiné 1115
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -1000,7 +1000,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Kolín, židovská matrika Z 1847–1865 (NA HBMa inv. 835)](https://zayt.org/collections/jewish-registers-1784-1949/z-835) | matrika | 1847–1865 |  |  | 5 (J 2 Z 3) |
 | [Kolín, židovská matrika Z 1866–1915, 1917–1949, NA HBMa inv. 836](https://zayt.org/collections/jewish-registers-1784-1949/z-836) | matrika | 1866–1915 |  |  | 1 (Z 1) |
 
-## SOA Praha – eBadatelna (275)
+## SOA Praha – eBadatelna (298)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
@@ -1008,6 +1008,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Tachlovice 04 – NOZ 1719–1754](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10214) | matrika | 1719–1754 |  |  | 1 (N 1) |
 | [Tachlovice 27 (Vysoký Újezd, okr. Beroun: N 1818–1856, O 1819–1891, Z 1818–1880)](https://ebadatelna.soapraha.cz/d/10237/) | matrika | 1818–1891 |  |  | 6 (N 1 O 1 Z 4) |
 | [Tachlovice 28 (Vysoký Újezd, okr. Beroun: N 1857–1882)](https://ebadatelna.soapraha.cz/d/10238/) | matrika | 1857–1882 |  |  | 1 (N 1) |
+| [Nové Strašecí 16, N Pecínov 1841–1854 s rejstříkem (id 10275)](https://ebadatelna.soapraha.cz/d/10275/) | matrika |  |  |  | 1 (N 1) |
 | [Nové Strašecí 20 (Ruda: N 1784–1817, O 1784–1840, Z 1784–1820)](https://ebadatelna.soapraha.cz/d/10279/) | matrika |  |  |  | 2 (N 2) |
 | [Odolena Voda 04 – N 1761–1784 (s rejstříkem na konci)](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10495) | matrika | 1761–1784 |  |  | 1 (N 1) |
 | [Okrouhlice 01, kniha narozených farnosti Okrouhlice 1740–1802](https://ebadatelna.soapraha.cz/d/10601/) | matrika | 1740–1802 |  |  | 2 (N 2) |
@@ -1061,6 +1062,9 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Solopysky 04 – N 1767–1787](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12292) | matrika | 1767–1787 |  |  | 1 (N 1) |
 | [Solopysky 02 – N 1691–1743](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12294) | matrika | 1691–1743 |  |  | 1 (N 1) |
 | [Solopysky 13 – O 1734–1784](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12295) | matrika | 1734–1784 |  |  | 2 (O 2) |
+| [Srbeč 01 – N/O/Z fary Srbeč 1784–1798](https://ebadatelna.soapraha.cz/d/12324/) | matrika | 1784–1798 |  |  | 1177 (N 614 O 123 Z 440) |
+| [Srbeč 02 – N/O/Z Bdín 1799–1859](https://ebadatelna.soapraha.cz/d/12325/) | matrika | 1799–1859 |  |  | 1047 (N 530 O 94 Z 423) |
+| [Srbeč 06 – N/O/Z Srbeč 1799–1846](https://ebadatelna.soapraha.cz/d/12329/) | matrika | 1799–1846 |  |  | 1422 (N 704 O 161 Z 557) |
 | [Střezimíř 20, Z 1834–1892](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12578) | matrika | 1834–1892 |  |  | 1 (Z 1) |
 | [Střezimíř 13, Z 1805–1833](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12584) | matrika | 1805–1833 |  |  | 1 (Z 1) |
 | [Střezimíř 03, N 1760–1795](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12595) | matrika | 1760–1795 |  |  | 4 (N 4) |
@@ -1101,6 +1105,8 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Lysá nad Labem 52, Z 1860–1932, Zi 1860–1932](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14382) | matrika |  |  |  | 1 (Z 1) |
 | [Ovčáry 30 – O 1868–1949](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15034) | matrika | 1868–1949 |  |  | 1 (O 1) |
 | [Ovčáry 31 – O 1900–1949](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15035) | matrika | 1900–1949 |  |  | 1 (O 1) |
+| [Mšec 32, O Mšec 1893–1945 (id 15476)](https://ebadatelna.soapraha.cz/d/15476/) | matrika |  |  |  | 1 (O 1) |
+| [Mšec 34 – O 1880–1949 (Mšecké Žehrovice)](https://ebadatelna.soapraha.cz/d/15478/) | matrika |  |  |  | 1 (O 1) |
 | [Poděbrady 84 – Z 1837–1949, Přední Lhota](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15570) | matrika | 1837–1949 |  |  | 1 (Z 1) |
 | [Poděbrady 85 – Z 1837–1949](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15571) | matrika | 1837–1949 |  |  | 10 (Z 10) |
 | [Poděbrady 86 – Z 1941–1949](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15572) | matrika | 1941–1949 |  |  | 1 (Z 1) |
@@ -1255,9 +1261,26 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Zbečno 16 (8861, Z Zbečno 1784–1877)](https://ebadatelna.soapraha.cz/d/8861/) | matrika |  |  |  | 1 (Z 1) |
 | [matrika narozených Zbečno – Račice 1784–1878 (Zbečno 18)](https://ebadatelna.soapraha.cz/d/8863/) | matrika |  |  |  | 1 (N 1) |
 | [Zbraslavice 04, N 1778–1805](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8879) | matrika | 1778–1805 |  |  | 1 (N 1) |
+| [Mšec 01 – N/O/Z 1676–1707](https://ebadatelna.soapraha.cz/d/8933/) | matrika | 1676–1707 |  |  | 3144 (N 2048 O 321 Z 775) |
+| [Mšec 02 – N 1708–1747, O 1708–1777, Z 1708–1752](https://ebadatelna.soapraha.cz/d/8934/) | matrika | 1708–1777 |  |  | 7090 (N 3395 O 1213 Z 2482) |
+| [Mšec 03 – N 1747–1777, Z 1752–1777](https://ebadatelna.soapraha.cz/d/8935/) | matrika | 1747–1777 |  |  | 5366 (N 3018 Z 2348) |
+| [Mšec 05 – N 1778–1787](https://ebadatelna.soapraha.cz/d/8937/) | matrika | 1778–1787 |  |  | 901 (N 901) |
+| [Mšec 06 – O 1778–1787](https://ebadatelna.soapraha.cz/d/8938/) | matrika | 1778–1787 |  |  | 161 (O 161) |
+| [Mšec 08 – N/O/Z 1784–1798](https://ebadatelna.soapraha.cz/d/8940/) | matrika | 1784–1798 |  |  | 1476 (N 775 O 140 Z 561) |
+| [Mšec 10 – N 1799–1814, O 1799–1823, Z 1799–1823](https://ebadatelna.soapraha.cz/d/8942/) | matrika | 1799–1823 |  |  | 1250 (N 540 O 143 Z 567) |
+| [Mšec 13 – N 1834–1865 (Mšec / Kornhaus)](https://ebadatelna.soapraha.cz/d/8945/) | matrika |  |  |  | 6 (N 6) |
+| [Mšec 15 – O 1824–1863](https://ebadatelna.soapraha.cz/d/8947/) | matrika | 1824–1863 |  |  | 391 (O 391) |
+| [Mšec 17 – Z 1824–1850 (Mšec, něm. Kornhaus; v rejstříku Mšec 21 značeno „O“)](https://ebadatelna.soapraha.cz/d/8949/) | matrika |  |  |  | 3 (Z 3) |
+| [Mšec 19 – index narozených 1676–1915 (fara Mšec)](https://ebadatelna.soapraha.cz/d/8951/) | matrika |  |  |  | 1 (N 1) |
+| [Mšec 22 – N 1866–1890 (Mšec, něm. Kornhaus)](https://ebadatelna.soapraha.cz/d/8954/) | matrika |  |  |  | 3 (N 3) |
+| [Mšec 24 – N 1846–1885 (Mšecké Žehrovice)](https://ebadatelna.soapraha.cz/d/8956/) | matrika |  |  |  | 1 (N 1) |
+| [Mšec 25 – O 1864–1893 (Mšec)](https://ebadatelna.soapraha.cz/d/8957/) | matrika |  |  |  | 1 (O 1) |
+| [Mšec 27 – Z 1878–1914 (Mšec; v rejstříku Mšec 21 značeno „B2“)](https://ebadatelna.soapraha.cz/d/8959/) | matrika |  |  |  | 4 (Z 4) |
 | [Zbraslavice 11, Z 1778–1807 (s rejstříkem)](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8960) | matrika | 1778–1807 |  |  | 2 (Z 2) |
 | [Zdebuzeves 03 – N 1812–1829 (Kniha narozených, III.)](https://ebadatelna.soapraha.cz/d/9077/) | matrika | 1812–1829 |  |  | 6 (N 6) |
+| [Kovanec-ev 01, N 1784–1807, O 1785–1849, Z 1784–1835, evangelický farní úřad Kovanec (id 9173)](https://ebadatelna.soapraha.cz/d/9173/) | matrika |  |  |  | 2 (N 1 O 1) |
 | [Mukařov-PH 05 – N 1806–1827 s rejstříkem (Buda, Mukařov, Babice, Žernovka, Svojetice, Tehovec, Strašín, Srbín, Louňovice)](https://ebadatelna.soapraha.cz/d/9175/) | matrika | 1806–1827 |  |  | 1 (N 1) |
+| [Kovanec-ev 02, N 1807–1838, evangelický farní úřad Kovanec (id 9199)](https://ebadatelna.soapraha.cz/d/9199/) | matrika |  |  |  | 1 (N 1) |
 | [Načeradec 08, N 1842–1855](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9402) | matrika | 1842–1855 |  |  | 1 (N 1) |
 | [Načeradec 11, O 1784–1818](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9405) | matrika | 1784–1818 |  |  | 1 (O 1) |
 | [Načeradec 14, O 1842–1874](https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9408) | matrika | 1842–1874 |  |  | 2 (O 2) |
@@ -2011,6 +2034,36 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Náchod, inv. č. 1352, Z 1900–1902, 1905–1949 (index 1905–1912)](https://vademecum.nacr.cz/vademecum/permalink?xid=07f0ee74-aa22-4e76-b5e4-046e37da47fd) | matrika | 1900–1902, 1905–1949 |  |  | 2 (Z 2) |
 | [Soupis poddaných podle víry z roku 1651 – Hradecko-Bydžovsko (edice NA)](https://www.nacr.cz/wp-content/uploads/2019/02/Hradecko-Bydzovsko_cele_H_zamceno.pdf) | soupis poddaných | 1651 |  |  | 1 (S 1) |
 
+## zob (1)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
+
+## cuzk (8)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Pulice (Gross Pulitz a Klein Pulitz), indikační skica 1840, Hradecký kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=HRA372018400) | indikační skica stabilního katastru | 1840 |  |  | 4 (K 4) |
+| [Libákovice (Libaken), indikační skica 1838, Klatovský kraj; ves na zvláštním listu (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=KLA222018380) | indikační skica stabilního katastru | 1838 |  |  | 5 (K 5) |
+| [Svojšice (Swoischitz) s Novou Vsí (Neudorf), indikační skica 1841, Kouřimský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=KRM398018410) | indikační skica stabilního katastru | 1841 |  |  | 5 (K 5) |
+| [Malý Bor (Klein Bor), indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA043018370) | indikační skica stabilního katastru | 1837 |  |  | 1 (K 1) |
+| [Malé Hydčice, indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA188018370) | indikační skica stabilního katastru | 1837 |  |  | 4 (K 4) |
+| [Defurovy Lažany (Laschan Desfours), indikační skica 1837, Prácheňský kraj; ves na zvláštním listu (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA330018370) | indikační skica stabilního katastru | 1837 |  |  | 4 (K 4) |
+| [Maňovice (Maniowitz), indikační skica 1837, Prácheňský kraj; ves na zvláštním listu ve větším měřítku (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA380018370) | indikační skica stabilního katastru | 1837 |  |  | 3 (K 3) |
+| [Dol (u Sedlic), indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA426018370) | indikační skica stabilního katastru | 1837 |  |  | 3 (K 3) |
+
+## ndk (6)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Berní rula 12, Kraj Hradecký, díl I (edice V. Pešák, Praha 1951)](https://ndk.cz/uuid/uuid:a01e9e00-451f-11e2-9b88-005056827e51) | berní rula | 1654 |  |  | 5 (S 5) |
+| [Berní rula 27, Kraj Prácheňský, díl I (edice A. Haas, Praha 1954)](https://ndk.cz/uuid/uuid:b8718900-451e-11e2-b246-005056827e52) | berní rula | 1654 |  |  | 58 (S 58) |
+| [Berní rula 28, Kraj Prácheňský, díl II (edice A. Haas, Praha 1954)](https://ndk.cz/uuid/uuid:0b4b7220-4520-11e2-b246-005056827e52) | berní rula | 1654 |  |  | 79 (S 79) |
+| [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 16 (1804)](https://ndk.cz/view/uuid:b1942b3d-435d-11dd-b505-00145e5790ea) | noviny | 1804 | 24 | 1840 |  |
+| [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 17 (1805)](https://ndk.cz/view/uuid:b1942b3e-435d-11dd-b505-00145e5790ea) | noviny | 1805 | 52 | 3940 |  |
+| [Včela moravská: časopis včelařů moravských, ročník 1911](https://ndk.cz/uuid/uuid:07f526a5-c85d-4af9-bef0-48764dbec38d) | noviny | 1911 |  |  | 1 (J 1) |
+
 ## zaopava (225)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -2240,33 +2293,3 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Dubicko (fara), N, I-N Bohuslavice, Dubicko, Hrabová, Třeština 1810–1849, sign. Zá IV 5, inv. č. 8380](https://digi.archives.cz/da/permalink/be97a79a-f13c-102f-8255-0050568c0263) | matrika | 1810–1849 |  |  | 3 (N 3) |
 | [Dubicko (fara), N, I-N Bohuslavice, Dubicko, Hrabová, Třeština 1850–1898, sign. Zá IV 7, inv. č. 8382](https://digi.archives.cz/da/permalink/be97f934-f13c-102f-8255-0050568c0263) | matrika | 1850–1898 |  |  | 7 (N 7) |
 | [Dubicko (fara), O, I-O Bohuslavice, Brníčko, Dubicko, Hrabová, Kolšov, Lesnice, Strupšín, Třeština 1784–1809, sign. Zá IV 9, inv. č. 8384](https://digi.archives.cz/da/permalink/be97aa74-f13c-102f-8255-0050568c0263) | matrika | 1784–1809 |  |  | 1 (O 1) |
-
-## zob (1)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
-
-## cuzk (8)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Pulice (Gross Pulitz a Klein Pulitz), indikační skica 1840, Hradecký kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=HRA372018400) | indikační skica stabilního katastru | 1840 |  |  | 4 (K 4) |
-| [Libákovice (Libaken), indikační skica 1838, Klatovský kraj; ves na zvláštním listu (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=KLA222018380) | indikační skica stabilního katastru | 1838 |  |  | 5 (K 5) |
-| [Svojšice (Swoischitz) s Novou Vsí (Neudorf), indikační skica 1841, Kouřimský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=KRM398018410) | indikační skica stabilního katastru | 1841 |  |  | 5 (K 5) |
-| [Malý Bor (Klein Bor), indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA043018370) | indikační skica stabilního katastru | 1837 |  |  | 1 (K 1) |
-| [Malé Hydčice, indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA188018370) | indikační skica stabilního katastru | 1837 |  |  | 4 (K 4) |
-| [Defurovy Lažany (Laschan Desfours), indikační skica 1837, Prácheňský kraj; ves na zvláštním listu (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA330018370) | indikační skica stabilního katastru | 1837 |  |  | 4 (K 4) |
-| [Maňovice (Maniowitz), indikační skica 1837, Prácheňský kraj; ves na zvláštním listu ve větším měřítku (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA380018370) | indikační skica stabilního katastru | 1837 |  |  | 3 (K 3) |
-| [Dol (u Sedlic), indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA426018370) | indikační skica stabilního katastru | 1837 |  |  | 3 (K 3) |
-
-## ndk (6)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Berní rula 12, Kraj Hradecký, díl I (edice V. Pešák, Praha 1951)](https://ndk.cz/uuid/uuid:a01e9e00-451f-11e2-9b88-005056827e51) | berní rula | 1654 |  |  | 5 (S 5) |
-| [Berní rula 27, Kraj Prácheňský, díl I (edice A. Haas, Praha 1954)](https://ndk.cz/uuid/uuid:b8718900-451e-11e2-b246-005056827e52) | berní rula | 1654 |  |  | 58 (S 58) |
-| [Berní rula 28, Kraj Prácheňský, díl II (edice A. Haas, Praha 1954)](https://ndk.cz/uuid/uuid:0b4b7220-4520-11e2-b246-005056827e52) | berní rula | 1654 |  |  | 79 (S 79) |
-| [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 16 (1804)](https://ndk.cz/view/uuid:b1942b3d-435d-11dd-b505-00145e5790ea) | noviny | 1804 | 24 | 1840 |  |
-| [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 17 (1805)](https://ndk.cz/view/uuid:b1942b3e-435d-11dd-b505-00145e5790ea) | noviny | 1805 | 52 | 3940 |  |
-| [Včela moravská: časopis včelařů moravských, ročník 1911](https://ndk.cz/uuid/uuid:07f526a5-c85d-4af9-bef0-48764dbec38d) | noviny | 1911 |  |  | 1 (J 1) |
