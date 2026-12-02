@@ -1612,7 +1612,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [BŘV N12 1868–1877 – narození, Břevnov, kostel sv. Markéty](https://katalog.ahmp.cz/pragapublica/permalink?xid=86686D4CEE6F44B8B1AE147DBC85DDC1) | matrika | 1868–1877 |  |  | 1 (N 1) |
 | [VRŠ O2, Vršovice, kostel sv. Mikuláše, O 1875–1880](https://katalog.ahmp.cz/pragapublica/permalink?xid=8767A1A90BB74EDD97B40B92135BB48D) | matrika |  |  |  | 1 (O 1) |
 | [MGLBŇ Z10 1938 – civilní matrika zemřelých, matriční úřad Praha VIII (Libeň)](https://katalog.ahmp.cz/pragapublica/permalink?xid=8a2a16db1aca43dcb5b1d7ef1d753c98) | matrika | 1938 |  |  | 1 (Z 1) |
-| [AHMP, Žižkov, ŽKR N47b (N 1914–1915)](https://katalog.ahmp.cz/pragapublica/permalink?xid=8b27d83990b949de9122e2b0481481dc) | matrika |  |  |  | 1 (N 1) |
+| [Žižkov – kostel sv. Rocha, ŽKR N47b (N 1914–1915)](https://katalog.ahmp.cz/pragapublica/permalink?xid=8b27d83990b949de9122e2b0481481dc) | matrika |  |  |  | 1 (N 1) |
 | [Praha Nové Město – sv. Jindřich, JCH N11, křty 1742–1757](https://katalog.ahmp.cz/pragapublica/permalink?xid=8BC21D75B54C48069218A1FB24D2CFDB) | matrika | 1742–1757 |  |  | 50 (J 50) |
 | [Žižkov, sv. Roch, ŽKR Z19 (1912–1916)](https://katalog.ahmp.cz/pragapublica/permalink?xid=A106BDE0D37349A1B76D3293D71D6BD1) | matrika |  |  |  | 4 (J 1 Z 3) |
 | [STR Z5 – zemřelí, fara Strahov (Hradčany IV)](https://katalog.ahmp.cz/pragapublica/permalink?xid=A1378F49075F4F3595C8506C4AA55455) | matrika |  |  |  | 1 (Z 1) |

@@ -201,6 +201,7 @@ def nacti_mista():
 SIGNATURA = re.compile(r"^(?:[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ]{2,5}\s+[NOZ]{1,3}\s?\d+\w*|(?:\w+\s+)?inv\..*)$")
 DRUH = r"[NOZD]{1,3}i?(?:\s*[+/]\s*[NOZD]{1,3}i?)*"
 DRUH_ZAPISU = re.compile(rf"^{DRUH}(?:\s+\d{{4}}.*)?$")
+ZKRATKA_ARCHIVU = re.compile(r"[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ]{2,6}")  # „MZA, Batelov, pozemková kniha …“
 PATRON = re.compile(r"^(?:kostel\s+|chrám\s+)?(?:sv\.|svat[éáýí]|Všech svatých|Nanebevzetí|Neposkvrněn|Narození P|Panny Marie"
                     r"|P\. Marie|Nejsvětější)")
 
@@ -265,7 +266,8 @@ def nazev_fary(text):
         holy = _bez_zavorek(cast)
         if SIGNATURA.match(holy) and (m := re.search(r"\(([^)]*)\)", cast)):
             return nazev_fary(m[1])  # „inv. č. 873 (Kostelec nad Černými Lesy, NOZ 1896–1943)“
-        if not holy or SIGNATURA.match(holy) or DRUH_ZAPISU.match(holy) or not (misto := _misto_fary(cast)):
+        if (not holy or SIGNATURA.match(holy) or DRUH_ZAPISU.match(holy) or ZKRATKA_ARCHIVU.fullmatch(holy)
+                or not (misto := _misto_fary(cast))):
             continue
         if " – " not in misto and j + 1 < len(casti) and _patron(casti[j + 1]):
             misto += " – " + _patron(casti[j + 1])
@@ -471,11 +473,13 @@ def model_cteni(cetl):
 
 class Mapa:
     """Počty zápisů po bodech mapy. Bod je část obce z RÚIAN; zápis bez dohledatelné obce jde na bod fary knihy
-    s příznakem přibližné polohy. Skupina = (čtenář, model, typ, desetiletí): stránka z nich filtruje a barví."""
+    s příznakem přibližné polohy. Bod fary, který je zároveň bodem obce, je jeden bod: na mapě by se dva kruhy
+    překryly a horní by skryl spodní. Skupina = (čtenář, model, typ, desetiletí, přibližně): stránka z nich filtruje
+    a barví."""
 
     def __init__(self):
         self.ctenari = collections.Counter()
-        self.body = {}  # (lat, lon, přibližně) -> {"bod": …, "nazvy": set, "skupiny": Counter}
+        self.body = {}  # (lat, lon) -> {"bod": …, "nazvy": set, "radky": {řádek: skupina}, "skupiny": Counter}
         self.pero = {}  # (lat, lon) -> {"bod": …, "knihy": […]}
         self.bez_polohy = 0
 
@@ -484,8 +488,8 @@ class Mapa:
             self.bez_polohy += 1
             return
         ctenar = kdo_cetl(r[7]) or SPRAVCE
-        b = self.body.setdefault((bod[2], bod[3], priblizne), {"bod": bod, "nazvy": set(), "radky": {},
-                                                                "skupiny": collections.Counter()})
+        b = self.body.setdefault((bod[2], bod[3]), {"bod": bod, "nazvy": set(), "radky": {},
+                                                    "skupiny": collections.Counter()})
         if nazev:
             b["nazvy"].add(nazev)
         if radek in b["radky"]:
@@ -494,7 +498,7 @@ class Mapa:
         rok_zapisu = re.search(r"(?<!\d)(1[4-9]\d\d)(?!\d)", r[1])
         dekada = int(rok_zapisu[1]) // 10 * 10 if rok_zapisu else 0
         typ = r[2] if r[2] in ("N", "O", "Z", "P", "S", "K") else "J"
-        skupina = (ctenar, model_cteni(r[7]), typ, dekada)
+        skupina = (ctenar, model_cteni(r[7]), typ, dekada, int(priblizne))
         b["skupiny"][skupina] += 1
         b["radky"][radek] = skupina
 
@@ -505,21 +509,21 @@ class Mapa:
 
     def json(self):
         """{ctenari: [jméno] od nejvíc zápisů, modely, body: [{lat, lon, nazev, okres, nazvy, pribl?, g: [[čtenář,
-        model, typ, desetiletí, počet]], r: [řádek precteno.json], rg: [skupina řádku v g]}], pero: [{lat, lon, nazev,
-        okres, knihy: [[id, název, stran, řádků, oprav]]}], bez_polohy}. Skupinu řádku potřebuje stránka, když zápisy
-        filtruje podle jejich textu (příjmení)."""
+        model, typ, desetiletí, počet, přibližně]], r: [řádek precteno.json], rg: [skupina řádku v g]}], pero: [{lat,
+        lon, nazev, okres, knihy: [[id, název, stran, řádků, oprav]]}], bez_polohy}. pribl = počet zápisů bodu
+        s přibližnou polohou. Skupinu řádku potřebuje stránka, když zápisy filtruje podle jejich textu (příjmení)."""
         ctenari = [c for c, _ in self.ctenari.most_common()]
         poradi = {c: i for i, c in enumerate(ctenari)}
         body = []
-        for (lat, lon, priblizne), b in self.body.items():
+        for (lat, lon), b in self.body.items():
             skupiny = sorted(b["skupiny"].items())
             cislo = {s: i for i, (s, _) in enumerate(skupiny)}
             radky = sorted(b["radky"].items())
             bod = {"lat": lat, "lon": lon, "nazev": b["bod"][4], "okres": b["bod"][0], "nazvy": sorted(b["nazvy"])[:8],
-                   "g": [[poradi[c], m, t, d, n] for (c, m, t, d), n in skupiny],
+                   "g": [[poradi[c], m, t, d, n, p] for (c, m, t, d, p), n in skupiny],
                    "r": [r for r, _ in radky], "rg": [cislo[s] for _, s in radky]}
-            if priblizne:
-                bod["pribl"] = 1
+            if priblizne := sum(n for s, n in skupiny if s[4]):
+                bod["pribl"] = priblizne
             body.append(bod)
         pero = [{"lat": lat, "lon": lon, "nazev": p["bod"][4], "okres": p["bod"][0], "knihy": p["knihy"]}
                 for (lat, lon), p in self.pero.items()]

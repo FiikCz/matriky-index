@@ -8,10 +8,10 @@
 :root {
   --bg: #fbfaf7; --panel: #ffffff; --text: #1f2328; --muted: #646d76; --line: #e3e0d8; --accent: #8a4b16;
   --accent-bg: #f6ede3; --mark: #fff1a8; --fix: #e6f4ea; --fix-line: #2f7d46; --warn: #a3471f;
-  /* Mapa čtení: tři kategorické barvy (pro body na mapě jich víc nejde rozlišit) a šedá pro ostatní. */
   /* Pět barev přispěvatelů (všechny dvojice ověřené validátorem palety, světlý i tmavý režim), správce a ostatní šedě. */
+  /* Světle šedý kruh správce má tmavší okraj: bílý na šedém podkladu mapy v detailu ulic zaniká. */
   --s1: #2a78d6; --s2: #1baf7a; --s3: #eda100; --s4: #008300; --s5: #e34948;
-  --s-spravce: #c2c1ba; --s0: #6f6e69; --ring: #ffffff;
+  --s-spravce: #c2c1ba; --s0: #6f6e69; --ring: #ffffff; --ring-spravce: #6f6e69;
   /* Rok zápisů: jeden odstín, nejstarší (r1) nejsytější. */
   --r1: #0d366b; --r2: #1c5cab; --r3: #2a78d6; --r4: #5598e7; --r5: #86b6ef;
 }
@@ -20,7 +20,7 @@
     --bg: #17191c; --panel: #1f2226; --text: #e6e3dd; --muted: #9aa1a8; --line: #33373c; --accent: #e3a066;
     --accent-bg: #2c241d; --mark: #5b4d12; --fix: #1d3325; --fix-line: #7ccf95; --warn: #f0a37b;
     --s1: #3987e5; --s2: #2bb3a3; --s3: #d4a017; --s4: #1f8f1f; --s5: #e66767;
-    --s-spravce: #4d4d49; --s0: #a3a29b; --ring: #1f2226;
+    --s-spravce: #4d4d49; --s0: #a3a29b; --ring: #1f2226; --ring-spravce: #8b8a84;
     --r1: #cde2fb; --r2: #9ec5f4; --r3: #6da7ec; --r4: #3987e5; --r5: #256abf;
   }
 }
@@ -566,6 +566,7 @@ async function mapa(param, cil = app) {
     const hledac = hledacJmen(f.jmeno), poJmenu = f.jmeno ? "?jmeno=" + encodeURIComponent(f.jmeno) : "";
     const paleta = ["--s1", "--s2", "--s3", "--s4", "--s5"].map(barvaMapy), prsten = barvaMapy("--ring"), text = barvaMapy("--text");
     const sedaSpravce = barvaMapy("--s-spravce"), sedaOstatni = barvaMapy("--s0"), spravce = C.indexOf(SPRAVCE);
+    const prstenSpravce = barvaMapy("--ring-spravce");
     // Barva patří přispěvateli, ne pořadí v místě: pět přispěvatelů s nejvíc zápisy v celém indexu, správce je šedý
     // podklad. Modely mají trojici barev, která se rozliší ve všech dvojicích; čtení bez modelu je neutrální šedá.
     const barvaKdo = new Map(C.map((_, i) => i).filter(i => i !== spravce).slice(0, 5).map((c, i) => [c, paleta[i]]));
@@ -579,26 +580,28 @@ async function mapa(param, cil = app) {
     const mista = [], znacky = [];
     for (const [idx, b] of MAPA.body.entries()) {
       const kdo = new Map(), typ = new Map(), model = M.map(() => 0);
-      let n = 0, rokOd = null, rokDo = null, rokSoucet = 0, sRokem = 0;
+      let n = 0, rokOd = null, rokDo = null, rokSoucet = 0, sRokem = 0, pribl = 0, priblVybraneho = 0;
       // S příjmením se skupiny přepočtou jen ze zápisů, v jejichž osobách nebo ostatním jméno je.
       let skupiny = b.g;
       if (hledac) {
         const pocty = b.g.map(() => 0);
         b.r.forEach((i, j) => { if (hledac(textRadku(i))) pocty[b.rg[j]]++; });
-        skupiny = b.g.map((g, j) => [g[0], g[1], g[2], g[3], pocty[j]]);
+        skupiny = b.g.map((g, j) => [g[0], g[1], g[2], g[3], pocty[j], g[5]]);
       }
-      for (const [c, m, t, d, pocet] of skupiny) {
+      for (const [c, m, t, d, pocet, p] of skupiny) {
         if (!pocet || (f.typ && t !== f.typ)) continue;
         // Mimo barvu podle přispěvatele je vybraný přispěvatel filtr.
         if (f.barva !== "kdo" && vybrany !== null && c !== vybrany) continue;
         if ((od || doo) && (!d || (od && d + 9 < od) || (doo && d > doo))) continue;
         n += pocet; model[m] += pocet;
+        if (p) { pribl += pocet; if (c === vybrany) priblVybraneho += pocet; }
         kdo.set(c, (kdo.get(c) || 0) + pocet);
         typ.set(t, (typ.get(t) || 0) + pocet);
         if (d) { rokOd = Math.min(rokOd ?? d, d); rokDo = Math.max(rokDo ?? d, d + 9); rokSoucet += (d + 5) * pocet; sRokem += pocet; }
       }
       if (!n) continue;
-      const x = { idx, b, n, kdo, typ, model, rokOd, rokDo, popis: "", pocet: n, rok: sRokem ? Math.round(rokSoucet / sRokem) : null };
+      const x = { idx, b, n, kdo, typ, model, rokOd, rokDo, pribl, popis: "", pocet: n, priblPocet: pribl,
+        rok: sRokem ? Math.round(rokSoucet / sRokem) : null };
       mista.push(x);
       // Značka = kruh na mapě; v místě, kde četl správce i jiní přispěvatelé, leží barevný kruh ostatních nad šedým.
       const znacka = (barva, velikost, vrstva) => znacky.push({ x, barva, velikost, vrstva });
@@ -612,6 +615,7 @@ async function mapa(param, cil = app) {
         const jeho = kdo.get(vybrany) || 0;
         x.popis = C[vybrany];
         x.pocet = jeho;
+        x.priblPocet = priblVybraneho;
         if (jeho) znacka(barvaKdo.get(vybrany) || paleta[0], jeho, 1); else { x.kontext = true; znacka(sedaSpravce, 0, 0); }
       } else {
         const odSpravce = kdo.get(spravce) || 0, jini = n - odSpravce;
@@ -635,13 +639,14 @@ async function mapa(param, cil = app) {
     vrstva.clearLayers();
     for (const { x, barva, velikost } of znacky) {
       const b = x.b;
-      const kdo = [...x.kdo].sort((a, c) => c[1] - a[1]);
+      const kdo = [...x.kdo].sort((a, c) => c[1] - a[1]), cele = x.pribl === x.n;
       L.circleMarker([b.lat, b.lon], {
         radius: x.kontext ? 3 : polomer(velikost), fillColor: barva, fillOpacity: x.kontext ? 0.35 : 0.85,
-        color: b.pribl ? text : prsten, weight: b.pribl ? 1.2 : 1.5, dashArray: b.pribl ? "3 3" : null,
+        color: cele ? text : barva === sedaSpravce ? prstenSpravce : prsten, weight: cele ? 1.2 : 1.5, dashArray: cele ? "3 3" : null,
       }).bindTooltip(`${esc(b.nazev)}: ${num(x.n)} zápisů`)
         .bindPopup(`<b>${esc(b.nazev)}</b> <span class="muted">${esc(b.okres)}</span>
-          ${b.pribl ? `<div class="muted">Přibližně – u fary knihy. Obce v zápisech: ${esc(b.nazvy.join(", ") || "neuvedeny")}</div>` : ""}
+          ${cele ? `<div class="muted">Přibližně – u fary knihy. Obce v zápisech: ${esc(b.nazvy.join(", ") || "neuvedeny")}</div>`
+            : x.pribl ? `<div class="muted">Z toho ${num(x.pribl)} přibližně – obec zápisu se nedá dohledat, leží u fary knihy.</div>` : ""}
           <div>${num(x.n)} zápisů${hledac ? ` se jménem „${esc(f.jmeno)}“` : ""}${x.rokOd ? `, ${x.rokOd}–${x.rokDo}` : ""}${x.rok ? ` (průměr ${x.rok})` : ""}</div>
           <table>${kdo.slice(0, 6).map(([c, n]) => `<tr><td>${esc(C[c])}</td><td class="num">${num(n)}</td></tr>`).join("")}
           ${kdo.length > 6 ? `<tr><td class="muted">další přispěvatelé (${kdo.length - 6})</td><td class="num">${num(kdo.slice(6).reduce((s, k) => s + k[1], 0))}</td></tr>` : ""}</table>
@@ -652,7 +657,7 @@ async function mapa(param, cil = app) {
     }
 
     const jeho = mista.filter(x => !x.kontext);
-    const zapisu = jeho.reduce((s, x) => s + x.pocet, 0), pribl = jeho.filter(x => x.b.pribl).reduce((s, x) => s + x.pocet, 0);
+    const zapisu = jeho.reduce((s, x) => s + x.pocet, 0), pribl = jeho.reduce((s, x) => s + x.priblPocet, 0);
     const velikosti = [1, 10, 100, 1000, 10000].map(n => {
       const r = polomer(n);
       return `<svg width="${2 * r + 4}" height="${2 * r + 4}" aria-hidden="true"><circle cx="${r + 2}" cy="${r + 2}" r="${r}" fill="none" stroke="${text}" stroke-width="1"/></svg>${num(n)}`;
@@ -667,7 +672,7 @@ async function mapa(param, cil = app) {
     const tab = jeho.sort((a, b) => b.n - a.n).slice(0, 300);
     const sloupec = f.barva === "rok" ? "Rok" : f.barva === "model" ? "Převládá model" : vybrany !== null ? "Přispěvatel" : "Převládá (bez správce)";
     document.getElementById("mtab").innerHTML = `<table><thead><tr><th>Místo</th><th>Okres</th><th class="num">Zápisů</th><th>${sloupec}</th><th>Poloha</th></tr></thead><tbody>
-      ${tab.map(x => `<tr><td><a href="#misto/${x.idx}${poJmenu}">${esc(x.b.nazev)}</a></td><td>${esc(x.b.okres)}</td><td class="num">${num(x.n)}</td><td>${esc(x.popis)}</td><td>${x.b.pribl ? "přibližně" : "obec"}</td></tr>`).join("")}
+      ${tab.map(x => `<tr><td><a href="#misto/${x.idx}${poJmenu}">${esc(x.b.nazev)}</a></td><td>${esc(x.b.okres)}</td><td class="num">${num(x.n)}</td><td>${esc(x.popis)}</td><td>${x.pribl === x.n ? "přibližně" : x.pribl ? "obec, část přibližně" : "obec"}</td></tr>`).join("")}
       </tbody></table>${mista.length > tab.length ? `<p class="small muted">Prvních ${tab.length} míst podle počtu zápisů.</p>` : ""}`;
   }
   document.getElementById("mf").oninput = kresli;
@@ -685,7 +690,8 @@ async function misto(param) {
   app.innerHTML = `
     <div class="panel"><a href="${esc(posledniMapa)}">← Mapa čtení</a>
       <h2 style="margin:4px 0">${esc(b.nazev)} <span class="small muted">${esc(b.okres)}</span></h2>
-      ${b.pribl ? `<p class="small muted">Přibližná poloha: zápisy, jejichž obec se nedá dohledat, leží u fary knihy. Obce v zápisech: ${esc(b.nazvy.join(", ") || "neuvedeny")}</p>` : ""}
+      ${b.pribl === b.r.length ? `<p class="small muted">Přibližná poloha: zápisy, jejichž obec se nedá dohledat, leží u fary knihy. Obce v zápisech: ${esc(b.nazvy.join(", ") || "neuvedeny")}</p>`
+        : b.pribl ? `<p class="small muted">${num(b.pribl)} z ${num(b.r.length)} zápisů leží u fary knihy přibližně, protože jejich obec se nedá dohledat.</p>` : ""}
       <p>${num(rows.length)} zápisů${jmeno ? ` se jménem „${esc(jmeno)}“` : ""}${rows.length > limit ? ` (zobrazeno prvních ${limit})` : ""}.</p></div>
     <div class="panel">${entryRows(rows.slice(0, limit), jmeno.replace(/,/g, " "), true)}</div>`;
 }
