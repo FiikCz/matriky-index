@@ -212,7 +212,7 @@ cuzk/maly-bor	male-hydcice-no	Malé Hydčice No.	39217	Malé Hydčice	Klatovy	49
 cuzk/maly-bor	maly-bor	Malý Bor		Malý Bor	Klatovy	49.33051	13.65225	navrh	farní obec, 0 km od fary
 cuzk/sedlice	dol	Dol						chybi	nenalezeno
 cuzk/sedlice	dol-n	Dol N.						chybi	nenalezeno
-cuzk/svojsice	nova-ves	Nová Ves						chybi	nenalezeno; Wikidata nic do 25 km od fary
+cuzk/svojsice	nova-ves	Nová Ves	161276	Nová Ves III	Kolín	49.9902	15.03467	overeno	Nová Ves III, část obce Svojšice u Kolína (fara Svojšice)
 familysearch/005686811	mecov	Měčov						chybi	nenalezeno
 familysearch/005686811	trebohostice	Třebohostice	170178	Třebohostice	Strakonice	49.33253	13.86099	navrh	odhad
 familysearch/005686811	zadni-zborovice	Zadní Zborovice	170194	Zadní Zborovice	Strakonice	49.33099	13.8444	navrh	odhad
@@ -1058,7 +1058,7 @@ soapraha/svaty-jan-pod-skalou	luzce	Lužce	89249	Lužce	Beroun	49.98412	14.19672
 soapraha/svaty-jan-pod-skalou	sedlec	Sedlec	160253	Sedlec	Beroun	49.97812	14.13451	navrh	odhad, 1 km od fary
 soapraha/svaty-jan-pod-skalou	vysoky-ujezd	Vysoký Újezd	188441	Vysoký Újezd	Beroun	49.99213	14.2062	navrh	odhad, 6 km od fary
 soapraha/svemyslice	zelenec	Zeleneč	192783	Zeleneč	Praha-východ	50.13362	14.6607	navrh	odhad, 2 km od fary
-soapraha/svojsice	nova-ves	Nová Ves (Svojšice)	80390	Nová Ves	Benešov	49.85107	14.51176	navrh	odhad
+soapraha/svojsice	nova-ves	Nová Ves (Svojšice)	161276	Nová Ves III	Kolín	49.9902	15.03467	overeno	Nová Ves III, část obce Svojšice u Kolína (fara Svojšice)
 soapraha/tachlovice	vysoky-ujezd	Vysoký Újezd	188433	Vysoký Újezd	Benešov	49.81328	14.47632	navrh	odhad, 27 km od fary
 soapraha/tynec-nad-sazavou	bukovany	Bukovany	15822	Bukovany	Benešov	49.82279	14.62428	navrh	odhad, 2 km od fary
 soapraha/tynec-nad-sazavou	krusicany	Krusičany	75400	Krusičany	Benešov	49.80485	14.59959	navrh	odhad, 3 km od fary
