@@ -568,7 +568,7 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 41R	1785-12-15	Z	Svatobořice	zemřelý: Marina (vdova); vdova po + Andreas Wasik (?), Inmann	věk 60; čp. 6; Alter	střední	docek + claude-opus-5-5/medium 2026-11-12	
 41R	1785-12-26	Z	Svatobořice	zemřelý: Anna (dívka); otec Paul Hude[…]zek (?), Viertler	věk 14 dní; čp. 14; gewöhnlich (?) (obvyklá/přirozená smrt)	střední	docek + claude-opus-5-5/medium 2026-11-12	
 41R	1786-01-02	Z	Svatobořice	zemřelý: Apollonia (dívka); otec Frantz Brandis (?), Viertler	věk 2 měs.; čp. 40; gewöhnlich (?) (obvyklá/přirozená smrt); nový rok „Dorf Swatoborzitz Januarius 1786“	střední	docek + claude-opus-5-5/medium 2026-11-12	
-41R	1786-01-03	Z	Svatobořice	zemřelý: Frantz (chlapec); otec Wentzel Wrubel (?), Bauer	věk 1½ roku (?); čp. 59; Blattern (neštovice) – epidemie neštovic I–III/1786	střední	docek + claude-opus-5-5/medium 2026-11-12	
+41R	1786-01-03	Z	Svatobořice	zemřelý: Frantz (chlapec); otec Wentzel Wrubel (?), Bauer	věk 1½ roku (?); čp. 59	střední	docek + claude-opus-5-5/medium 2026-11-12	
 41R	1786-01-04	Z	Svatobořice	zemřelý: Elisabeth (dívka); otec Frantz Kralik (?), Inmann	věk 5 měs.; čp. 41; Blattern	střední	docek + claude-opus-5-5/medium 2026-11-12	
 41R	1786-01-05	Z	Svatobořice	zemřelý: Frantz (chlapec); otec Anton Zampfl (?), Inmann	věk 11 měs.; čp. 69; Blattern	střední	docek + claude-opus-5-5/medium 2026-11-12	
 41R	1786-02-02	Z	Svatobořice	zemřelý: Elisabeth (dívka); otec Joseph Kassan (?), Inmann	věk 6 let; čp. 9; Blattern	střední	docek + claude-opus-5-5/medium 2026-11-12	
@@ -674,7 +674,7 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 46L	1789-08-14	Z	Svatobořice	zemřelý: Zjabka (?) Anton (chlapec); otec Andreas Zjabka (Žabka?), Inmann	věk 2 měs.; čp. 50; Fraiß	střední	docek + claude-opus-5-5/medium 2026-11-12	
 46L	1789-08-19	Z	Svatobořice	zemřelý: Kobikin (?) Rozina (dívka); otec Martin Kobik (?), Inmann	věk 1 rok; čp. 10; Rothlauf	střední	docek + claude-opus-5-5/medium 2026-11-12	
 46L	1789-08-21	Z	Svatobořice	zemřelý: Zakopal (?) Melchior (?) (chlapec); otec Joseph Zakopal (?), Viertler	věk 2 měs.; čp. 47; Rothlauf	střední	docek + claude-opus-5-5/medium 2026-11-12	
-46L	1789-09-12	Z	Svatobořice	zemřelý: Kopetzkin Theresia (dívka); otec Johann Kopetzky, Inmann (?)	věk 2 roky; čp. 68; Rothlauf; epidemie růže VII–X/1789	střední	docek + claude-opus-5-5/medium 2026-11-12	
+46L	1789-09-12	Z	Svatobořice	zemřelý: Kopetzkin Theresia (dívka); otec Johann Kopetzky, Inmann (?)	věk 2 roky; čp. 68; Rothlauf	střední	docek + claude-opus-5-5/medium 2026-11-12	
 46R	1789-10-01	Z	Svatobořice	zemřelý: Kotsch (?) Johann (chlapec); otec Frantz Kotsch (?), Viertler	věk 6 měs.; čp. 67; Rothlauf	střední	docek + claude-opus-5-5/medium 2026-11-12	
 46R	1789-12-17	Z	Svatobořice	zemřelý: Fiala (?) Frantz (chlapec); otec Mathias Fiala (?), Bauer	věk 3 roky; čp. 66; Fraiß	střední	docek + claude-opus-5-5/medium 2026-11-12	
 46R	1789-12-19	Z	Svatobořice	zemřelý: Adamzin (?) Rozina (žena); manžel Martin Adamek (?), Inmann	věk 50; čp. 5; Wassersucht; zaopatřil Dreschner; konec 1789 podpis + pečeť, bez Summa	střední	docek + claude-opus-5-5/medium 2026-11-12	
@@ -776,7 +776,7 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 53L	1794-02-20	Z	Svatobořice	zemřelý: Spatzek (?) Paul (chlapec); otec Wentzl Spatzek (?), Viertler	věk 2 roky; čp. 27; Fraiß	střední	docek + claude-opus-5-5/medium 2026-11-12	
 53L	1794-02-20	Z	Svatobořice	zemřelý: Mazal (?) Mathias (chlapec); otec Leonhard Mazal (?), Binder (bednář)	věk 1 rok; čp. 53; Fraiß	střední	docek + claude-opus-5-5/medium 2026-11-12	
 53L	1794-03-14	Z	Svatobořice	zemřelý: Horak Wentzl (chlapec); otec Johann Horak, Inmann	věk 6 měs.; čp. 3; Fraiß	střední	docek + claude-opus-5-5/medium 2026-11-12	
-53L	1794-03-16	Z	Svatobořice	zemřelý: Schlegr (?) Martin (chlapec); otec Ignatz Schlegr (?), Inmann	věk 4 roky; čp. 6; Blattern; epidemie neštovic III–IV/1794	střední	docek + claude-opus-5-5/medium 2026-11-12	
+53L	1794-03-16	Z	Svatobořice	zemřelý: Schlegr (?) Martin (chlapec); otec Ignatz Schlegr (?), Inmann	věk 4 roky; čp. 6; Blattern	střední	docek + claude-opus-5-5/medium 2026-11-12	
 53L	1794-03-26	Z	Svatobořice	zemřelý: Brandisin Theresia (dívka); otec Frantz Brandis, Viertler	věk 6 let; čp. 40; Blattern	vysoká	docek + claude-opus-5-5/medium 2026-11-12	
 53L	1794-04-02	Z	Svatobořice	zemřelý: Brandis Gabriel (chlapec); otec Frantz Brandis, Viertler	věk 12 dní; čp. 40; Fraiß	vysoká	docek + claude-opus-5-5/medium 2026-11-12	
 53R	1794-04-06	Z	Svatobořice	zemřelý: Kapan (?) Martin (chlapec); otec Johann Kapan (?), Inmann	věk 1 rok; čp. 62; Blattern; pohřbil Anton Dreschner; čtení K/R/P nejisté (Kapan/Kašan?)	střední	docek + claude-opus-5-5/medium 2026-11-12	
