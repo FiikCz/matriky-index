@@ -21,7 +21,7 @@ ahmp/magistrat-hl-m-prahy	praha	Praha	obec:554782	Praha	území Hlavního města
 ahmp/magistrat-hl-m-prahy	praha-liben	Praha – Libeň	490105	Libeň	území Hlavního města Prahy	50.10609	14.47667	navrh	odhad
 ahmp/michle	dolni-krc	Dolní Krč	wikidata:Q71976699	Dolní Krč		50.03586	14.44235	wikidata	Wikidata Q71976699 „Dolní Krč“, 1 km od fary
 ahmp/nemocnice-milosrdnych-bratri	vrsovice	Vršovice	490237	Vršovice	území Hlavního města Prahy	50.07215	14.47261	navrh	odhad
-ahmp/praha-nove-mesto-sv-apol	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Apolinář	území Hlavního města Prahy	50.07076	14.42362	navrh	farní obec, 0 km od fary
+ahmp/praha-nove-mesto-sv-apol	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Apolinář	území Hlavního města Prahy	50.07085	14.42384	navrh	farní obec, 0 km od fary
 ahmp/praha-nove-mesto-sv-petr	ceske-budejovice	České Budějovice						chybi	daleko od fary (124 km); Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-petr	cheb	Cheb						chybi	daleko od fary (147 km); Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-petr	dobris	Dobříš	403342	Dobříš	Příbram	49.78113	14.16717	navrh	odhad, 39 km od fary
@@ -39,7 +39,7 @@ ahmp/praha-nove-mesto-sv-petr	pardubice	Pardubice						chybi	daleko od fary (96 
 ahmp/praha-nove-mesto-sv-petr	podebrady	Poděbrady						chybi	daleko od fary (49 km); Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-petr	praha-hradcany	Praha – Hradčany	490075	Hradčany	území Hlavního města Prahy	50.0902	14.39964	navrh	odhad, 2 km od fary
 ahmp/praha-nove-mesto-sv-petr	praha-liben	Praha – Libeň	490105	Libeň	území Hlavního města Prahy	50.10609	14.47667	navrh	odhad, 3 km od fary
-ahmp/praha-nove-mesto-sv-petr	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Petr na Poříčí	území Hlavního města Prahy	50.09125	14.43444	navrh	farní obec, 0 km od fary
+ahmp/praha-nove-mesto-sv-petr	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Petr na Poříčí	území Hlavního města Prahy	50.09123	14.43422	navrh	farní obec, 0 km od fary
 ahmp/praha-nove-mesto-sv-petr	rakousko	Rakousko						chybi	nenalezeno; Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-petr	roudnice-nad-labem	Roudnice nad Labem	409022	Roudnice nad Labem	Litoměřice	50.42528	14.26175	navrh	odhad, 39 km od fary
 ahmp/praha-nove-mesto-sv-petr	stara-boleslav	Stará Boleslav	403016	Stará Boleslav	Praha-východ	50.20022	14.67858	navrh	odhad, 21 km od fary
@@ -50,7 +50,7 @@ ahmp/praha-nove-mesto-sv-petr	viden	Vídeň (Rakousko)						chybi	daleko od fary
 ahmp/praha-nove-mesto-sv-petr	vodnany	Vodňany						chybi	daleko od fary (107 km); Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-step	bakov-nad-jizerou	Bakov nad Jizerou						chybi	daleko od fary (58 km); Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-step	bamberk	Bamberk						chybi	nenalezeno; Wikidata nic do 25 km od fary
-ahmp/praha-nove-mesto-sv-step	batelov	Batelov						chybi	daleko od fary (109 km); Wikidata nic do 25 km od fary
+ahmp/praha-nove-mesto-sv-step	batelov	Batelov						chybi	daleko od fary (110 km); Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-step	benesov	Benešov						chybi	daleko od fary (92 km); Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-step	beroun	Beroun	wikidata:Q11136802	Beroun-Hostim		49.9608	14.1294	wikidata	Wikidata Q11136802 „Beroun-Hostim“, 25 km od fary
 ahmp/praha-nove-mesto-sv-step	bilina	Bílina						chybi	daleko od fary (77 km); Wikidata nic do 25 km od fary
@@ -127,7 +127,7 @@ ahmp/praha-nove-mesto-sv-step	pocatky	Počátky						chybi	daleko od fary (108 k
 ahmp/praha-nove-mesto-sv-step	podebrady	Poděbrady						chybi	daleko od fary (50 km); Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-step	policka	Polička						chybi	nenalezeno; Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-step	prachatice	Prachatice						chybi	nenalezeno; Wikidata nic do 25 km od fary
-ahmp/praha-nove-mesto-sv-step	praha	Praha		Praha Nové Město – sv. Štěpán Větší	území Hlavního města Prahy	50.07636	14.42489	navrh	farní obec, 0 km od fary
+ahmp/praha-nove-mesto-sv-step	praha	Praha		Praha Nové Město – sv. Štěpán Větší	území Hlavního města Prahy	50.07637	14.42482	navrh	farní obec, 0 km od fary
 ahmp/praha-nove-mesto-sv-step	praha-branik	Praha – Braník	400203	Braník	území Hlavního města Prahy	50.03599	14.41266	navrh	odhad, 5 km od fary
 ahmp/praha-nove-mesto-sv-step	praha-bubenec	Praha – Bubeneč	490024	Bubeneč	území Hlavního města Prahy	50.10114	14.40012	navrh	odhad, 3 km od fary
 ahmp/praha-nove-mesto-sv-step	praha-cholupice	Praha – Cholupice	52396	Cholupice	území Hlavního města Prahy	49.98654	14.44856	navrh	odhad, 10 km od fary
@@ -135,7 +135,7 @@ ahmp/praha-nove-mesto-sv-step	praha-hlubocepy	Praha – Hlubočepy	400289	Hlubo�
 ahmp/praha-nove-mesto-sv-step	praha-hradcany	Praha – Hradčany	490075	Hradčany	území Hlavního města Prahy	50.0902	14.39964	navrh	odhad, 2 km od fary
 ahmp/praha-nove-mesto-sv-step	praha-mala-strana	Praha – Malá Strana	490121	Malá Strana	území Hlavního města Prahy	50.08726	14.40733	navrh	odhad, 2 km od fary
 ahmp/praha-nove-mesto-sv-step	praha-michle	Praha – Michle	490130	Michle	území Hlavního města Prahy	50.0459	14.45282	navrh	odhad, 4 km od fary
-ahmp/praha-nove-mesto-sv-step	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Štěpán Větší	území Hlavního města Prahy	50.07636	14.42489	navrh	farní obec, 0 km od fary
+ahmp/praha-nove-mesto-sv-step	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Štěpán Větší	území Hlavního města Prahy	50.07637	14.42482	navrh	farní obec, 0 km od fary
 ahmp/praha-nove-mesto-sv-step	praha-nusle	Praha – Nusle	490156	Nusle	území Hlavního města Prahy	50.05675	14.44205	navrh	odhad, 3 km od fary
 ahmp/praha-nove-mesto-sv-step	praha-stare-mesto	Praha – Staré Město	400017	Staré Město	území Hlavního města Prahy	50.08455	14.41778	navrh	odhad, 1 km od fary
 ahmp/praha-nove-mesto-sv-step	praha-vinor	Praha – Vinoř	182371	Vinoř	území Hlavního města Prahy	50.14608	14.58112	navrh	odhad, 14 km od fary
@@ -185,8 +185,8 @@ ahmp/praha-nove-mesto-sv-step	zebrak	Žebrák						chybi	daleko od fary (43 km);
 ahmp/praha-nove-mesto-sv-step	zeleznice	Železnice						chybi	daleko od fary (82 km); Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-step	zhorelec	Zhořelec						chybi	nenalezeno; Wikidata nic do 25 km od fary
 ahmp/praha-nove-mesto-sv-step	znojmo	Znojmo						chybi	daleko od fary (179 km); Wikidata nic do 25 km od fary
-ahmp/praha-nove-mesto-sv-vojt	praha	Praha		Praha Nové Město – sv. Vojtěch	území Hlavního města Prahy	50.07857	14.4152	navrh	farní obec, 0 km od fary
-ahmp/praha-nove-mesto-sv-vojt	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Vojtěch	území Hlavního města Prahy	50.07857	14.4152	navrh	farní obec, 0 km od fary
+ahmp/praha-nove-mesto-sv-vojt	praha	Praha		Praha Nové Město – sv. Vojtěch	území Hlavního města Prahy	50.0786	14.41522	navrh	farní obec, 0 km od fary
+ahmp/praha-nove-mesto-sv-vojt	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Vojtěch	území Hlavního města Prahy	50.0786	14.41522	navrh	farní obec, 0 km od fary
 ahmp/praha-nove-mesto-sv-vojt	praha-stare-mesto	Praha – Staré Město	400017	Staré Město	území Hlavního města Prahy	50.08455	14.41778	navrh	odhad, 1 km od fary
 ahmp/praha-viii-civilni-matricni-urad	praha-liben	Praha – Libeň	490105	Libeň	území Hlavního města Prahy	50.10609	14.47667	navrh	odhad, 4 km od fary
 ahmp/praha-xix-civilni-matricni-urad	praha-brevnov	Praha – Břevnov	490032	Břevnov	území Hlavního města Prahy	50.08572	14.36957	navrh	odhad, 7 km od fary
