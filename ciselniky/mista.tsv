@@ -2248,9 +2248,9 @@ zayt/hrusice	komorni-hradek	Komorní Hrádek	52035	Komorní Hrádek	Benešov	49.
 zayt/hrusice	turkovice	Turkovice	111287	Turkovice	Praha-východ	49.90257	14.75442	navrh	odhad, 1 km od fary
 zayt/karlin	alt-lieben	Alt-Lieben						chybi	nenalezeno; Wikidata nic do 25 km od fary
 zayt/karlin	chvaly	Chvaly (Chwaller)	wikidata:Q11730719	zámek Chvaly		50.11111	14.59556	wikidata	Wikidata Q11730719 „zámek Chvaly“, 10 km od fary
-zayt/karlin	karlin	Karlín		Karlín	území Hlavního města Prahy	50.0871	14.4613	navrh	farní obec, 0 km od fary
+zayt/karlin	karlin	Karlín		Karlín	území Hlavního města Prahy	50.09168	14.44478	navrh	farní obec, 0 km od fary
 zayt/karlin	lauin	Lauin						chybi	nenalezeno; Wikidata nic do 25 km od fary
-zayt/karlin	liben	Libeň	490105	Libeň	území Hlavního města Prahy	50.10609	14.47667	navrh	odhad, 2 km od fary
+zayt/karlin	liben	Libeň	490105	Libeň	území Hlavního města Prahy	50.10609	14.47667	navrh	odhad, 3 km od fary
 zayt/kolin	chotutice	Chotutice (Chotutitz, Herrschaft Radim)	53490	Chotutice	Kolín	50.06998	14.98988	navrh	odhad, 16 km od fary
 zayt/kolin	chvalovice	Chvalovice (Chwalowitz)	71331	Chvalovice	Nymburk	50.1612	15.08295	navrh	odhad, 17 km od fary
 zayt/kolin	grunta	Grunta (dorf Grun[?] ta)	81973	Grunta	Kolín	49.97411	15.25498	navrh	odhad, 7 km od fary
@@ -2289,7 +2289,7 @@ zayt/kostelec-u-kyjova	kostelec	Kostelec (Kyjov)						chybi	nenalezeno
 zayt/kourim	kourim	Kouřim		Kouřim	Kolín	50.00238	14.97821	navrh	farní obec, 0 km od fary
 zayt/liben	chvaly	Chvaly (Gut Chwalla)						chybi	nenalezeno
 zayt/liben	dominium-gualla	Dominium Gualla (Chvaly?)						chybi	nenalezeno
-zayt/liben	liben	Libeň						chybi	nenalezeno
+zayt/liben	liben	Libeň		Libeň	území Hlavního města Prahy	50.10554	14.47224	navrh	farní obec, 0 km od fary
 zayt/liben	pezedborg	dominium („Pezedborg“[?])						chybi	nenalezeno
 zayt/liben	schwarzkosteletz	Schwarzkosteletz						chybi	nenalezeno
 zayt/losany	dobrenice	Dobřenice						chybi	daleko od fary (40 km); Wikidata nic do 25 km od fary
