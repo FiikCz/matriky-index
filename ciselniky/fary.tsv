@@ -71,7 +71,7 @@ Frýdlant nad Ostravicí	Frýdek-Místek	49.59328	18.35882	Q37270060	navrh	Wikid
 Habry	Havlíčkův Brod	49.75539	15.48565	Q12030328	navrh	Wikidata „Kostel Nanebevzetí Panny Marie“, 91 m od bodu obce Habry
 Halenkov	Vsetín	49.31685	18.14637	Q37271384	navrh	Wikidata „kostel Povýšení svatého Kříže“, 102 m od bodu obce Halenkov
 Heřmanův Městec	Chrudim	49.94681	15.66734	Q26792370	navrh	Wikidata „kostel svatého Bartoloměje“, 175 m od bodu obce Heřmanův Městec
-Hlavňovice	Klatovy	49.23849	13.39348	Q37274172	navrh	Wikidata „Kostel svatého Jana Nepomuckého“, 135 m od bodu obce Hlavňovice
+Hlavňovice	Klatovy	49.23849	13.39348	Q37274172	overeno	Wikidata „Kostel svatého Jana Nepomuckého“; souřadnice ověřené na mapě
 Hlinsko	Chrudim	49.76352	15.9018	Q27378020	navrh	Wikidata „kostel Narození Panny Marie“, 441 m od bodu obce Hlinsko
 Hluk	Uherské Hradiště	48.98842	17.52879	Q37275358	navrh	Wikidata „kostel svatého Vavřince“, 158 m od bodu obce Hluk
 Holice	Pardubice	50.06846	15.98557	Q16515567	navrh	Wikidata „Kostel svatého Martina“, 274 m od bodu obce Holice
@@ -210,8 +210,8 @@ Panoší Újezd	Rakovník	50.03645	13.71863	Q38046745	navrh	Wikidata „Kostel N
 Pelhřimov	Pelhřimov	49.43112	15.22194	Q27492178	navrh	Wikidata „kostel svatého Bartoloměje“, 105 m od bodu obce Pelhřimov
 Pertoltice	Kutná Hora	49.75502	15.18137	Q38047460	navrh	Wikidata „Kostel svatého Jiří“, 28 m od bodu obce Pertoltice
 Petrovice	Rakovník	50.06006	13.64011	Q38047742	navrh	Wikidata „Kostel Navštívení Panny Marie“, 803 m od bodu obce Petrovice
-Petrovice / Hlavňovice	Klatovy	49.43531	13.4262	Q37853643	navrh	Wikidata „Kostel Nanebevzetí Panny Marie v Předslavi“, 1960 m od bodu obce Petrovice
-Petrovice u Sušice	Klatovy	49.21805	13.4415	Q38047806	navrh	Wikidata „Kostel svatých Petra a Pavla“, 84 m od bodu obce Petrovice u Sušice
+Petrovice / Hlavňovice	Klatovy	49.23849	13.39348	Q37274172	overeno	Wikidata „Kostel svatého Jana Nepomuckého“ v Hlavňovicích (kniha Petrovice 40, dříve Hlavňovice 12, Zámyšl 1784–1800); souřadnice ověřené na mapě
+Petrovice u Sušice	Klatovy	49.21807	13.44158	Q38047806	overeno	Wikidata „Kostel svatých Petra a Pavla“; souřadnice z mapy (Petr)
 Poděbrady	Nymburk	50.13972	15.11278	Q12030351	navrh	Wikidata „kostel Nanebevzetí Panny Marie v Poděbradech“, 853 m od bodu obce Poděbrady
 Police nad Metují	Náchod	50.5385	16.2345	Q12030352	navrh	Wikidata „Kostel Nanebevzetí Panny Marie“, 195 m od bodu obce Police nad Metují
 Poniklá	Semily	50.66148	15.46396	Q38237107	navrh	Wikidata „Kostel svatého Jakuba“, 47 m od bodu obce Poniklá
