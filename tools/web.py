@@ -301,7 +301,34 @@ def fara_knihy(archiv, d, meta):
     fara = (kniha_mapy(archiv, d, meta) or (None,) * 4)[3]
     farnost, nazev = str(meta.get("farnost") or ""), str(meta.get("nazev") or "")
     text = farnost or (nazev if fara and nazev.startswith(fara) else fara or "")
-    return fara, nazev_fary(text) or re.split(r"[,(]", fara or farnost)[0].strip()
+    jmeno = nazev_fary(text) or re.split(r"[,(]", fara or farnost)[0].strip()
+    # Židovská obec, evangelická fara a civilní matrika mají jméno odlišné od katolické fary téže obce, aby se jejich
+    # knihy a řádky fary.tsv nepletly („Kolín – židovská obec“, „Pozděchov – evangelická fara“).
+    if zidovska_matrika(archiv, d, meta):
+        obec = OBEC_DRUHU.sub("", jmeno or nazev_fary(nazev))
+        return fara, f"{obec} – židovská obec" if obec else ""
+    if jmeno and EVANGELICKA.search(farnost or nazev) and not KATOLICKA.search(farnost or nazev):
+        return fara, f"{OBEC_DRUHU.sub('', jmeno)} – evangelická fara"
+    if jmeno and "civilní" in (farnost or nazev) and "civilní" not in jmeno:
+        return fara, f"{jmeno} – civilní matrika"
+    return fara, jmeno
+
+
+EVANGELICKA = re.compile(r"\bevang|helvet|augšpur|\b[ah]\.\s?v\.|-ev\b", re.I)
+KATOLICKA = re.compile(r"římskokatol|ř\.-kat", re.I)
+OBEC_DRUHU = re.compile(r"^evang\w*\.?\s+|\s*\(evang[^)]*\)|-ev$|\s+–\s+(?:evangelická fara|židovská obec)$", re.I)
+ZAYT_MATRIKY = ("n", "o", "z", "no", "nz", "oz", "noz")
+
+
+def zidovska_matrika(archiv, d, meta):
+    """Matrika židovské obce: zayt.org (bez knih familiantů), Národní archiv (HBMa, „inv. č.“), nebo farnost
+    „… – židovská obec“ v kniha.yaml."""
+    if "židovská obec" in str(meta.get("farnost") or ""):
+        return True
+    if archiv == "zayt":
+        return d.name.split("-")[0] in ZAYT_MATRIKY
+    return (archiv == "nacr" and "inv. č." in str(meta.get("nazev") or "")
+            and str(meta.get("druh") or "matrika") == "matrika")
 
 
 def vzdalenost(a, b):

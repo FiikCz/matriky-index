@@ -87,6 +87,19 @@ def fara_vca(sign, nazev, obsah, farnost):
     return None
 
 
+def fara_mza(nazev):
+    """Fara knihy MZA bez farnosti v kniha.yaml z názvu: „Matriky, kniha č. 679d (fara Olešnice)“, „…, původce
+    Milotice“, „N fara Kyjov 1742–1764“, „Opisy matrik fary Milotice NO 1688–1691“, jinak první část názvu bez druhu
+    zápisů a let („Břeclav D 1884–1909“ → „Břeclav“)."""
+    pred_zavorkou = nazev.split(" (")[0].strip()
+    if m := (re.search(r"\(fara ([^),;]+)[),;]", nazev) or re.search(r"\bpůvodce ([^,(;/]+)", nazev)
+             or re.search(r"\bfar[ay] ([A-ZÁČĎÉÍŘŠŤÚŽ][^(,]*?)(?: [NOZD]{1,3}\b.*| \d{4}.*)?$", pred_zavorkou)):
+        return m[1].strip()
+    f = pred_zavorkou.split(",")[0].split(" (")[0]
+    f = re.sub(r"^(?:Opis )?[NOZD](?:[/+ ][NOZD])* ", "", f)
+    return re.split(r" (?:[NOZD](?:[/+][NOZD])*\b|index\b|rejstřík\b|\d{4})", f)[0].strip()
+
+
 def kniha(archiv, d, meta):
     """(portal_id, url, signature, parish) knihy v mapě, nebo None, když kniha do mapy nejde."""
     url, nazev = str(meta.get("url") or ""), str(meta.get("nazev") or "")
@@ -122,8 +135,7 @@ def kniha(archiv, d, meta):
                 farnost or re.split(r" (?:[NOZ]{1,3})\b", pred_zavorkou)[0]) if s or pred_zavorkou else None
     if archiv == "mza":
         m = re.search(r"/detail/(\d+)", url)
-        return (m[1], url, pred_zavorkou.split(", Acta Publica")[0],
-                farnost or pred_zavorkou.split(",")[0].split(" (")[0].split(" N ")[0]) if m else None
+        return (m[1], url, pred_zavorkou.split(", Acta Publica")[0], farnost or fara_mza(nazev)) if m else None
     if archiv == "ahmp":
         m = re.search(r"xid=([0-9A-Fa-f]{32})", url)
         s = re.search(r", ([A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ]{2,5} [NOZ]{1,3}\s?\d+\w*)", nazev)
