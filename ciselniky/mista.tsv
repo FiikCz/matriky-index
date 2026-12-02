@@ -291,8 +291,8 @@ familysearch/novy-jicin	novy-jicin	Nový Jičín		Nový Jičín	Nový Jičín	49
 familysearch/palkovice	palkovice	Palkovice		Palkovice	Frýdek-Místek	49.63622	18.31985	navrh	farní obec, 0 km od fary
 familysearch/roznov-pod-radhostem	vidce	Vidče	181528	Vidče	Vsetín	49.44151	18.09473	navrh	odhad, 4 km od fary
 familysearch/senov	senov	Šenov		Šenov	Ostrava-město	49.78419	18.37033	navrh	farní obec, 0 km od fary
-familysearch/slezska-ostrava	ostrava-kuncicky	Ostrava – Kunčičky	414018	Kunčičky	Ostrava-město	49.81071	18.30111	navrh	odhad, 3 km od fary
-familysearch/slezska-ostrava	ostrava-slezska-ostrava	Ostrava – Slezská Ostrava	413976	Slezská Ostrava	Ostrava-město	49.84483	18.29493	navrh	odhad, 1 km od fary
+familysearch/slezska-ostrava	ostrava-kuncicky	Ostrava – Kunčičky	414018	Kunčičky	Ostrava-město	49.81071	18.30111	navrh	odhad, 2 km od fary
+familysearch/slezska-ostrava	ostrava-slezska-ostrava	Ostrava – Slezská Ostrava	413976	Slezská Ostrava	Ostrava-město	49.84483	18.29493	navrh	odhad, 2 km od fary
 familysearch/slezska-ostrava	ostrava-svrkl	Ostrava – Švrkl	obec:554821	Ostrava	Ostrava-město	49.82377	18.24868	navrh	odhad, 4 km od fary
 familysearch/slezska-ostrava	ostrava-zamosti	Ostrava – Zámostí	obec:554821	Ostrava	Ostrava-město	49.82377	18.24868	navrh	odhad, 4 km od fary
 familysearch/slezska-ostrava	ostrava-zarubek	Ostrava – Zárubek	obec:554821	Ostrava	Ostrava-město	49.82377	18.24868	navrh	odhad, 4 km od fary
@@ -2192,8 +2192,8 @@ zaopava/senov	senov	Šenov		Šenov	Ostrava-město	49.78419	18.37033	navrh	farní
 zaopava/senov	vaclavovice	Václavovice	176036	Václavovice	Ostrava-město	49.75531	18.3722	navrh	odhad, 3 km od fary
 zaopava/slezska-ostrava	jaklovec	Jaklovec						chybi	nenalezeno; Wikidata nic do 25 km od fary
 zaopava/slezska-ostrava	ostrava-jaklovec	Ostrava – Jaklovec	obec:554821	Ostrava	Ostrava-město	49.82377	18.24868	navrh	odhad, 4 km od fary
-zaopava/slezska-ostrava	ostrava-kuncicky	Ostrava – Kunčičky	414018	Kunčičky	Ostrava-město	49.81071	18.30111	navrh	odhad, 3 km od fary
-zaopava/slezska-ostrava	ostrava-slezska-ostrava	Ostrava – Slezská Ostrava	413976	Slezská Ostrava	Ostrava-město	49.84483	18.29493	navrh	odhad, 1 km od fary
+zaopava/slezska-ostrava	ostrava-kuncicky	Ostrava – Kunčičky	414018	Kunčičky	Ostrava-město	49.81071	18.30111	navrh	odhad, 2 km od fary
+zaopava/slezska-ostrava	ostrava-slezska-ostrava	Ostrava – Slezská Ostrava	413976	Slezská Ostrava	Ostrava-město	49.84483	18.29493	navrh	odhad, 2 km od fary
 zaopava/slezska-ostrava	ostrava-svrkl	Ostrava – Švrkl	obec:554821	Ostrava	Ostrava-město	49.82377	18.24868	navrh	odhad, 4 km od fary
 zaopava/slezska-ostrava	ostrava-zamosti	Ostrava – Zámostí	obec:554821	Ostrava	Ostrava-město	49.82377	18.24868	navrh	odhad, 4 km od fary
 zaopava/slezska-ostrava	ostrava-zarubek	Ostrava – Zárubek	obec:554821	Ostrava	Ostrava-město	49.82377	18.24868	navrh	odhad, 4 km od fary
