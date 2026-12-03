@@ -2387,10 +2387,6 @@ vca/9edd8280	prasek	Prasek	132888	Prasek	Hradec Králové	50.23868	15.54859	navr
 vca/9f5c7d19	lhota-veselska	Lhota Veselská						chybi	nenalezeno
 vca/a102b16e	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
 vca/a27291fd	voderady	Voděrady	184225	Voděrady	Rychnov nad Kněžnou	50.20869	16.15314	navrh	odhad
-vca/bela	gissaus	Gissaus						chybi	nenalezeno; Wikidata nic do 25 km od fary
-vca/bela	padoli	Pádolí						chybi	nenalezeno; Wikidata nic do 25 km od fary
-vca/bela	rastdorf	Rastdorf						chybi	nenalezeno; Wikidata nic do 25 km od fary
-vca/bela	velky-uhrinov	Velký Uhřínov						chybi	nenalezeno; Wikidata nic do 25 km od fary
 vca/bily-ujezd	bily-ujezd	Bílý Újezd		Bílý Újezd	Rychnov nad Kněžnou	50.2384	16.2264	navrh	farní obec, 0 km od fary
 vca/bily-ujezd	cernikovice	Černíkovice	20206	Černíkovice	Rychnov nad Kněžnou	50.18659	16.20696	navrh	odhad, 6 km od fary
 vca/bily-ujezd	dobre	Dobré	27197	Dobré	Rychnov nad Kněžnou	50.26976	16.26376	navrh	odhad, 4 km od fary
@@ -2850,7 +2846,9 @@ vca/vapno	vapno	Vápno		Vápno	Pardubice	50.10436	15.53207	navrh	farní obec, 0 
 vca/velka-jesenice	rohenice	Rohenice	22691	Rohenice	Rychnov nad Kněžnou	50.30928	16.03214	navrh	odhad, 6 km od fary
 vca/velka-jesenice	rychnovek	Rychnovek	144380	Rychnovek	Náchod	50.35737	15.97031	navrh	odhad, 5 km od fary
 vca/velka-jesenice	velka-jesenice	Velká Jesenice		Velká Jesenice	Náchod	50.3592	16.0389	navrh	farní obec, 0 km od fary
+vca/velky-uhrinov	gissaus	Gissaus						chybi	nenalezeno
 vca/velky-uhrinov	padoli	Pádolí						chybi	nenalezeno
+vca/velky-uhrinov	rastdorf	Rastdorf						chybi	nenalezeno
 vca/velky-uhrinov	velky-uhrinov	Velký Uhřínov		Velký Uhřínov	Rychnov nad Kněžnou	50.24799	16.34682	navrh	farní obec, 0 km od fary
 vca/vilemov	moravany	Moravany	98485	Moravany	Pardubice	50.00095	15.94071	navrh	odhad, 36 km od fary
 vca/vilemov	vilemov	Vilémov		Vilémov	Havlíčkův Brod	49.80978	15.53002	navrh	farní obec, 0 km od fary

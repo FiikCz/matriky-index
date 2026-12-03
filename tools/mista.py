@@ -226,10 +226,12 @@ def kmen_patrona(jmeno):
 def kostel(fara, bod, jen_svetec=False, patron=""):
     """(id, název, lat, lon, m od bodu obce) farního kostela, nebo None. Fara se světcem ve jméně (patron: kmen jeho
     jména) dostane jen jeho kostel; jinak kostel světce z popisu fary, nebo nejbližší zasvěcený kostel, u evangelické
-    fary nejbližší evangelický, u židovské obce nejbližší synagoga. S jen_svetec (bod je střed města) jen kostel
-    světce."""
+    fary nejbližší evangelický (i toleranční modlitebna), u židovské obce nejbližší synagoga. S jen_svetec (bod je
+    střed města) jen kostel světce."""
     zidovska = "židovská obec" in fara
-    vzor = "synagog" if zidovska else "(^|[^a-zá-ž])(kostel|chrám|bazilika|katedrála)([^a-zá-ž]|$)|sbor"
+    evangelicka = not zidovska and bool(EVANG.search(fara))
+    vzor = ("synagog" if zidovska else "(^|[^a-zá-ž])(kostel|chrám|bazilika|katedrála)([^a-zá-ž]|$)|sbor"
+            + ("|modlitebn" if evangelicka else ""))
     # Podle českého názvu, ne podle třídy stavby: procházení podtříd kostela v Praze nestihne časový limit dotazu.
     dotaz_sparql = f"""SELECT DISTINCT ?item ?nazev ?coord ?dist WHERE {{
       SERVICE wikibase:around {{ ?item wdt:P625 ?coord. bd:serviceParam wikibase:center "Point({bod[3]} {bod[2]})"^^geo:wktLiteral.
@@ -241,7 +243,8 @@ def kostel(fara, bod, jen_svetec=False, patron=""):
     kandidati = {}
     for v in vysledky["results"]["bindings"]:
         q, jmeno = v["item"]["value"].rsplit("/", 1)[1], v["nazev"]["value"]
-        if q in kandidati or (not zidovska and NE_KOSTEL.search(jmeno)):
+        if q in kandidati or (not zidovska and NE_KOSTEL.search(jmeno)
+                              and not (evangelicka and "modlitebn" in jmeno.lower())):
             continue
         lon, lat = map(float, re.findall(r"-?\d+\.?\d*", v["coord"]["value"])[:2])
         kandidati[q] = (q, jmeno, round(lat, 5), round(lon, 5), round(float(v["dist"]["value"]) * 1000))
@@ -249,7 +252,6 @@ def kostel(fara, bod, jen_svetec=False, patron=""):
     if zidovska:
         # Ve středu města se synagog najde víc a ta nejbližší ke středu nemusí patřit obci z názvu knihy.
         return kandidati[0] if kandidati and not jen_svetec else None
-    evangelicka = bool(EVANG.search(fara))
     kandidati = [k for k in kandidati if bool(EVANG.search(k[1])) == evangelicka]
     if patron:
         # Bod obce bývá jinde než fara (Strahov RÚIAN v Praze nezná): kostel jiného světce by byl jinde.
