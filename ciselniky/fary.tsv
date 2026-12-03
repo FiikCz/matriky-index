@@ -172,6 +172,7 @@ Lysice	Blansko	49.4539	16.5382	Q12030977	navrh	Wikidata „Kostel svatého Petra
 Lysá nad Labem	Nymburk	50.20228	14.8336	Q134590052	navrh	Wikidata „kostel Panny Marie Lysá nad Labem / Byšičky“, 110 m od bodu obce Lysá nad Labem
 Lány	Kladno	50.1239	13.95708	Q79459837	overeno	Wikidata „kostel Nejsvětějšího Jména Ježíš“ (zámecká kaple, farní 1850–2003; jiný kostel v Lánech není); souřadnice ověřené na mapě
 Líšnice	Praha-západ	49.88896	14.31794	Q37813238	navrh	Wikidata „Kostel Všech svatých“, 76 m od bodu obce Líšnice
+Magistrát hl. m. Prahy – civilní matrika	území Hlavního města Prahy	50.08707	14.42045	Q2332231	overeno	Wikidata „Staroměstská radnice“ (civilní sňatky magistrátu; nejspíš, sídlem magistrátu byla od 1911 Nová radnice); souřadnice z mapy (Petr)
 Malenovice	Zlín	49.20629	17.59467	Q18193543	navrh	Wikidata „Kostel svatého Mikuláše“, 289 m od bodu obce Malenovice
 Malý Bor	Klatovy	49.33051	13.65225	Q37818456	navrh	Wikidata „Kostel svaté Maří Magdalény“, 0 m od bodu obce Malý Bor
 Maršovice	Benešov	49.71194	14.56302	Q37818755	navrh	Wikidata „Kostel Zvěstování Panny Marie“, 211 m od bodu obce Maršovice
@@ -254,6 +255,7 @@ Praha Nové Město – sv. Jindřich	území Hlavního města Prahy	50.08488	14.
 Praha Nové Město – sv. Petr na Poříčí	území Hlavního města Prahy	50.09123	14.43422	Q2322596	overeno	Wikidata „Kostel svatého Petra na Poříčí“; souřadnice z mapy (Petr)
 Praha Nové Město – sv. Vojtěch	území Hlavního města Prahy	50.0786	14.41522	Q1319567	overeno	Wikidata „Kostel svatého Vojtěcha“; souřadnice z mapy (Petr)
 Praha Nové Město – sv. Štěpán Větší	území Hlavního města Prahy	50.07637	14.42482	Q1742727	overeno	Wikidata „Kostel svatého Štěpána v Praze“; souřadnice z mapy (Petr)
+Praha XIX – civilní matriční úřad	území Hlavního města Prahy	50.10437	14.40803	Q31465621	overeno	Wikidata „Radnice a škola v Bubenči“ (nejspíš, sídlo úřadu Prahy XIX v roce 1933 nedoloženo); souřadnice z mapy (Petr)
 Praha – židovská obec	území Hlavního města Prahy	50.08986	14.41848	Q80272	overeno	Wikidata „Židovská radnice v Praze-Josefově“ (sídlo židovské obce, židovské matriky Prahy); souřadnice z mapy (Petr)
 Provodov	Zlín	49.15035	17.74783	Q38089219	overeno	Wikidata „Kostel Panny Marie Sněžné“ na Malenisku nad obcí; souřadnice z mapy (Petr)
 Prčice	Příbram	49.57701	14.54034	Q38050748	navrh	Wikidata „kostel svatého Vavřince v Prčici“, 101 m od bodu obce Prčice
@@ -329,6 +331,7 @@ Uničov	Olomouc	49.771	17.11989	Q28722401	navrh	Wikidata „kostel Nanebevzetí 
 Vacov	Prachatice	49.13702	13.72891	Q38186170	navrh	Wikidata „Kostel svatého Mikuláše ve Vacově“, 23 m od bodu obce Vacov
 Valašské Klobouky	Zlín	49.14143	18.00601	Q38186252	navrh	Wikidata „Kostel Nalezení svatého Kříže“, 145 m od bodu obce Valašské Klobouky
 Valašské Meziříčí	Vsetín	49.47255	17.97078	Q21704550	navrh	Wikidata „Kostel Nanebevzetí Panny Marie“, 86 m od bodu obce Valašské Meziříčí
+Valašské Meziříčí – civilní matrika	Vsetín	49.47493	17.97215	Q19631245	overeno	Wikidata „Radnice ve Valašském Meziříčí“ (radnice Krásna; sídlo okresního úřadu nedoloženo); souřadnice z mapy (Petr)
 Velehrad	Uherské Hradiště	49.1035	17.3959	Q11062082	navrh	Wikidata „Bazilika Nanebevzetí Panny Marie a svatého Cyrila a Metoděje“, 246 m od bodu obce Velehrad
 Velešín	Český Krumlov	48.82908	14.46305	Q33323590	navrh	Wikidata „Kostel svatého Filipa a Jakuba“, 60 m od bodu obce Velešín
 Velhartice	Klatovy	49.2659	13.3917	Q38187250	navrh	Wikidata „Kostel Narození Panny Marie“, 162 m od bodu obce Velhartice
@@ -359,6 +362,13 @@ Zdíkovec	Prachatice	49.09631	13.68939	Q29583406	navrh	Wikidata „kostel svaté
 Zhoř	Pelhřimov	49.49531	14.94171	Q27493472	navrh	Wikidata „kostel Nanebevzetí Panny Marie“, 11 m od bodu obce Zhoř
 Zlatá Koruna	Český Krumlov	48.8554	14.37069	Q47105029	navrh	Wikidata „kostel Nanebevzetí Panny Marie“, 110 m od bodu obce Zlatá Koruna
 nemocnice Milosrdných bratří	území Hlavního města Prahy	50.09234	14.42157	Q23770558	overeno	Wikidata „Nemocnice Na Františku“ (kostel sv. Šimona a Judy je vedle); souřadnice z mapy (Petr)
+panství Kostelec nad Černými lesy	Praha-východ	49.99572	14.86252	Q2241921	overeno	Wikidata „zámek Kostelec nad Černými lesy“ (sídlo panství, knihy familiantů); souřadnice z mapy (Petr)
+panství Kounice	Nymburk	50.10879	14.85591	Q15631228	overeno	Wikidata „Zámek Kounice“ (sídlo panství, knihy familiantů); souřadnice z mapy (Petr)
+panství Kunratice	území Hlavního města Prahy	50.01219	14.48236	Q12031926	overeno	Wikidata „zámek Kunratice“ (sídlo panství, knihy familiantů); souřadnice z mapy (Petr)
+panství Libeň	území Hlavního města Prahy	50.10766	14.47141	Q3809307	overeno	Wikidata „Libeňský zámek“ (sídlo panství, knihy familiantů); souřadnice z mapy (Petr)
+panství Vlašim	Benešov	49.707	14.89512	Q1749959	overeno	Wikidata „zámek Vlašim“ (sídlo panství, knihy familiantů); souřadnice z mapy (Petr)
+statek Předboř	Praha-východ	49.94711	14.62413	Q13606724	overeno	Wikidata „Zámek Předboř“ (sídlo statku, knihy familiantů); souřadnice ověřené na mapě
+statek Svojšice	Kolín	50.00253	15.04125	Q33324457	overeno	Wikidata „zámek Svojšice“ (sídlo statku, knihy familiantů); souřadnice ověřené na mapě
 sv. Apolinář	území Hlavního města Prahy	50.07085	14.42384	Q1779315	overeno	Wikidata „Kostel svatého Apolináře v Praze“ (matrika porodnice u sv. Apolináře, bod jako fara Praha Nové Město – sv. Apolinář); souřadnice z mapy (Petr)
 Čachrov	Klatovy	49.26677	13.30331	Q36854264	navrh	Wikidata „kostel svatého Václava“, 158 m od bodu obce Čachrov
 Častohostice	Třebíč	49.01798	15.82052	Q27554497	navrh	Wikidata „kostel svaté Barbory“, 411 m od bodu obce Častohostice

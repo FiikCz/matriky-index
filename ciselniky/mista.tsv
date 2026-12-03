@@ -17,9 +17,9 @@ ahmp/liben-nepo	praha-liben	Praha – Libeň	490105	Libeň	území Hlavního mě
 ahmp/liboc	praha-brevnov	Praha – Břevnov	490032	Břevnov	území Hlavního města Prahy	50.08572	14.36957	navrh	odhad, 3 km od fary
 ahmp/liboc	praha-liboc	Praha – Liboc	400408	Liboc	území Hlavního města Prahy	50.09144	14.32178	navrh	odhad, 1 km od fary
 ahmp/liboc	praha-ruzyne	Praha – Ruzyně	400394	Ruzyně	území Hlavního města Prahy	50.09225	14.30044	navrh	odhad, 2 km od fary
-ahmp/magistrat-hl-m-prahy-civilni-matrika	praha	Praha	obec:554782	Praha	území Hlavního města Prahy	50.06743	14.4595	navrh	odhad
-ahmp/magistrat-hl-m-prahy-civilni-matrika	praha-liben	Praha – Libeň	490105	Libeň	území Hlavního města Prahy	50.10609	14.47667	navrh	odhad
-ahmp/magistrat-hl-m-prahy-civilni-matrika	praha-vii	Praha VII	obec:554782	Praha	území Hlavního města Prahy	50.06743	14.4595	navrh	odhad
+ahmp/magistrat-hl-m-prahy-civilni-matrika	praha	Praha	obec:554782	Praha	území Hlavního města Prahy	50.06743	14.4595	navrh	odhad, 4 km od fary
+ahmp/magistrat-hl-m-prahy-civilni-matrika	praha-liben	Praha – Libeň	490105	Libeň	území Hlavního města Prahy	50.10609	14.47667	navrh	odhad, 5 km od fary
+ahmp/magistrat-hl-m-prahy-civilni-matrika	praha-vii	Praha VII	obec:554782	Praha	území Hlavního města Prahy	50.06743	14.4595	navrh	odhad, 4 km od fary
 ahmp/michle	dolni-krc	Dolní Krč	wikidata:Q71976699	Dolní Krč		50.03586	14.44235	wikidata	Wikidata Q71976699 „Dolní Krč“, 1 km od fary
 ahmp/nemocnice-milosrdnych-bratri	vrsovice	Vršovice	490237	Vršovice	území Hlavního města Prahy	50.07215	14.47261	navrh	odhad, 4 km od fary
 ahmp/praha-nove-mesto-sv-apol	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Apolinář	území Hlavního města Prahy	50.07085	14.42384	navrh	farní obec, 0 km od fary
@@ -190,7 +190,7 @@ ahmp/praha-nove-mesto-sv-vojt	praha	Praha		Praha Nové Město – sv. Vojtěch	�
 ahmp/praha-nove-mesto-sv-vojt	praha-nove-mesto	Praha – Nové Město		Praha Nové Město – sv. Vojtěch	území Hlavního města Prahy	50.0786	14.41522	navrh	farní obec, 0 km od fary
 ahmp/praha-nove-mesto-sv-vojt	praha-stare-mesto	Praha – Staré Město	400017	Staré Město	území Hlavního města Prahy	50.08455	14.41778	navrh	odhad, 1 km od fary
 ahmp/praha-viii-civilni-matricni-urad	praha-liben	Praha – Libeň	490105	Libeň	území Hlavního města Prahy	50.10609	14.47667	navrh	odhad, 4 km od fary
-ahmp/praha-xix-civilni-matricni-urad	praha-brevnov	Praha – Břevnov	490032	Břevnov	území Hlavního města Prahy	50.08572	14.36957	navrh	odhad, 7 km od fary
+ahmp/praha-xix-civilni-matricni-urad	praha-brevnov	Praha – Břevnov	490032	Břevnov	území Hlavního města Prahy	50.08572	14.36957	navrh	odhad, 3 km od fary
 ahmp/smichov-sv-fili	smichov	Smíchov		Smíchov – sv. Filip a Jakub	území Hlavního města Prahy	50.0764	14.405	navrh	farní obec, 0 km od fary
 ahmp/strahov-nane	praha-hradcany	Praha – Hradčany	490075	Hradčany	území Hlavního města Prahy	50.0902	14.39964	navrh	odhad, 1 km od fary
 ahmp/stresovice-sv-norb	praha-stresovice	Praha – Střešovice (Velké Střešovice 15)	400424	Střešovice	území Hlavního města Prahy	50.09192	14.37811	navrh	odhad, 0 km od fary
