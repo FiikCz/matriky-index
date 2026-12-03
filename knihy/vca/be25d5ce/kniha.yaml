@@ -4,3 +4,18 @@ nazev: "Sbírka matrik Východočeského kraje, sign.: 14-7 (poř.č. 719), 1811
 obsah: "Z, Bystré, Janov, Bačetín, Kounov, Sudín, Ohnišov …; snímek = pořadí snímku v ARON"
 url: "https://aron.vychodoceskearchivy.cz/apu/be25d5ce-337a-4599-8853-3f218ea1d3ca"
 poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha"
+import:
+  prefix: "by147"
+  delitel: 1
+ocr:
+- soubor: "ocr-pero.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "ce571b5e-33e3-4479-8d43-894ee7c1981b"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-03"
+  export: "vca-14-7.pagexml.zip"
+  snimky: "1–145"
+  stranek: 145
+  radku: 33096
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"
