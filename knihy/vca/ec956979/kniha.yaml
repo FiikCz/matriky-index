@@ -1,6 +1,21 @@
 archiv: "vca"
 kniha: "ec956979"
 nazev: "Sbírka matrik Východočeského kraje, sign.: 25-2770 (poř.č. 256), 1663-1770 – index NOZ fary Bílý Újezd"
-obsah: "mladší (20. stol.) rejstřík na tištěných formulářích: Index k matrice narozených po písmenech, uvnitř chronologicky (jméno, odkud, rodiče, datum, litera knihy, strana) – P kolem sn. 84–88, R sn. 89–94 (90 = 1672–1701, 91 = 1703–1729, 92 = 1730–1744), S od sn. 95–96; Index k matrice oddaných od asi sn. 160; zahrnuje filiálky Černíkovice (Byzhradec, Domašín u Černíkovic …) a Dobré; snímek = pořadí snímku v ARON"
+obsah: "mladší (20. stol.) rejstřík na tištěných formulářích: Index k matrice narozených po písmenech, uvnitř chronologicky (jméno, odkud, rodiče, datum, litera knihy, strana) – P kolem sn. 84–88, R sn. 89–94 (90 = 1672–1701, 91 = 1703–1729, 92 = 1730–1744), S od sn. 95–96; Index k matrice oddaných od asi sn. 160; tištěný rejstřík kryje jen 6-1 (do 1746): V/W narození sn. 113–118, Z sn. 119–121, P sn. 84–88, oddaní sn. 122–160 (V/W sn. 158 P – 160 L); od sn. 161 starší ručně psaný rejstřík k 6-2 (1746–1770): narození od sn. 161 (W sn. 194–195), oddaní podle ženicha kolem sn. 214, zemřelí kolem sn. 238–239; zahrnuje filiálky Černíkovice (Byzhradec, Domašín u Černíkovic …) a Dobré; snímek = pořadí snímku v ARON"
 url: "https://aron.vychodoceskearchivy.cz/apu/ec956979-2a84-44af-94c0-0a8ab722dcae"
 poznamka: "jen jednotlivé stránky"
+import:
+  prefix: "ix2770"
+  delitel: 1
+ocr:
+- soubor: "ocr-pero.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "5ea44898-4cc8-42e5-b305-4bdb51a14a87"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-03"
+  export: "vca-25-2770-rukopis.pagexml.zip"
+  snimky: "161–240"
+  stranek: 80
+  radku: 24896
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"
