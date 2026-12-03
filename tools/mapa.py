@@ -70,7 +70,8 @@ def fara_vca(sign, nazev, obsah, farnost):
     if farnost:
         return re.sub(r"\s*\(.*", "", str(farnost)).split(",")[0].strip()
     if m := (re.search(r"farnost ([^(,]+?)\s*(?:\(|,|$)", nazev) or
-             re.search(r"\bfary? ([A-ZÁČĎÉÍŘŠŤÚŽ]\w+(?: (?:nad|pod|u|v) \w+| [A-ZÁČĎÉÍŘŠŤÚŽ]\w+)*)", obsah)):
+             re.search(r"\b(?:farnost|far[ay]) ([A-ZÁČĎÉÍŘŠŤÚŽ]\w+(?: (?:nad|pod|u|v) \w+| [A-ZÁČĎÉÍŘŠŤÚŽ]\w+)*)",
+                       obsah)):
         return m[1].strip()
     if sign in FARY_VCA:
         return FARY_VCA[sign]

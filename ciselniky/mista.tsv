@@ -1320,8 +1320,8 @@ portafontium/kozlany	kozlany	Kožlany		Kožlany	Plzeň-sever	49.99361	13.54639	n
 portafontium/kozlany	strachovice	Strachovice	wikidata:Q12056491	Strachovice		50.0217	13.5142	wikidata	Wikidata Q12056491 „Strachovice“, 4 km od fary
 portafontium/kozojedy	bohy	Bohy	71901	Bohy	Plzeň-sever	49.9379	13.57567	navrh	odhad, 2 km od fary
 portafontium/kozojedy	brodeslavy	Brodeslavy	71927	Brodeslavy	Plzeň-sever	49.95367	13.55699	navrh	odhad, 3 km od fary
-portafontium/kralovice	kralovice	Kralovice		Kralovice	Plzeň-sever	49.97937	13.48312	navrh	farní obec, 0 km od fary
-portafontium/kralovice-civilni-matrika	kralovice	Kralovice	406538	Kralovice	Plzeň-sever	49.98192	13.48747	navrh	farní obec, 0 km od fary
+portafontium/kralovice	kralovice	Kralovice						chybi	nenalezeno
+portafontium/kralovice-civilni-matrika	kralovice	Kralovice		Kralovice – civilní matrika	Plzeň-sever	49.97937	13.48312	navrh	farní obec, 0 km od fary
 portafontium/kvasnovice	brezany	Břežany	14893	Břežany	Klatovy	49.34876	13.61735	navrh	odhad, 7 km od fary
 portafontium/kvasnovice	cernice	Černice (Z Černic)	25348	Černice	Klatovy	49.41807	13.6779	navrh	odhad, 3 km od fary
 portafontium/kvasnovice	chlum	Chlum	37303	Chlum	Klatovy	49.18313	13.44772	navrh	odhad, 29 km od fary
@@ -2360,318 +2360,33 @@ soatrebon/zhor	techobuz	Těchobuz	165441	Těchobuz	Pelhřimov	49.51009	14.93063	
 soatrebon/zhor	zadni-stritez	Zadní Střítež	125008	Zadní Střítež	Tábor	49.49408	14.91671	navrh	odhad, 2 km od fary
 soatrebon/zlata-koruna	dolni-plane	Dolní Pláně	193666	Dolní Pláně	Český Krumlov	48.77725	14.41899	navrh	odhad, 9 km od fary
 soatrebon/zlata-koruna	vezovata-plane	Věžovatá Pláně	193682	Věžovatá Pláně	Český Krumlov	48.77619	14.40906	navrh	odhad, 9 km od fary
-vca/028c84c6	bedovice	Bědovice						chybi	nenalezeno
-vca/033e0026	holice	Holice	410471	Holice	Pardubice	50.06601	15.9859	navrh	odhad
-vca/03e73362	teleci	Telecí	165701	Telecí	Svitavy	49.6949	16.18109	navrh	odhad
 vca/04844753	dolni-polanka	Dolní Polánka						chybi	nenalezeno
-vca/0617377e	dolni-nova-ves	Dolní Nová Ves	79294	Dolní Nová Ves	Jičín	50.42024	15.58648	navrh	odhad
-vca/0788cb9f	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad
-vca/07e774c6	velky-drevic	Velký Dřevíč	48402	Velký Dřevíč	Náchod	50.49829	16.18439	navrh	odhad
-vca/086ca9e8	knezice	Kněžice	66974	Kněžice	Chrudim	49.8618	15.52737	navrh	odhad
-vca/086ca9e8	ronov	Ronov						chybi	nenalezeno
-vca/0881df39	horni-studenec	Horní Studenec	44351	Horní Studenec	Havlíčkův Brod	49.71665	15.79878	navrh	odhad
 vca/0891960d	velke-petrovice	Velké Petrovice	obec:574571	Velké Petrovice	Náchod	50.51859	16.19841	navrh	odhad
-vca/09009cf1	saplava	Šaplava	162035	Šaplava	Hradec Králové	50.31504	15.54195	navrh	odhad
-vca/091d3e7a	drevic	Dřevíč						chybi	nenalezeno
-vca/091d3e7a	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad
-vca/091d3e7a	odolov	Odolov	156604	Odolov	Trutnov	50.52753	16.08971	navrh	odhad
-vca/0958cd99	dolni-nova-ves	Dolní Nová Ves	79294	Dolní Nová Ves	Jičín	50.42024	15.58648	navrh	odhad
-vca/0958cd99	lany	Lány	79324	Lány	Jičín	50.44584	15.55668	navrh	odhad
-vca/0958cd99	lukavec	Lukavec						chybi	nenalezeno
-vca/095ff98a	licno	Lično	83593	Lično	Rychnov nad Kněžnou	50.17787	16.17202	navrh	odhad
-vca/0a6b0b87	mezihori	Mezihoří	97233	Mezihoří	Jičín	50.39895	15.54025	navrh	odhad
-vca/0ba006cf	bydzovska-lhotka	Bydžovská Lhotka	93050	Bydžovská Lhotka	Hradec Králové	50.20254	15.53431	navrh	odhad
-vca/0ba006cf	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
 vca/0bde2d28	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
 vca/0d9b180b	uhrinovice	Uhřínovice	184217	Uhřínovice	Rychnov nad Kněžnou	50.19239	16.15986	navrh	odhad
-vca/0db3b2da	police	Police	125300	Police	Šumperk	49.81475	16.99628	navrh	odhad
-vca/0e1d3c1d	tis	Tis	56936	Tis	Rychnov nad Kněžnou	50.33876	16.24631	navrh	odhad
-vca/1091221e	paseky	Paseky	118176	Paseky	Chrudim	49.78409	16.12479	navrh	odhad
 vca/112cd078	prasek	Prasek	132888	Prasek	Hradec Králové	50.23868	15.54859	navrh	odhad
-vca/12241719	tis	Tis	56936	Tis	Rychnov nad Kněžnou	50.33876	16.24631	navrh	odhad
-vca/1227d3d8	ronov	Ronov	112674	Ronov	Žďár nad Sázavou	49.34941	16.13224	navrh	odhad
-vca/139956a9	chlum	Chlum	51560	Chlum	Jičín	50.38067	15.60271	navrh	odhad
-vca/139956a9	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/13e7e081	ostrov	Ostrov	170127	Ostrov	Jičín	50.33459	15.64251	navrh	odhad
-vca/13e7e081	trebnouseves	Třebnouševes	170135	Třebnouševes	Jičín	50.33925	15.65166	navrh	odhad
-vca/13fd443f	labetin	Labětín	144771	Labětín	Pardubice	50.0351	15.49668	navrh	odhad
-vca/15b1c35f	luzany	Lužany	89222	Lužany	Hradec Králové	50.33809	15.78917	navrh	odhad
-vca/15c96967	moravska-trebova	Moravská Třebová	obec:578444	Moravská Třebová	Svitavy	49.75991	16.65198	navrh	odhad
-vca/19a144b7	chroustov	Chroustov	54241	Chroustov	Nymburk	50.28659	15.34717	navrh	odhad
-vca/19a144b7	osek	Osek	112879	Osek	Nymburk	50.26775	15.36616	navrh	odhad
-vca/1b3c14da	zdonov	Zdoňov	192660	Zdoňov	Náchod	50.63234	16.13926	navrh	odhad
-vca/1d91bdf6	skuhrov	Skuhrov						chybi	nenalezeno
-vca/1e0a402b	stare-ohnistany	Staré Ohnišťany						chybi	nenalezeno
-vca/1e9a1306	doubravice	Doubravice	31275	Doubravice	Trutnov	50.40548	15.76188	navrh	odhad
-vca/1e9a1306	zabrezi	Zábřezí	168629	Zábřezí	Trutnov	50.4109	15.73621	navrh	odhad
-vca/1eebcc98	vyhnanice	Vyhnanice	187542	Vyhnanice	Rychnov nad Kněžnou	50.19907	16.11504	navrh	odhad
-vca/1f58f24e	jilovice	Jílovice	60160	Jílovice	Hradec Králové	50.25062	16.01268	navrh	odhad
-vca/1f963157	dolni-teplice	Dolní Teplice (Unterwekelsdorf)	166324	Dolní Teplice	Náchod	50.58439	16.17262	navrh	odhad
-vca/20af08c4	lany	Lány	79324	Lány	Jičín	50.44584	15.55668	navrh	odhad
-vca/20c784d2	chroustov	Chroustov	54259	Chroustov	Jičín	50.42952	15.67264	navrh	odhad
-vca/20c784d2	dubecno	Dubečno	66915	Dubečno	Nymburk	50.2718	15.3236	navrh	odhad
-vca/21951eef	habrina	Habřina	36480	Habřina	Hradec Králové	50.32594	15.82687	navrh	odhad
-vca/21951eef	holohlavy	Holohlavy	41297	Holohlavy	Hradec Králové	50.30794	15.86008	navrh	odhad
-vca/22927a7b	dolni-mesto	Dolní Město (oddáni v kostele sv. Víta v Lipnici)	29742	Dolní Město	Havlíčkův Brod	49.6277	15.3823	navrh	odhad
-vca/23385249	chomutice	Chomutice	52426	Chomutice	Jičín	50.35927	15.49618	navrh	odhad
-vca/24656d28	chlum	Chlum	51560	Chlum	Jičín	50.38067	15.60271	navrh	odhad
-vca/24656d28	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/24e3dfd3	novy-studenec	Nový Studenec	44377	Nový Studenec	Havlíčkův Brod	49.719	15.78699	navrh	odhad
 vca/25188412	veselska-lhota	Veselská Lhota	188344	Veselská Lhota	Jičín	50.34036	15.43931	navrh	odhad
-vca/252e013e	chlum	Chlum	51543	Chlum	Hradec Králové	50.27781	15.74785	navrh	odhad
-vca/25f0e18c	chotec	Choteč	97217	Choteč	Jičín	50.43286	15.51593	navrh	odhad
-vca/25f0e18c	hridelec	Hřídelec	79316	Hřídelec	Jičín	50.44844	15.53574	navrh	odhad
 vca/27c96dd2	prasek	Prasek	132888	Prasek	Hradec Králové	50.23868	15.54859	navrh	odhad
-vca/2820b8be	bydzovska-lhotka	Bydžovská Lhotka	93050	Bydžovská Lhotka	Hradec Králové	50.20254	15.53431	navrh	odhad
-vca/2820b8be	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
-vca/29345971	ostrov	Ostrov	170127	Ostrov	Jičín	50.33459	15.64251	navrh	odhad
-vca/29e8807d	horni-studenec	Horní Studenec	44351	Horní Studenec	Havlíčkův Brod	49.71665	15.79878	navrh	odhad
-vca/2a2e1e63	habrina	Habřina	36480	Habřina	Hradec Králové	50.32594	15.82687	navrh	odhad
-vca/2b91d562	horice	Hořice	410241	Hořice	Jičín	50.36609	15.63183	navrh	odhad
 vca/2c0afb7f	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/2cc4087e	rokytno	Rokytno	141071	Rokytno	Pardubice	50.10467	15.8893	navrh	odhad
-vca/2d59862d	klaster	Klášter	181951	Klášter	Havlíčkův Brod	49.80981	15.52979	navrh	odhad
-vca/2d5ee7b1	moravany	Moravany	98485	Moravany	Pardubice	50.00095	15.94071	navrh	odhad
-vca/2f1883eb	paseky	Paseky	118176	Paseky	Chrudim	49.78409	16.12479	navrh	odhad
-vca/2f28a95f	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
-vca/31523fc4	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/317234b7	holice	Holice	410471	Holice	Pardubice	50.06601	15.9859	navrh	odhad
-vca/319c1781	domoslavice	Domoslavice	30988	Domoslavice	Jičín	50.35936	15.55584	navrh	odhad
-vca/32246ac7	dvoriste	Dvořiště						chybi	nenalezeno
-vca/3225b7a4	sovolusky	Sovolusky	152684	Sovolusky	Pardubice	49.96925	15.5372	navrh	odhad
-vca/3425c49f	chotebor	Chotěboř	409502	Chotěboř	Havlíčkův Brod	49.72072	15.67018	navrh	odhad
-vca/37deb7cc	chotec	Choteč	97217	Choteč	Jičín	50.43286	15.51593	navrh	odhad
-vca/38020cae	libonice	Libonice	45217	Libonice	Jičín	50.36468	15.61837	navrh	odhad
-vca/38020cae	trebnouseves	Třebnouševes	170135	Třebnouševes	Jičín	50.33925	15.65166	navrh	odhad
-vca/38559f8d	drevic	Dřevíč						chybi	nenalezeno
-vca/38664082	malcin	Malčín	90433	Malčín	Havlíčkův Brod	49.68861	15.46516	navrh	odhad
-vca/38664082	volesnice	Volešnice (Olešnice)						chybi	nenalezeno
-vca/39af7d70	labetin	Labětín	144771	Labětín	Pardubice	50.0351	15.49668	navrh	odhad
-vca/3a072349	horice	Hořice (jen záznam v rejstříku)	410241	Hořice	Jičín	50.36609	15.63183	navrh	odhad
-vca/3a072349	trebnouseves	Třebnouševes	170135	Třebnouševes	Jičín	50.33925	15.65166	navrh	odhad
 vca/3a77c98b	saplava	Šaplava	162035	Šaplava	Hradec Králové	50.31504	15.54195	navrh	odhad
-vca/3aefbdf5	labetin	Labětín	144771	Labětín	Pardubice	50.0351	15.49668	navrh	odhad
-vca/3bc09c98	litosice	Litošice	85855	Litošice	Pardubice	49.98483	15.51423	navrh	odhad
-vca/3d376786	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
-vca/3d65324e	dvoriste	Dvořiště						chybi	nenalezeno
-vca/3e0b035f	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/3e0b035f	libonice	Libonice	45217	Libonice	Jičín	50.36468	15.61837	navrh	odhad
-vca/3e0c053b	basnice	Bašnice	1104	Bašnice	Jičín	50.33448	15.60502	navrh	odhad
-vca/3e0c053b	chlum	Chlum	51560	Chlum	Jičín	50.38067	15.60271	navrh	odhad
-vca/3e0c053b	chodovice	Chodovice	41351	Chodovice	Jičín	50.3765	15.58745	navrh	odhad
-vca/3e0c053b	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/3e0c053b	libonice	Libonice	45217	Libonice	Jičín	50.36468	15.61837	navrh	odhad
-vca/3e0c053b	trebnouseves	Třebnouševes	170135	Třebnouševes	Jičín	50.33925	15.65166	navrh	odhad
-vca/3e0fd31a	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
 vca/3e89a59e	prepychy	Přepychy	134708	Přepychy	Rychnov nad Kněžnou	50.23586	16.10653	navrh	odhad
-vca/3f5e524b	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/41552839	lhota-veselska	Lhota Veselská						chybi	nenalezeno
-vca/41552839	veseli	Veselí	180645	Veselí	Pardubice	50.01114	15.61882	navrh	odhad
-vca/41552839	veselska-lhota	Veselská Lhota	188344	Veselská Lhota	Jičín	50.34036	15.43931	navrh	odhad
-vca/41725265	bilsko	Bílsko	172651	Bílsko	Jičín	50.34859	15.26664	navrh	odhad
-vca/41725265	chlum	Chlum	51560	Chlum	Jičín	50.38067	15.60271	navrh	odhad
-vca/41725265	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/41836205	vapno	Vápno	176958	Vápno	Pardubice	50.10422	15.5329	navrh	odhad
 vca/418c5912	prepychy	Přepychy	134708	Přepychy	Rychnov nad Kněžnou	50.23586	16.10653	navrh	odhad
-vca/42453004	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
 vca/4261502d	radostovice	Radostovice	83615	Radostovice	Rychnov nad Kněžnou	50.18419	16.15479	navrh	odhad
-vca/434d7a12	lhota-veselska	Lhota Veselská						chybi	nenalezeno
-vca/44b4deab	velky-drevic	Velký Dřevíč	48402	Velký Dřevíč	Náchod	50.49829	16.18439	navrh	odhad
-vca/45ba61af	velka-skalice	Velká Skalice	191884	Velká Skalice	Kutná Hora	49.82692	15.16005	navrh	odhad
-vca/484b0f84	strezetice	Střezetice	157589	Střezetice	Hradec Králové	50.25827	15.71814	navrh	odhad
-vca/485675c0	prepychy	Přepychy	134694	Přepychy	Pardubice	50.10636	15.51989	navrh	odhad
 vca/4905538d	saplava	Šaplava	162035	Šaplava	Hradec Králové	50.31504	15.54195	navrh	odhad
-vca/4a39b308	drevic	Dřevíč						chybi	nenalezeno
-vca/4a5cdc0a	hroska	Hroška	4723	Hroška	Rychnov nad Kněžnou	50.2322	16.20558	navrh	odhad
-vca/4a6751df	libonice	Libonice	45217	Libonice	Jičín	50.36468	15.61837	navrh	odhad
-vca/4b75516b	velke-kosice	Velké Kosice						chybi	nenalezeno
-vca/4bc3877e	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad
-vca/4c894307	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/4d3b651f	veselska-lhota	Veselská Lhota	188344	Veselská Lhota	Jičín	50.34036	15.43931	navrh	odhad
-vca/4fb8e26c	tremosnice	Třemošnice	170739	Třemošnice	Chrudim	49.86912	15.58002	navrh	odhad
 vca/4fd0c120	panska-ves	Panská Ves	102172	Panská Ves	Česká Lípa	50.52781	14.56511	navrh	odhad
-vca/50baeb37	tremesna	Třemešná						chybi	nenalezeno
-vca/5252692a	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/5309dcaf	retova	Řetová	145351	Řetová	Ústí nad Orlicí	49.94579	16.38122	navrh	odhad
-vca/537fb104	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/55dec46f	blesno	Blešno	5584	Blešno	Hradec Králové	50.21391	15.93064	navrh	odhad
-vca/55dec46f	jenikovice	Jeníkovice	58360	Jeníkovice	Hradec Králové	50.22818	16.00263	navrh	odhad
-vca/55dec46f	ledce	Ledce	79669	Ledce	Hradec Králové	50.22381	16.04273	navrh	odhad
-vca/55dec46f	nepasice	Nepasice	103373	Nepasice	Hradec Králové	50.20834	15.95565	navrh	odhad
-vca/55dec46f	ujezdec	Újezdec	79677	Újezdec	Hradec Králové	50.2184	16.05285	navrh	odhad
-vca/566097a9	kojetin	Kojetín	67873	Kojetín	Havlíčkův Brod	49.65711	15.65808	navrh	odhad
-vca/56d5eaf9	blesno	Blešno	5584	Blešno	Hradec Králové	50.21391	15.93064	navrh	odhad
-vca/56d5eaf9	dolni-polanky	Dolní Polánky						chybi	nenalezeno
-vca/56d5eaf9	nepasice	Nepasice	103373	Nepasice	Hradec Králové	50.20834	15.95565	navrh	odhad
-vca/56d5eaf9	ujezdec	Újezdec	79677	Újezdec	Hradec Králové	50.2184	16.05285	navrh	odhad
-vca/572e91d2	bristany	Bříšťany	15067	Bříšťany	Jičín	50.31624	15.62082	navrh	odhad
-vca/572e91d2	libonice	Libonice	45217	Libonice	Jičín	50.36468	15.61837	navrh	odhad
-vca/572e91d2	trebnouseves	Třebnouševes	170135	Třebnouševes	Jičín	50.33925	15.65166	navrh	odhad
-vca/5854b841	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
 vca/58573527	dolni-polanka	Dolní Polánka						chybi	nenalezeno
-vca/58f67d18	placice	Plačice	121215	Plačice	Hradec Králové	50.19253	15.77181	navrh	odhad
-vca/5a2137af	habrina	Habřina	36480	Habřina	Hradec Králové	50.32594	15.82687	navrh	odhad
-vca/5b2068d3	zbecnik	Zbečník	48399	Zbečník	Náchod	50.48033	16.16805	navrh	odhad
-vca/5c27970d	vilemov	Vilémov	181978	Vilémov	Havlíčkův Brod	49.81566	15.53584	navrh	odhad
-vca/5cdd612c	loukov	Loukov						chybi	nenalezeno
-vca/5d07bf50	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/5dcc51a0	bydzovska-lhotka	Bydžovská Lhotka	93050	Bydžovská Lhotka	Hradec Králové	50.20254	15.53431	navrh	odhad
-vca/5dcc51a0	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
-vca/5fe17429	panska-ves	Panská Ves	102172	Panská Ves	Česká Lípa	50.52781	14.56511	navrh	odhad
-vca/5fe17429	radostovice	Radostovice	83615	Radostovice	Rychnov nad Kněžnou	50.18419	16.15479	navrh	odhad
-vca/601e9cd1	ceska-brusnice	Česká Brusnice						chybi	nenalezeno
-vca/61031db2	zbecnik	Zbečník	48399	Zbečník	Náchod	50.48033	16.16805	navrh	odhad
 vca/610bc734	radostovice	Radostovice	83615	Radostovice	Rychnov nad Kněžnou	50.18419	16.15479	navrh	odhad
-vca/647f50d9	skutec	Skuteč	149161	Skuteč	Chrudim	49.84347	15.99655	navrh	odhad
 vca/65470887	veselska-lhota	Veselská Lhota	188344	Veselská Lhota	Jičín	50.34036	15.43931	navrh	odhad
-vca/658a30ca	chlum	Chlum	51543	Chlum	Hradec Králové	50.27781	15.74785	navrh	odhad
 vca/665f8403	prasek	Prasek	132888	Prasek	Hradec Králové	50.23868	15.54859	navrh	odhad
-vca/66b7bada	lipnice	Lipnice	84174	Lipnice	Trutnov	50.42163	15.78709	navrh	odhad
-vca/66ff6b7a	svinistany	Svinišťany	28444	Svinišťany	Náchod	50.39341	15.98522	navrh	odhad
 vca/670de01e	prepychy	Přepychy	134708	Přepychy	Rychnov nad Kněžnou	50.23586	16.10653	navrh	odhad
-vca/68b96fa6	zabrezi	Zábřezí	168629	Zábřezí	Trutnov	50.4109	15.73621	navrh	odhad
-vca/69ccb8ca	doubravice-ii	Doubravice II	31275	Doubravice	Trutnov	50.40548	15.76188	navrh	odhad
-vca/69f0a137	tremosnice	Třemošnice	170739	Třemošnice	Chrudim	49.86912	15.58002	navrh	odhad
-vca/6b03bf33	rokytno	Rokytno	141071	Rokytno	Pardubice	50.10467	15.8893	navrh	odhad
-vca/6e163081	kal	Kal	62103	Kal	Jičín	50.46434	15.63476	navrh	odhad
-vca/6e9b465a	tis	Tis	56936	Tis	Rychnov nad Kněžnou	50.33876	16.24631	navrh	odhad
-vca/7047a4e4	dolni-polanky	Dolní Polánky						chybi	nenalezeno
-vca/706c273b	basnice	Bašnice	1104	Bašnice	Jičín	50.33448	15.60502	navrh	odhad
-vca/706c273b	chlum	Chlum	51560	Chlum	Jičín	50.38067	15.60271	navrh	odhad
-vca/706c273b	chvalina	Chvalina	45225	Chvalina	Jičín	50.35323	15.64739	navrh	odhad
-vca/706c273b	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/706c273b	libonice	Libonice	45217	Libonice	Jičín	50.36468	15.61837	navrh	odhad
-vca/706c273b	trebnouseves	Třebnouševes	170135	Třebnouševes	Jičín	50.33925	15.65166	navrh	odhad
-vca/7222708d	bousov	Bousov	8664	Bousov	Chrudim	49.90175	15.53542	navrh	odhad
-vca/722a0c46	lukavec	Lukavec						chybi	nenalezeno
 vca/7306c993	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/73bc70f9	panska-ves	Panská Ves	102172	Panská Ves	Česká Lípa	50.52781	14.56511	navrh	odhad
-vca/73bc70f9	radostovice	Radostovice	83615	Radostovice	Rychnov nad Kněžnou	50.18419	16.15479	navrh	odhad
-vca/7464a42b	chroustov	Chroustov	54259	Chroustov	Jičín	50.42952	15.67264	navrh	odhad
-vca/7464a42b	dvoriste	Dvořiště						chybi	nenalezeno
-vca/74847e63	zabrezi	Zábřezí	168629	Zábřezí	Trutnov	50.4109	15.73621	navrh	odhad
-vca/7486adc7	chlum	Chlum	51543	Chlum	Hradec Králové	50.27781	15.74785	navrh	odhad
 vca/759b544a	saplava	Šaplava	162035	Šaplava	Hradec Králové	50.31504	15.54195	navrh	odhad
-vca/75d3ebae	tremesna	Třemešná						chybi	nenalezeno
-vca/77858f1e	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
 vca/77aa09fa	panska-ves	Panská Ves	102172	Panská Ves	Česká Lípa	50.52781	14.56511	navrh	odhad
-vca/7a5309f7	sedletin	Sedletín	146854	Sedletín	Havlíčkův Brod	49.70845	15.56453	navrh	odhad
-vca/7abe4a13	drevic	Dřevíč						chybi	nenalezeno
-vca/7abe4a13	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad
-vca/7abe4a13	hronov	Hronov	48372	Hronov	Náchod	50.47968	16.1823	navrh	odhad
-vca/7d0b8d06	chlum	Chlum	51543	Chlum	Hradec Králové	50.27781	15.74785	navrh	odhad
-vca/7d6d9de4	lipnice	Lipnice	84174	Lipnice	Trutnov	50.42163	15.78709	navrh	odhad
-vca/7d6d9de4	loukov	Loukov						chybi	nenalezeno
-vca/7d7383be	knez	Kněž	167045	Kněž	Havlíčkův Brod	49.71913	15.48593	navrh	odhad
-vca/7d7383be	tis	Tis	56936	Tis	Rychnov nad Kněžnou	50.33876	16.24631	navrh	odhad
-vca/7e44564e	svetla-nad-sazavou	Světlá nad Sázavou	160512	Světlá nad Sázavou	Havlíčkův Brod	49.66801	15.40393	navrh	odhad
-vca/7ea7f630	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
 vca/7f0a79ef	panska-ves	Panská Ves	102172	Panská Ves	Česká Lípa	50.52781	14.56511	navrh	odhad
-vca/7fb7352a	chlum	Chlum	51543	Chlum	Hradec Králové	50.27781	15.74785	navrh	odhad
-vca/7fca644b	dvur-kralove-nad-labem	Dvůr Králové nad Labem	411248	Dvůr Králové nad Labem	Trutnov	50.43172	15.81402	navrh	odhad
-vca/7fdc8f9c	tremesna	Třemešná						chybi	nenalezeno
-vca/80001fa2	zdarky	Žďárky	195529	Žďárky	Náchod	50.46823	16.22734	navrh	odhad
-vca/804cb8c1	novy-studenec	Nový Studenec	44377	Nový Studenec	Havlíčkův Brod	49.719	15.78699	navrh	odhad
-vca/81ee250d	maslojedy	Máslojedy	92215	Máslojedy	Hradec Králové	50.29693	15.75882	navrh	odhad
-vca/8344294f	chlum	Chlum	51560	Chlum	Jičín	50.38067	15.60271	navrh	odhad
-vca/8344294f	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/83cc14ee	vilemov	Vilémov	181978	Vilémov	Havlíčkův Brod	49.81566	15.53584	navrh	odhad
-vca/840eda57	drevic	Dřevíč						chybi	nenalezeno
-vca/852fe62e	rokytno	Rokytno	141071	Rokytno	Pardubice	50.10467	15.8893	navrh	odhad
-vca/875be509	lany	Lány	79324	Lány	Jičín	50.44584	15.55668	navrh	odhad
-vca/8836acb0	skuhrov	Skuhrov						chybi	nenalezeno
-vca/8917861a	saplava	Šaplava	162035	Šaplava	Hradec Králové	50.31504	15.54195	navrh	odhad
-vca/8ac2ce16	zdarky	Žďárky	195529	Žďárky	Náchod	50.46823	16.22734	navrh	odhad
-vca/8b7e2077	horni-studenec	Horní Studenec	44351	Horní Studenec	Havlíčkův Brod	49.71665	15.79878	navrh	odhad
-vca/8daef968	rokytno	Rokytno	141071	Rokytno	Pardubice	50.10467	15.8893	navrh	odhad
-vca/8dfdfd48	knezice	Kněžice	66974	Kněžice	Chrudim	49.8618	15.52737	navrh	odhad
-vca/8e444373	jilovice	Jílovice	60160	Jílovice	Hradec Králové	50.25062	16.01268	navrh	odhad
-vca/8e90b3d0	lhota-veselska	Lhota Veselská						chybi	nenalezeno
-vca/8f005d1c	doubravice	Doubravice	31275	Doubravice	Trutnov	50.40548	15.76188	navrh	odhad
-vca/8f43859d	horni-studenec	Horní Studenec	44351	Horní Studenec	Havlíčkův Brod	49.71665	15.79878	navrh	odhad
-vca/8fbdf6f7	lukavec	Lukavec						chybi	nenalezeno
-vca/9126d628	horni-teplice	Horní Teplice (Oberweckelsdorff)	166332	Horní Teplice	Náchod	50.60586	16.16666	navrh	odhad
-vca/920547a2	dvoriste	Dvořiště						chybi	nenalezeno
-vca/92582e21	horice	Hořice	410241	Hořice	Jičín	50.36609	15.63183	navrh	odhad
-vca/92a484fc	habrina	Habřina	36480	Habřina	Hradec Králové	50.32594	15.82687	navrh	odhad
-vca/92a484fc	semonice	Semonice	147362	Semonice	Náchod	50.33457	15.88573	navrh	odhad
-vca/9314a44d	zdarky	Žďárky	195529	Žďárky	Náchod	50.46823	16.22734	navrh	odhad
-vca/93abb79b	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
-vca/95847b5d	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
-vca/961ea9a8	horni-teplice	Horní Teplice (Ober Wekelsdorf)	166332	Horní Teplice	Náchod	50.60586	16.16666	navrh	odhad
-vca/961ea9a8	unterwekelsdorf	Unterwekelsdorf (Dolní Teplice)						chybi	nenalezeno
-vca/972532e9	ceska-brusnice	Česká Brusnice						chybi	nenalezeno
-vca/9760c6c0	bedovice	Bědovice						chybi	nenalezeno
-vca/9760c6c0	blesno	Blešno	5584	Blešno	Hradec Králové	50.21391	15.93064	navrh	odhad
-vca/9760c6c0	dolni-polanka	Dolní Polánka						chybi	nenalezeno
-vca/9760c6c0	dolni-polanky	Dolní Polánky						chybi	nenalezeno
-vca/9760c6c0	nepasice	Nepasice	103373	Nepasice	Hradec Králové	50.20834	15.95565	navrh	odhad
-vca/9760c6c0	trebechovice-pod-orebem	Třebechovice pod Orebem	169455	Třebechovice pod Orebem	Hradec Králové	50.20097	15.99223	navrh	odhad
-vca/9760c6c0	ujezdec	Újezdec	79677	Újezdec	Hradec Králové	50.2184	16.05285	navrh	odhad
-vca/98b58686	cervena-tremesna	Červená Třemešná	20729	Červená Třemešná	Jičín	50.39933	15.6435	navrh	odhad
-vca/98b58686	jahodna	Jahodná (ženich)						chybi	nenalezeno
-vca/98b58686	tremesna	Třemešná						chybi	nenalezeno
-vca/999b5545	janovec	Janovec						chybi	nenalezeno
-vca/99b7e57a	skutec	Skuteč	149161	Skuteč	Chrudim	49.84347	15.99655	navrh	odhad
-vca/9aebe839	tis	Tis	56936	Tis	Rychnov nad Kněžnou	50.33876	16.24631	navrh	odhad
-vca/9b3105b7	tis	Tis	56936	Tis	Rychnov nad Kněžnou	50.33876	16.24631	navrh	odhad
-vca/9bf9b7bd	tis	Tis	56936	Tis	Rychnov nad Kněžnou	50.33876	16.24631	navrh	odhad
-vca/9cc2dd02	tis	Tis	56936	Tis	Rychnov nad Kněžnou	50.33876	16.24631	navrh	odhad
-vca/9ce8ec27	chlum	Chlum	51560	Chlum	Jičín	50.38067	15.60271	navrh	odhad
-vca/9ce8ec27	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/9d3e18cd	skuhrov	Skuhrov						chybi	nenalezeno
-vca/9d9f953d	maslojedy	Máslojedy	92215	Máslojedy	Hradec Králové	50.29693	15.75882	navrh	odhad
-vca/9dac42dd	trebnouseves	Třebnouševes	170135	Třebnouševes	Jičín	50.33925	15.65166	navrh	odhad
-vca/9eb84480	malcin	Malčín	90433	Malčín	Havlíčkův Brod	49.68861	15.46516	navrh	odhad
-vca/9eb84480	volesnice	Volešnice (Olešnice)						chybi	nenalezeno
 vca/9edd8280	prasek	Prasek	132888	Prasek	Hradec Králové	50.23868	15.54859	navrh	odhad
-vca/9f445f68	bedovice	Bědovice						chybi	nenalezeno
-vca/9f445f68	blesno	Blešno	5584	Blešno	Hradec Králové	50.21391	15.93064	navrh	odhad
-vca/9f445f68	jenikovice	Jeníkovice	58360	Jeníkovice	Hradec Králové	50.22818	16.00263	navrh	odhad
-vca/9f445f68	nepasice	Nepasice	103373	Nepasice	Hradec Králové	50.20834	15.95565	navrh	odhad
 vca/9f5c7d19	lhota-veselska	Lhota Veselská						chybi	nenalezeno
-vca/a02aee83	habrina	Habřina	36480	Habřina	Hradec Králové	50.32594	15.82687	navrh	odhad
-vca/a080ab0c	doudleby	Doudleby						chybi	nenalezeno
-vca/a080ab0c	kostelec-nad-orlici	Kostelec nad Orlicí	70190	Kostelec nad Orlicí	Rychnov nad Kněžnou	50.12267	16.21319	navrh	odhad
-vca/a080ab0c	vyhnanov	Vyhnánov	31445	Vyhnánov	Rychnov nad Kněžnou	50.10057	16.26104	navrh	odhad
-vca/a09017a1	doubravice	Doubravice	17710	Doubravice	Jičín	50.49099	15.36163	navrh	odhad
 vca/a102b16e	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
-vca/a1cbbf8b	skutec	Skuteč	149161	Skuteč	Chrudim	49.84347	15.99655	navrh	odhad
-vca/a20274bb	skutec	Skuteč	149161	Skuteč	Chrudim	49.84347	15.99655	navrh	odhad
 vca/a27291fd	voderady	Voděrady	184225	Voděrady	Rychnov nad Kněžnou	50.20869	16.15314	navrh	odhad
-vca/a2be571a	blesno	Blešno	5584	Blešno	Hradec Králové	50.21391	15.93064	navrh	odhad
-vca/a48aacb8	ostromer	Ostroměř	115720	Ostroměř	Jičín	50.37246	15.54949	navrh	odhad
-vca/a58588c9	rokytno	Rokytno	141071	Rokytno	Pardubice	50.10467	15.8893	navrh	odhad
-vca/a6fc94f3	nachod	Náchod	410373	Náchod	Náchod	50.4167	16.16289	navrh	odhad
-vca/a7383263	nepasice	Nepasice	103373	Nepasice	Hradec Králové	50.20834	15.95565	navrh	odhad
-vca/a76b0451	ceska-brusnice	Česká Brusnice						chybi	nenalezeno
-vca/a7e47710	moravany	Moravany	98485	Moravany	Pardubice	50.00095	15.94071	navrh	odhad
-vca/a8cf9f72	drevic	Dřevíč						chybi	nenalezeno
-vca/a9b6bc9c	babice	Babice	612	Babice	Hradec Králové	50.1921	15.58551	navrh	odhad
-vca/aaf8f51b	strezetice	Střezetice	157589	Střezetice	Hradec Králové	50.25827	15.71814	navrh	odhad
-vca/ab6c299c	malcin	Malčín	90433	Malčín	Havlíčkův Brod	49.68861	15.46516	navrh	odhad
-vca/ac868dd5	moravska-trebova	Moravská Třebová	obec:578444	Moravská Třebová	Svitavy	49.75991	16.65198	navrh	odhad
-vca/ad3d8dc5	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/ad50fb72	moravany	Moravany	98485	Moravany	Pardubice	50.00095	15.94071	navrh	odhad
-vca/ae8694a7	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
-vca/b010c0a6	holice	Holice	410471	Holice	Pardubice	50.06601	15.9859	navrh	odhad
-vca/b135ae94	knezice	Kněžice	66974	Kněžice	Chrudim	49.8618	15.52737	navrh	odhad
-vca/b21965c9	krivice	Křivice	76368	Křivice	Rychnov nad Kněžnou	50.17942	16.11138	navrh	odhad
-vca/b2400fd7	moravska-trebova	Moravská Třebová	obec:578444	Moravská Třebová	Svitavy	49.75991	16.65198	navrh	odhad
-vca/b2977291	zabrezi	Zábřezí	168629	Zábřezí	Trutnov	50.4109	15.73621	navrh	odhad
-vca/b2de5250	hronov	Hronov	48372	Hronov	Náchod	50.47968	16.1823	navrh	odhad
-vca/b6277f9f	velka-skalice	Velká Skalice	191884	Velká Skalice	Kutná Hora	49.82692	15.16005	navrh	odhad
-vca/b708d579	paseky	Paseky	118176	Paseky	Chrudim	49.78409	16.12479	navrh	odhad
-vca/b708d579	skutec	Skuteč	149161	Skuteč	Chrudim	49.84347	15.99655	navrh	odhad
-vca/b7634dcb	velky-drevic	Velký Dřevíč	48402	Velký Dřevíč	Náchod	50.49829	16.18439	navrh	odhad
-vca/b86383da	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/ba3ab733	trebechovice-pod-orebem	Třebechovice pod Orebem	169455	Třebechovice pod Orebem	Hradec Králové	50.20097	15.99223	navrh	odhad
-vca/bb997f9f	dvoriste	Dvořiště						chybi	nenalezeno
-vca/bbf479c1	skuhrov	Skuhrov						chybi	nenalezeno
-vca/bc6be995	teleci	Telecí	165701	Telecí	Svitavy	49.6949	16.18109	navrh	odhad
-vca/bd32c3f6	machov	Machov	89842	Machov	Náchod	50.49927	16.2769	navrh	odhad
-vca/bd48710b	ronov	Ronov	112674	Ronov	Žďár nad Sázavou	49.34941	16.13224	navrh	odhad
-vca/be1b9eca	zdarky	Žďárky	195529	Žďárky	Náchod	50.46823	16.22734	navrh	odhad
 vca/bela	gissaus	Gissaus						chybi	nenalezeno; Wikidata nic do 25 km od fary
 vca/bela	padoli	Pádolí						chybi	nenalezeno; Wikidata nic do 25 km od fary
 vca/bela	rastdorf	Rastdorf						chybi	nenalezeno; Wikidata nic do 25 km od fary
@@ -2684,6 +2399,7 @@ vca/bily-ujezd	hroska	Hroška	4723	Hroška	Rychnov nad Kněžnou	50.2322	16.2055
 vca/bily-ujezd	licno	Lično	83593	Lično	Rychnov nad Kněžnou	50.17787	16.17202	navrh	odhad, 8 km od fary
 vca/bily-ujezd	lomy	Lomy	112801	Lomy	Rychnov nad Kněžnou	50.27144	16.31692	navrh	odhad, 7 km od fary
 vca/bily-ujezd	osecnice	Osečnice	112810	Osečnice	Rychnov nad Kněžnou	50.25717	16.3069	navrh	odhad, 6 km od fary
+vca/bily-ujezd	ostrov	Ostrov						chybi	daleko od fary (43 km)
 vca/bily-ujezd	proloh	Proloh	112828	Proloh	Rychnov nad Kněžnou	50.24809	16.30415	navrh	odhad, 6 km od fary
 vca/bily-ujezd	ujezd	Újezd	173657	Újezd	Hradec Králové	50.27431	15.89307	navrh	odhad, 24 km od fary
 vca/bohuslavice	bohuslavice	Bohuslavice		Bohuslavice	Náchod	50.3129	16.0863	navrh	farní obec, 0 km od fary
@@ -2691,6 +2407,8 @@ vca/bohuslavice	krcin	Krčín	106437	Krčín	Náchod	50.35256	16.12949	navrh	odh
 vca/bohuslavice	vrsovka	Vršovka	186635	Vršovka	Náchod	50.32319	16.12016	navrh	odhad, 3 km od fary
 vca/borohradek	svetla	Světlá	195219	Světlá	Rychnov nad Kněžnou	50.12954	16.08124	navrh	odhad, 4 km od fary
 vca/borohradek	zdar-nad-orlici	Žďár nad Orlicí	195227	Žďár nad Orlicí	Rychnov nad Kněžnou	50.11976	16.06934	navrh	odhad, 3 km od fary
+vca/byst	drahos	Drahoš	141062	Drahoš	Pardubice	50.10004	15.90873	navrh	odhad, 4 km od fary
+vca/byst	rokytno	Rokytno	141071	Rokytno	Pardubice	50.10467	15.8893	navrh	odhad, 4 km od fary
 vca/bystre	bacetin	Bačetín	744	Bačetín	Rychnov nad Kněžnou	50.29978	16.23331	navrh	odhad, 3 km od fary
 vca/bystre	bystre	Bystré		Bystré	Rychnov nad Kněžnou	50.32201	16.25561	navrh	farní obec, 0 km od fary
 vca/bystre	domasin	Domašín	30741	Domašín	Rychnov nad Kněžnou	50.29048	16.20069	navrh	odhad, 5 km od fary
@@ -2700,29 +2418,11 @@ vca/bystre	ohnisov	Ohnišov	109266	Ohnišov	Rychnov nad Kněžnou	50.32259	16.21
 vca/bystre	sendraz	Sendraž	59102	Sendraž	Náchod	50.36761	16.20208	navrh	odhad, 6 km od fary
 vca/bystre	sudin	Sudín	752	Sudín	Rychnov nad Kněžnou	50.29351	16.24128	navrh	odhad, 3 km od fary
 vca/bystre	tis	Tis	56936	Tis	Rychnov nad Kněžnou	50.33876	16.24631	navrh	odhad, 2 km od fary
-vca/c012411e	dolni-polanka	Dolní Polánka						chybi	nenalezeno
-vca/c012411e	nepasice	Nepasice	103373	Nepasice	Hradec Králové	50.20834	15.95565	navrh	odhad
-vca/c02439ab	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad
 vca/c031bc31	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
-vca/c2a14e40	novy-studenec	Nový Studenec	44377	Nový Studenec	Havlíčkův Brod	49.719	15.78699	navrh	odhad
-vca/c3132a6a	police	Police	125300	Police	Šumperk	49.81475	16.99628	navrh	odhad
 vca/c4cf10e3	radostovice	Radostovice	83615	Radostovice	Rychnov nad Kněžnou	50.18419	16.15479	navrh	odhad
-vca/c52d1e45	podhorni-ujezd	Podhorní Újezd	123668	Podhorní Újezd	Jičín	50.38887	15.52093	navrh	odhad
-vca/c57c19c5	horni-studenec	Horní Studenec	44351	Horní Studenec	Havlíčkův Brod	49.71665	15.79878	navrh	odhad
-vca/c57c19c5	struzinec	Stružinec	172570	Stružinec	Havlíčkův Brod	49.72473	15.83633	navrh	odhad
 vca/c5c85977	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
-vca/c5c8db57	radostovice	Radostovice	83615	Radostovice	Rychnov nad Kněžnou	50.18419	16.15479	navrh	odhad
-vca/c626a194	volesnice	Volešnice (Olešnice)						chybi	nenalezeno
-vca/c6eb9242	bydzovska-lhotka	Bydžovská Lhotka	93050	Bydžovská Lhotka	Hradec Králové	50.20254	15.53431	navrh	odhad
-vca/c706e2e6	drahos	Drahoš	141062	Drahoš	Pardubice	50.10004	15.90873	navrh	odhad
-vca/c706e2e6	rokytno	Rokytno	141071	Rokytno	Pardubice	50.10467	15.8893	navrh	odhad
 vca/c7706525	panska-ves	Panská Ves	102172	Panská Ves	Česká Lípa	50.52781	14.56511	navrh	odhad
-vca/c80ffdc7	dolni-nova-ves	Dolní Nová Ves	79294	Dolní Nová Ves	Jičín	50.42024	15.58648	navrh	odhad
-vca/c84739a2	chroustov	Chroustov	54259	Chroustov	Jičín	50.42952	15.67264	navrh	odhad
-vca/c913adde	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
 vca/c999f214	voderady	Voděrady	184225	Voděrady	Rychnov nad Kněžnou	50.20869	16.15314	navrh	odhad
-vca/ca129fc1	tupesy	Tupesy	171549	Tupesy	Pardubice	49.99467	15.5705	navrh	odhad
-vca/ca73c8c5	moravska-trebova	Moravská Třebová (knížecí)	obec:578444	Moravská Třebová	Svitavy	49.75991	16.65198	navrh	odhad
 vca/castolovice	castolovice	Častolovice		Častolovice	Rychnov nad Kněžnou	50.13044	16.18106	navrh	farní obec, 0 km od fary
 vca/castolovice	castolovice-ledska	Častolovice – Ledská	18627	Častolovice	Rychnov nad Kněžnou	50.1291	16.18128	navrh	odhad, 0 km od fary
 vca/castolovice	cestice	Čestice	23353	Čestice	Rychnov nad Kněžnou	50.12782	16.14573	navrh	odhad, 3 km od fary
@@ -2739,20 +2439,31 @@ vca/castolovice	radostovice	Radostovice	83615	Radostovice	Rychnov nad Kněžnou	
 vca/castolovice	synkov	Synkov	161811	Synkov	Rychnov nad Kněžnou	50.14454	16.21465	navrh	odhad, 3 km od fary
 vca/castolovice	uhrinovice	Uhřínovice	184217	Uhřínovice	Rychnov nad Kněžnou	50.19239	16.15986	navrh	odhad, 7 km od fary
 vca/ce462a38	vyhnanice	Vyhnanice	187542	Vyhnanice	Rychnov nad Kněžnou	50.19907	16.11504	navrh	odhad
-vca/ce883707	habrina	Habřina	36480	Habřina	Hradec Králové	50.32594	15.82687	navrh	odhad
-vca/ceb4a643	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
 vca/cerekvice-nad-loucnou	cerekvice-nad-loucnou	Cerekvice nad Loučnou (farnost)		Cerekvice nad Loučnou	Svitavy	49.8984	16.2184	navrh	farní obec, 0 km od fary
+vca/cerveny-kostelec	drevic	Dřevíč						chybi	nenalezeno
+vca/cerveny-kostelec	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad, 4 km od fary
+vca/cerveny-kostelec	hronov	Hronov	48372	Hronov	Náchod	50.47968	16.1823	navrh	odhad, 6 km od fary
+vca/cerveny-kostelec	odolov	Odolov	156604	Odolov	Trutnov	50.52753	16.08971	navrh	odhad, 6 km od fary
+vca/ceska-bela	kojetin	Kojetín	67873	Kojetín	Havlíčkův Brod	49.65711	15.65808	navrh	odhad, 3 km od fary
+vca/ceska-skalice	svinistany	Svinišťany	28444	Svinišťany	Náchod	50.39341	15.98522	navrh	odhad, 4 km od fary
 vca/ceska-trebova	ceska-trebova	Česká Třebová		Česká Třebová	Ústí nad Orlicí	49.90246	16.44654	navrh	farní obec, 0 km od fary
 vca/ceske-mezirici	ceske-mezirici	České Meziříčí		České Meziříčí	Rychnov nad Kněžnou	50.28653	16.04378	navrh	farní obec, 0 km od fary
 vca/ceske-mezirici	kralova-lhota	Králova Lhota	72613	Králova Lhota	Rychnov nad Kněžnou	50.29441	15.99901	navrh	odhad, 3 km od fary
 vca/ceske-mezirici	rohenice	Rohenice	22691	Rohenice	Rychnov nad Kněžnou	50.30928	16.03214	navrh	odhad, 3 km od fary
 vca/ceske-mezirici	skrsice	Skršice	148661	Skršice	Rychnov nad Kněžnou	50.27505	16.00755	navrh	odhad, 3 km od fary
 vca/ceske-mezirici	vrsovka	Vršovka	186635	Vršovka	Náchod	50.32319	16.12016	navrh	odhad, 7 km od fary
-vca/cf69a077	chvojno	Chvojno						chybi	nenalezeno
 vca/chocen	chocen	Choceň		Choceň	Ústí nad Orlicí	50.00178	16.22269	navrh	farní obec, 0 km od fary
 vca/chocen	koldin	Koldín	68039	Koldín	Ústí nad Orlicí	50.03682	16.25162	navrh	odhad, 4 km od fary
+vca/chodovice	bilsko	Bílsko	172651	Bílsko	Jičín	50.34859	15.26664	navrh	odhad, 23 km od fary
+vca/chodovice	chlum	Chlum	51560	Chlum	Jičín	50.38067	15.60271	navrh	odhad, 1 km od fary
+vca/chodovice	hlasek	Hlásek						chybi	nenalezeno
+vca/chodovice	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad, 1 km od fary
+vca/chomutice	chomutice	Chomutice		Chomutice	Jičín	50.35943	15.49588	navrh	farní obec, 0 km od fary
 vca/chomutice	nove-smrkovice	Nové Smrkovice	106739	Nové Smrkovice	Jičín	50.35963	15.54227	navrh	odhad, 3 km od fary
+vca/chotebor	chotebor	Chotěboř		Chotěboř	Havlíčkův Brod	49.72211	15.67055	navrh	farní obec, 0 km od fary
 vca/choteborky	luzany	Lužany	89222	Lužany	Hradec Králové	50.33809	15.78917	navrh	odhad, 2 km od fary
+vca/chotec	chotec	Choteč		Choteč	Jičín	50.43109	15.51501	navrh	farní obec, 0 km od fary
+vca/chotec	hridelec	Hřídelec	79316	Hřídelec	Jičín	50.44844	15.53574	navrh	odhad, 2 km od fary
 vca/chroustovice	chroustovice	Chroustovice		Chroustovice	Chrudim	49.9546	15.99222	navrh	farní obec, 0 km od fary
 vca/chroustovice	opocno	Opočno	168998	Opočno	Pardubice	49.98481	16.04443	navrh	odhad, 5 km od fary
 vca/chroustovice	radhost	Radhošť	137642	Radhošť	Ústí nad Orlicí	49.98755	16.07602	navrh	odhad, 7 km od fary
@@ -2760,32 +2471,15 @@ vca/chroustovice	trusnov	Trusnov	169005	Trusnov	Pardubice	50.00012	16.04399	navr
 vca/chroustovice	turov	Turov	123901	Turov	Ústí nad Orlicí	50.02416	16.2774	navrh	odhad, 22 km od fary
 vca/chroustovice	tynistko	Týnišťko	172430	Týnišťko	Ústí nad Orlicí	49.99887	16.09712	navrh	odhad, 9 km od fary
 vca/chroustovice	vostrov	Vostrov						chybi	nenalezeno; Wikidata nic do 25 km od fary
-vca/d0350fe6	dolni-ujezd	Dolní Újezd	30295	Dolní Újezd	Svitavy	49.82562	16.25461	navrh	odhad
+vca/cibuz	velka-skalice	Velká Skalice						chybi	daleko od fary (72 km)
 vca/d13ad424	zadrazany	Zadražany	189677	Zadražany	Hradec Králové	50.19848	15.47264	navrh	odhad
-vca/d19703b9	luzany	Lužany	89222	Lužany	Hradec Králové	50.33809	15.78917	navrh	odhad
-vca/d2c8b9b1	holice	Holice	410471	Holice	Pardubice	50.06601	15.9859	navrh	odhad
-vca/d3af9cf5	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
-vca/d4f4762e	saplava	Šaplava	162035	Šaplava	Hradec Králové	50.31504	15.54195	navrh	odhad
-vca/d5220b27	horni-studenec	Horní Studenec	44351	Horní Studenec	Havlíčkův Brod	49.71665	15.79878	navrh	odhad
-vca/d5a00b20	velka-skalice	Velká Skalice	191884	Velká Skalice	Kutná Hora	49.82692	15.16005	navrh	odhad
-vca/d92f78e0	mezihori	Mezihoří	97233	Mezihoří	Jičín	50.39895	15.54025	navrh	odhad
 vca/d9ce5151	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
-vca/da2acc3e	chlum	Chlum	51543	Chlum	Hradec Králové	50.27781	15.74785	navrh	odhad
 vca/damnikov	damnikov	Damníkov		Damníkov	Ústí nad Orlicí	49.872	16.56036	navrh	farní obec, 0 km od fary
 vca/damnikov	kvetna	Květná	89010	Květná	Ústí nad Orlicí	49.84954	16.59461	navrh	odhad, 3 km od fary
 vca/damnikov	lukova	Luková	89028	Luková	Ústí nad Orlicí	49.87548	16.60667	navrh	odhad, 3 km od fary
 vca/damnikov	rudoltice	Rudoltice	143502	Rudoltice	Ústí nad Orlicí	49.89833	16.56986	navrh	odhad, 3 km od fary
 vca/damnikov	trebovice	Třebovice	170461	Třebovice	Ústí nad Orlicí	49.85925	16.50204	navrh	odhad, 4 km od fary
 vca/damnikov	trpik	Trpík	24694	Trpík	Ústí nad Orlicí	49.84748	16.5699	navrh	odhad, 3 km od fary
-vca/dcb402a9	horni-studenec	Horní Studenec	44351	Horní Studenec	Havlíčkův Brod	49.71665	15.79878	navrh	odhad
-vca/dd3d980f	mezihori	Mezihoří	97233	Mezihoří	Jičín	50.39895	15.54025	navrh	odhad
-vca/dd51f037	kostelec-nad-orlici	Kostelec nad Orlicí	70190	Kostelec nad Orlicí	Rychnov nad Kněžnou	50.12267	16.21319	navrh	odhad
-vca/dd51f037	praha	Praha						chybi	nenalezeno
-vca/dd52a7d2	jenikovice	Jeníkovice	58360	Jeníkovice	Hradec Králové	50.22818	16.00263	navrh	odhad
-vca/dd52a7d2	nepasice	Nepasice	103373	Nepasice	Hradec Králové	50.20834	15.95565	navrh	odhad
-vca/de70c7f8	zdarky	Žďárky	195529	Žďárky	Náchod	50.46823	16.22734	navrh	odhad
-vca/de8fd559	habry	Habry	36471	Habry	Havlíčkův Brod	49.75603	15.48486	navrh	odhad
-vca/de8fd559	hoglova-hut	Hoglova huť						chybi	nenalezeno
 vca/de94f385	saplava	Šaplava	162035	Šaplava	Hradec Králové	50.31504	15.54195	navrh	odhad
 vca/destne-v-orlickych-horach	destne	Deštné		Deštné v Orlických horách	Rychnov nad Kněžnou	50.30456	16.35011	navrh	farní obec, 0 km od fary
 vca/destne-v-orlickych-horach	huttenberg	Hüttenberg						chybi	nenalezeno; Wikidata nic do 25 km od fary
@@ -2832,84 +2526,79 @@ vca/dolni-ujezd	dolni-ujezd	Dolní Újezd		Dolní Újezd	Svitavy	49.82543	16.253
 vca/dolni-ujezd	horni-ujezd	Horní Újezd	44504	Horní Újezd	Svitavy	49.80348	16.23294	navrh	odhad, 3 km od fary
 vca/dolni-ujezd	osik	Osík	113107	Osík	Svitavy	49.84355	16.28467	navrh	odhad, 3 km od fary
 vca/dolni-ujezd	vidlata-sec	Vidlatá Seč	181692	Vidlatá Seč	Svitavy	49.83604	16.20521	navrh	odhad, 4 km od fary
-vca/e074f712	doubravice	Doubravice	31275	Doubravice	Trutnov	50.40548	15.76188	navrh	odhad
-vca/e2842dd4	holice	Holice	410471	Holice	Pardubice	50.06601	15.9859	navrh	odhad
-vca/e31e3df9	podmoklany	Podmoklany	44385	Podmoklany	Havlíčkův Brod	49.72153	15.76774	navrh	odhad
-vca/e320e9c3	mezihori	Mezihoří	97233	Mezihoří	Jičín	50.39895	15.54025	navrh	odhad
-vca/e3d0aca7	podhorni-ujezd	Podhorní Újezd	123668	Podhorní Újezd	Jičín	50.38887	15.52093	navrh	odhad
-vca/e3dccf61	cervena-tremesna	Červená Třemešná	20729	Červená Třemešná	Jičín	50.39933	15.6435	navrh	odhad
-vca/e3dccf61	tremesna	Třemešná						chybi	nenalezeno
-vca/e402119a	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/e4693eaa	tereziny-dary	Tereziny Dary	166553	Tereziny Dary	Jičín	50.34123	15.52705	navrh	odhad
-vca/e63b8ac6	libonice	Libonice	45217	Libonice	Jičín	50.36468	15.61837	navrh	odhad
-vca/e6d4f77f	strezetice	Střezetice	157589	Střezetice	Hradec Králové	50.25827	15.71814	navrh	odhad
-vca/e723f4a7	strezetice	Střezetice	157589	Střezetice	Hradec Králové	50.25827	15.71814	navrh	odhad
-vca/e7614284	jahodna	Jahodná						chybi	nenalezeno
-vca/e80c9044	svatojansky-ujezd	Svatojánský Újezd	97250	Svatojanský Újezd	Jičín	50.42595	15.54293	navrh	odhad
-vca/e8776b3c	lukavec	Lukavec						chybi	nenalezeno
-vca/e8db4377	paseky	Paseky	118176	Paseky	Chrudim	49.78409	16.12479	navrh	odhad
-vca/ea578c13	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad
-vca/eb7a0614	lipoltice	Lipoltice	84336	Lipoltice	Pardubice	49.98777	15.56888	navrh	odhad
-vca/eb9dcded	maslojedy	Máslojedy	92215	Máslojedy	Hradec Králové	50.29693	15.75882	navrh	odhad
-vca/ebc6fd0d	habrina	Habřina	36480	Habřina	Hradec Králové	50.32594	15.82687	navrh	odhad
-vca/ebdc93ac	ceska-brusnice	Česká Brusnice						chybi	nenalezeno
-vca/ed254416	dvoriste	Dvořiště						chybi	nenalezeno
-vca/ee904cea	basnice	Bašnice	1104	Bašnice	Jičín	50.33448	15.60502	navrh	odhad
-vca/ee904cea	libonice	Libonice	45217	Libonice	Jičín	50.36468	15.61837	navrh	odhad
-vca/ee904cea	ostrov	Ostrov	170127	Ostrov	Jičín	50.33459	15.64251	navrh	odhad
-vca/ee904cea	trebnouseves	Třebnouševes	170135	Třebnouševes	Jičín	50.33925	15.65166	navrh	odhad
+vca/dvur-kralove-nad-labem-civilni-matrika	dvur-kralove-nad-labem	Dvůr Králové nad Labem		Dvůr Králové nad Labem – civilní matrika	Trutnov	50.4339	15.8136	navrh	farní obec, 0 km od fary
 vca/eeced368	voderady	Voděrady	184225	Voděrady	Rychnov nad Kněžnou	50.20869	16.15314	navrh	odhad
-vca/ef38f988	hoglova-hut	Hoglova huť						chybi	nenalezeno
-vca/ef38f988	lucice	Lučice	88293	Lučice	Hradec Králové	50.13793	15.46207	navrh	odhad
-vca/ef38f988	skuhrov	Skuhrov	149039	Skuhrov	Havlíčkův Brod	49.68466	15.53213	navrh	odhad
-vca/f071a45a	chroustov	Chroustov	54241	Chroustov	Nymburk	50.28659	15.34717	navrh	odhad
-vca/f071a45a	dvoriste	Dvořiště	112861	Dvořiště	Nymburk	50.27805	15.3558	navrh	odhad
-vca/f110e212	drevic	Dřevíč						chybi	nenalezeno
-vca/f147c796	hrobicany	Hrobičany	146315	Hrobičany	Jičín	50.30898	15.43533	navrh	odhad
-vca/f147c796	lhota-veselska	Lhota Veselská						chybi	nenalezeno
-vca/f147c796	veselska-lhota	Veselská Lhota	188344	Veselská Lhota	Jičín	50.34036	15.43931	navrh	odhad
-vca/f16985a8	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad
 vca/f174cb6e	voderady	Voděrady	184225	Voděrady	Rychnov nad Kněžnou	50.20869	16.15314	navrh	odhad
-vca/f33251ef	kojetin	Kojetín	67873	Kojetín	Havlíčkův Brod	49.65711	15.65808	navrh	odhad
-vca/f370e2eb	lany	Lány	79324	Lány	Jičín	50.44584	15.55668	navrh	odhad
-vca/f370e2eb	lukavec	Lukavec						chybi	nenalezeno
-vca/f3dc4fb9	lany	Lány	79324	Lány	Jičín	50.44584	15.55668	navrh	odhad
-vca/f3dc4fb9	lukavec	Lukavec						chybi	nenalezeno
-vca/f5060110	lany	Lány	79324	Lány	Jičín	50.44584	15.55668	navrh	odhad
-vca/f5060110	lukavec	Lukavec						chybi	nenalezeno
-vca/f5685a42	novy-studenec	Nový Studenec	44377	Nový Studenec	Havlíčkův Brod	49.719	15.78699	navrh	odhad
-vca/f591926b	holice	Holice	410471	Holice	Pardubice	50.06601	15.9859	navrh	odhad
-vca/f591926b	redice	Ředice	144916	Ředice	Příbram	49.57135	14.43346	navrh	odhad
-vca/f612c69c	doubravice	Doubravice	31275	Doubravice	Trutnov	50.40548	15.76188	navrh	odhad
-vca/f68fb0f4	hlasek	Hlásek						chybi	nenalezeno
-vca/f68fb0f4	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad
-vca/f700e507	zbecnik	Zbečník	48399	Zbečník	Náchod	50.48033	16.16805	navrh	odhad
 vca/f746dc94	velke-petrovice	Velké Petrovice	obec:574571	Velké Petrovice	Náchod	50.51859	16.19841	navrh	odhad
 vca/f77dadc3	velke-petrovice	Velké Petrovice	obec:574571	Velké Petrovice	Náchod	50.51859	16.19841	navrh	odhad
-vca/f806a3d0	lhota-veselska	Lhota Veselská						chybi	nenalezeno
-vca/f816fc1e	horni-teplice	Horní Teplice (Oberwekelsdorf)	166332	Horní Teplice	Náchod	50.60586	16.16666	navrh	odhad
-vca/f816fc1e	oberwekelsdorf	Oberwekelsdorf						chybi	nenalezeno
-vca/fa7c9344	moravska-trebova	Moravská Třebová (Trübau)	obec:578444	Moravská Třebová	Svitavy	49.75991	16.65198	navrh	odhad
-vca/fa7c9344	n-v	N. V.						chybi	nenalezeno
-vca/fdbcf250	drevic	Dřevíč						chybi	nenalezeno
-vca/fdbcf250	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad
-vca/fdbcf250	velky-drevic	Velký Dřevíč	48402	Velký Dřevíč	Náchod	50.49829	16.18439	navrh	odhad
-vca/fe69ab10	ostromer	Ostroměř	115720	Ostroměř	Jičín	50.37246	15.54949	navrh	odhad
-vca/ffe4a59b	trebechovice-pod-orebem	Třebechovice pod Orebem	169455	Třebechovice pod Orebem	Hradec Králové	50.20097	15.99223	navrh	odhad
+vca/habry	habry	Habry		Habry	Havlíčkův Brod	49.75539	15.48565	navrh	farní obec, 0 km od fary
+vca/habry	hoglova-hut	Hoglova huť						chybi	nenalezeno
+vca/habry	knez	Kněž	167045	Kněž	Havlíčkův Brod	49.71913	15.48593	navrh	odhad, 4 km od fary
+vca/habry	tis	Tis	167053	Tis	Havlíčkův Brod	49.70496	15.49323	navrh	odhad, 6 km od fary
 vca/hlinsko	dreves	Dřeveš	167282	Dřeveš	Chrudim	49.8308	15.92268	navrh	odhad, 8 km od fary
 vca/hlinsko	vyhnanov	Vyhnánov	410136	Vyhnánov	Chrudim	49.81767	15.89926	navrh	odhad, 6 km od fary
 vca/holice	holice	Holice		Holice	Pardubice	50.06846	15.98557	navrh	farní obec, 0 km od fary
+vca/holice	redice	Ředice						chybi	daleko od fary (124 km)
+vca/holohlavy	habrina	Habřina	36480	Habřina	Hradec Králové	50.32594	15.82687	navrh	odhad, 3 km od fary
+vca/holohlavy	holohlavy	Holohlavy		Holohlavy	Hradec Králové	50.308	15.8642	navrh	farní obec, 0 km od fary
+vca/holohlavy	semonice	Semonice	147362	Semonice	Náchod	50.33457	15.88573	navrh	odhad, 3 km od fary
 vca/holohlavy	skalice	Skalice	147931	Skalice	Hradec Králové	50.27637	15.87203	navrh	odhad, 4 km od fary
+vca/horice	basnice	Bašnice	1104	Bašnice	Jičín	50.33448	15.60502	navrh	odhad, 4 km od fary
+vca/horice	bristany	Bříšťany	15067	Bříšťany	Jičín	50.31624	15.62082	navrh	odhad, 6 km od fary
+vca/horice	chlum	Chlum	51560	Chlum	Jičín	50.38067	15.60271	navrh	odhad, 3 km od fary
+vca/horice	chodovice	Chodovice	41351	Chodovice	Jičín	50.3765	15.58745	navrh	odhad, 3 km od fary
+vca/horice	chvalina	Chvalina	45225	Chvalina	Jičín	50.35323	15.64739	navrh	odhad, 2 km od fary
+vca/horice	holovousy	Holovousy	41335	Holovousy	Jičín	50.37528	15.57743	navrh	odhad, 4 km od fary
+vca/horice	horice	Hořice		Hořice	Jičín	50.36691	15.63209	navrh	farní obec, 0 km od fary
+vca/horice	libonice	Libonice	45217	Libonice	Jičín	50.36468	15.61837	navrh	odhad, 1 km od fary
+vca/horice	ostrov	Ostrov	170127	Ostrov	Jičín	50.33459	15.64251	navrh	odhad, 4 km od fary
+vca/horice	trebnouseves	Třebnouševes	170135	Třebnouševes	Jičín	50.33925	15.65166	navrh	odhad, 3 km od fary
+vca/horineves	maslojedy	Máslojedy	92215	Máslojedy	Hradec Králové	50.29693	15.75882	navrh	odhad, 2 km od fary
+vca/horni-brusnice	ceska-brusnice	Česká Brusnice						chybi	nenalezeno
+vca/horni-studenec	horni-studenec	Horní Studenec		Horní Studenec	Havlíčkův Brod	49.71628	15.79995	navrh	farní obec, 0 km od fary
+vca/horni-studenec	novy-studenec	Nový Studenec	44377	Nový Studenec	Havlíčkův Brod	49.719	15.78699	navrh	odhad, 1 km od fary
+vca/horni-studenec	podmoklany	Podmoklany	44385	Podmoklany	Havlíčkův Brod	49.72153	15.76774	navrh	odhad, 2 km od fary
+vca/horni-studenec	struzinec	Stružinec	172570	Stružinec	Havlíčkův Brod	49.72473	15.83633	navrh	odhad, 3 km od fary
+vca/hronov	drevic	Dřevíč						chybi	nenalezeno
+vca/hronov	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad, 3 km od fary
 vca/hronov	rokytnik	Rokytník	48437	Rokytník	Náchod	50.49872	16.16332	navrh	odhad, 2 km od fary
+vca/hronov	velky-drevic	Velký Dřevíč	48402	Velký Dřevíč	Náchod	50.49829	16.18439	navrh	odhad, 2 km od fary
+vca/hronov	zbecnik	Zbečník	48399	Zbečník	Náchod	50.48033	16.16805	navrh	odhad, 1 km od fary
+vca/hronov	zdarky	Žďárky	195529	Žďárky	Náchod	50.46823	16.22734	navrh	odhad, 4 km od fary
 vca/janov	janov	Janov		Janov	Rychnov nad Kněžnou	50.33842	16.24503	navrh	farní obec, 0 km od fary
 vca/jevicko	bela-u-jevicka	Bělá u Jevíčka	1791	Bělá u Jevíčka	Svitavy	49.63949	16.6459	navrh	odhad, 5 km od fary
 vca/jevicko	jevicko	Jevíčko		Jevíčko	Svitavy	49.63326	16.70981	navrh	farní obec, 0 km od fary
 vca/jevicko	jevicko-predmesti	Jevíčko-Předměstí	411124	Jevíčko	Svitavy	49.6322	16.71125	navrh	odhad, 0 km od fary
 vca/jevicko	viska-u-jevicka	Víska u Jevíčka	182524	Víska u Jevíčka	Svitavy	49.65254	16.70773	navrh	odhad, 2 km od fary
+vca/klaster-nad-dedinou-evangelicka-fara	jilovice	Jílovice	60160	Jílovice	Hradec Králové	50.25062	16.01268	navrh	odhad, 2 km od fary
+vca/klaster-nad-dedinou-evangelicka-fara	klaster	Klášter		Klášter nad Dědinou – evangelická fara	Hradec Králové	50.23804	16.03836	navrh	farní obec, 0 km od fary
+vca/klaster-nad-dedinou-evangelicka-fara	krivice	Křivice	76368	Křivice	Rychnov nad Kněžnou	50.17942	16.11138	navrh	odhad, 8 km od fary
+vca/kostelec-nad-orlici	doudleby	Doudleby						chybi	nenalezeno
+vca/kostelec-nad-orlici	kostelec-nad-orlici	Kostelec nad Orlicí		Kostelec nad Orlicí	Rychnov nad Kněžnou	50.12176	16.21388	navrh	farní obec, 0 km od fary
+vca/kostelec-nad-orlici	praha	Praha						chybi	nenalezeno
+vca/kostelec-nad-orlici	vyhnanov	Vyhnánov	31445	Vyhnánov	Rychnov nad Kněžnou	50.10057	16.26104	navrh	odhad, 4 km od fary
+vca/krasna-hora	babice	Babice	109622	Babice	Havlíčkův Brod	49.63469	15.47494	navrh	odhad, 4 km od fary
+vca/krucemburk	chlum	Chlum						chybi	daleko od fary (66 km)
+vca/kukleny	placice	Plačice	121215	Plačice	Hradec Králové	50.19253	15.77181	navrh	odhad, 1 km od fary
+vca/lanzov	doubravice	Doubravice	31275	Doubravice	Trutnov	50.40548	15.76188	navrh	odhad, 2 km od fary
+vca/lanzov	doubravice-ii	Doubravice II	31275	Doubravice	Trutnov	50.40548	15.76188	navrh	odhad, 2 km od fary
+vca/lanzov	zabrezi	Zábřezí	168629	Zábřezí	Trutnov	50.4109	15.73621	navrh	odhad, 3 km od fary
+vca/lazne-belohrad	dolni-nova-ves	Dolní Nová Ves	79294	Dolní Nová Ves	Jičín	50.42024	15.58648	navrh	odhad, 1 km od fary
+vca/lazne-belohrad	lany	Lány	79324	Lány	Jičín	50.44584	15.55668	navrh	odhad, 3 km od fary
+vca/lazne-belohrad	lukavec	Lukavec						chybi	nenalezeno
+vca/lazne-belohrad	svatojansky-ujezd	Svatojánský Újezd	97250	Svatojanský Újezd	Jičín	50.42595	15.54293	navrh	odhad, 3 km od fary
 vca/libcany	radikovice	Radíkovice	137766	Radíkovice	Hradec Králové	50.20933	15.69355	navrh	odhad, 2 km od fary
 vca/licno	hodecin	Hoděčín	110370	Hoděčín	Rychnov nad Kněžnou	50.16276	16.16073	navrh	odhad, 2 km od fary
 vca/licno	licno	Lično		Lično	Rychnov nad Kněžnou	50.17802	16.16983	navrh	farní obec, 0 km od fary
 vca/licno	panska-ves	Panská Ves						chybi	daleko od fary (121 km); Wikidata nic do 25 km od fary
+vca/licno	radostovice	Radostovice	83615	Radostovice	Rychnov nad Kněžnou	50.18419	16.15479	navrh	odhad, 1 km od fary
+vca/lipnice-nad-sazavou	dolni-mesto	Dolní Město (oddáni v kostele sv. Víta v Lipnici)	29742	Dolní Město	Havlíčkův Brod	49.6277	15.3823	navrh	odhad, 3 km od fary
+vca/lipnice-nad-sazavou	lipnice	Lipnice		Lipnice nad Sázavou	Havlíčkův Brod	49.61362	15.41236	navrh	farní obec, 0 km od fary
+vca/lipnice-nad-sazavou	loukov	Loukov	29751	Loukov	Havlíčkův Brod	49.6286	15.34331	navrh	odhad, 5 km od fary
+vca/lipoltice	lipoltice	Lipoltice		Lipoltice	Pardubice	49.98635	15.56929	navrh	farní obec, 0 km od fary
+vca/lipoltice	litosice	Litošice	85855	Litošice	Pardubice	49.98483	15.51423	navrh	odhad, 4 km od fary
+vca/lipoltice	tupesy	Tupesy	171549	Tupesy	Pardubice	49.99467	15.5705	navrh	odhad, 1 km od fary
+vca/liskovice	domoslavice	Domoslavice	30988	Domoslavice	Jičín	50.35936	15.55584	navrh	odhad, 2 km od fary
 vca/litomysl	bssin-w-morawe	Bssin w Morawě						chybi	nenalezeno; Wikidata nic do 25 km od fary
 vca/litomysl	clupek	Člupek	321729	Člupek	Svitavy	49.8975	16.35624	navrh	odhad, 4 km od fary
 vca/litomysl	dolni-predmesti	Dolní předměstí	125369	Dolní Předměstí	Svitavy	49.71441	16.25791	navrh	odhad, 18 km od fary
@@ -2923,19 +2612,35 @@ vca/litomysl	osik	Osík	113107	Osík	Svitavy	49.84355	16.28467	navrh	odhad, 4 km
 vca/litomysl	pudilka	Pudilka	103012	Pudilka	Svitavy	49.90512	16.35793	navrh	odhad, 5 km od fary
 vca/litomysl	zahaji	Zahájí	85693	Zahájí	Svitavy	49.87705	16.31322	navrh	odhad, 1 km od fary
 vca/litomysl	zahradi	Zahradí	85707	Záhradí	Svitavy	49.87353	16.31848	navrh	odhad, 0 km od fary
+vca/lucice	janovec	Janovec						chybi	nenalezeno
+vca/lucice	malcin	Malčín	90433	Malčín	Havlíčkův Brod	49.68861	15.46516	navrh	odhad, 4 km od fary
+vca/lucice	volesnice	Volešnice (Olešnice)						chybi	nenalezeno
 vca/luzec-nad-cidlinou	luzec-nad-cidlinou	Lužec nad Cidlinou		Lužec nad Cidlinou	Hradec Králové	50.21301	15.41747	navrh	farní obec, 0 km od fary
+vca/machov	machov	Machov		Machov	Náchod	50.5004	16.2772	navrh	farní obec, 0 km od fary
+vca/miletin	cervena-tremesna	Červená Třemešná	20729	Červená Třemešná	Jičín	50.39933	15.6435	navrh	odhad, 3 km od fary
+vca/miletin	jahodna	Jahodná (ženich)						chybi	nenalezeno
+vca/miletin	tremesna	Třemešná						chybi	nenalezeno
 vca/mladocov	mladocov	Mladočov (farnost: Budislav, Desná, Cikov, Chotěnov, Jarošov, K. Sedliště, Poříčí, Vranice, Zrnětín)		Mladočov	Svitavy	49.80595	16.20113	navrh	farní obec, 0 km od fary
+vca/mlazovice	mezihori	Mezihoří	97233	Mezihoří	Jičín	50.39895	15.54025	navrh	odhad, 2 km od fary
+vca/mlekosrby	velke-kosice	Velké Kosice						chybi	nenalezeno
 vca/morasice	makov	Makov	90000	Makov	Svitavy	49.855	16.19113	navrh	odhad, 3 km od fary
 vca/morasice	morasice	Morašice		Morašice	Svitavy	49.86772	16.23426	navrh	farní obec, 0 km od fary
 vca/morasice	nova-sidla	Nová Sídla	98418	Nová Sídla	Svitavy	49.88392	16.23718	navrh	odhad, 2 km od fary
 vca/morasice	ujezdec	Újezdec	174041	Újezdec	Svitavy	49.87776	16.20593	navrh	odhad, 2 km od fary
+vca/moravska-trebova	moravska-trebova	Moravská Třebová		Moravská Třebová	Svitavy	49.75741	16.65956	navrh	farní obec, 0 km od fary
+vca/moravska-trebova	n-v	N. V.						chybi	nenalezeno
 vca/mricna	kundratice	Kundratice	77178	Kundratice	Semily	50.58427	15.43519	navrh	odhad, 3 km od fary
+vca/nachod	drevic	Dřevíč						chybi	nenalezeno
+vca/nachod	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad, 6 km od fary
+vca/nachod	hronov	Hronov	48372	Hronov	Náchod	50.47968	16.1823	navrh	odhad, 7 km od fary
+vca/nachod-civilni-matrika	nachod	Náchod		Náchod – civilní matrika	Náchod	50.4166	16.1629	navrh	farní obec, 0 km od fary
 vca/nechanice	radikovice	Radíkovice	137766	Radíkovice	Hradec Králové	50.20933	15.69355	navrh	odhad, 5 km od fary
 vca/nechanice	radostov	Radostov	409766	Radostov	Hradec Králové	50.20967	15.66363	navrh	odhad, 4 km od fary
 vca/nove-mesto-nad-metuji	bohuslavice	Bohuslavice	6467	Bohuslavice	Náchod	50.31263	16.08858	navrh	odhad, 6 km od fary
 vca/nove-mesto-nad-metuji	krcin	Krčín	106437	Krčín	Náchod	50.35256	16.12949	navrh	odhad, 2 km od fary
 vca/nove-mesto-nad-metuji	lhota	Lhota	101214	Lhota	Náchod	50.36193	16.08459	navrh	odhad, 5 km od fary
 vca/nove-mesto-nad-metuji	nahorany	Nahořany	101231	Nahořany	Náchod	50.35171	16.08241	navrh	odhad, 5 km od fary
+vca/novy-bydzov	bydzovska-lhotka	Bydžovská Lhotka	93050	Bydžovská Lhotka	Hradec Králové	50.20254	15.53431	navrh	odhad, 5 km od fary
 vca/novy-bydzov	chudonice	Chudonice	107191	Chudonice	Hradec Králové	50.23276	15.48751	navrh	odhad, 1 km od fary
 vca/novy-bydzov	hrasovice	Hrašovice						chybi	nenalezeno; Wikidata nic do 25 km od fary
 vca/novy-bydzov	prasek	Prasek	132888	Prasek	Hradec Králové	50.23868	15.54859	navrh	odhad, 4 km od fary
@@ -3008,6 +2713,9 @@ vca/novy-hradek	wisokov	Wisokov						chybi	nenalezeno; Wikidata nic do 25 km od 
 vca/novy-hradek	zakravi	Zákraví	109274	Zákraví	Rychnov nad Kněžnou	50.32991	16.18574	navrh	odhad, 5 km od fary
 vca/novy-hradek	zdiarek	Zdiarek						chybi	nenalezeno; Wikidata nic do 25 km od fary
 vca/novy-hradek	zhotta	Zhotta						chybi	nenalezeno; Wikidata nic do 25 km od fary
+vca/ohnistany	saplava	Šaplava	162035	Šaplava	Hradec Králové	50.31504	15.54195	navrh	odhad, 3 km od fary
+vca/ohnistany	stare-ohnistany	Staré Ohnišťany						chybi	nenalezeno
+vca/ohnistany	tereziny-dary	Tereziny Dary	166553	Tereziny Dary	Jičín	50.34123	15.52705	navrh	odhad, 2 km od fary
 vca/opatov	inwohner-in-abtsdorf	Inwohner in Abtsdorf						chybi	nenalezeno
 vca/opocno	opocno	Opočno		Opočno	Rychnov nad Kněžnou	50.26763	16.11602	navrh	farní obec, 0 km od fary
 vca/opocno	podchlumi	Podchlumí	147176	Podchlumí	Rychnov nad Kněžnou	50.25961	16.18348	navrh	odhad, 5 km od fary
@@ -3017,9 +2725,13 @@ vca/opocno	pulicky	Puličky						chybi	nenalezeno; Wikidata nic do 25 km od fary
 vca/opocno	semechnice	Semechnice	147184	Semechnice	Rychnov nad Kněžnou	50.26024	16.14839	navrh	odhad, 2 km od fary
 vca/opocno	trnov	Trnov	168351	Trnov	Rychnov nad Kněžnou	50.24468	16.16441	navrh	odhad, 4 km od fary
 vca/pardubice	pardubice	Pardubice		Pardubice	Pardubice	50.03882	15.77735	navrh	farní obec, 0 km od fary
+vca/pecka	kal	Kal	62103	Kal	Jičín	50.46434	15.63476	navrh	odhad, 3 km od fary
 vca/police-nad-metuji	pekov	Pěkov	118907	Pěkov	Náchod	50.5665	16.2291	navrh	odhad, 3 km od fary
+vca/police-nad-metuji	police	Police		Police nad Metují	Náchod	50.5385	16.2345	navrh	farní obec, 0 km od fary
 vca/police-nad-metuji	radesov	Radešov	125334	Radešov	Náchod	50.52582	16.22651	navrh	odhad, 2 km od fary
+vca/policka	teleci	Telecí	165701	Telecí	Svitavy	49.6949	16.18109	navrh	odhad, 6 km od fary
 vca/ponikla	ponikla	Poniklá		Poniklá	Semily	50.66148	15.46396	navrh	farní obec, 0 km od fary
+vca/pouchov	rusek	Rusek	143677	Rusek	Hradec Králové	50.25565	15.85534	navrh	odhad, 3 km od fary
 vca/prepychy	bolehost	Bolehošť	7048	Bolehošť	Rychnov nad Kněžnou	50.21363	16.07697	navrh	odhad, 3 km od fary
 vca/prepychy	bolehoste	Bolehoště (forma v zápisu)						chybi	nenalezeno; Wikidata nic do 25 km od fary
 vca/prepychy	borovy	Borový (forma v zápisu)						chybi	nenalezeno; Wikidata nic do 25 km od fary
@@ -3048,6 +2760,13 @@ vca/prepychy	tosov	Tošov	148679	Tošov	Rychnov nad Kněžnou	50.27067	16.01456	
 vca/prepychy	wysnany	Wyšnaný (forma v zápisu)						chybi	nenalezeno; Wikidata nic do 25 km od fary
 vca/prepychy	zadoli	Zádolí	168360	Zádolí	Rychnov nad Kněžnou	50.2416	16.14765	navrh	odhad, 3 km od fary
 vca/prepychy	zahornice	Záhornice	168378	Záhornice	Rychnov nad Kněžnou	50.23729	16.12861	navrh	odhad, 1 km od fary
+vca/probluz	strezetice	Střezetice	157589	Střezetice	Hradec Králové	50.25827	15.71814	navrh	odhad, 1 km od fary
+vca/prosec	paseky	Paseky	118176	Paseky	Chrudim	49.78409	16.12479	navrh	odhad, 2 km od fary
+vca/prosec-evangelicka-fara	paseky	Paseky	118176	Paseky	Chrudim	49.78409	16.12479	navrh	odhad, 2 km od fary
+vca/ronov-nad-doubravou	bousov	Bousov	8664	Bousov	Chrudim	49.90175	15.53542	navrh	odhad, 2 km od fary
+vca/ronov-nad-doubravou	knezice	Kněžice	66974	Kněžice	Chrudim	49.8618	15.52737	navrh	odhad, 3 km od fary
+vca/ronov-nad-doubravou	ronov	Ronov		Ronov nad Doubravou	Chrudim	49.88862	15.53054	navrh	farní obec, 0 km od fary
+vca/ronov-nad-doubravou	tremosnice	Třemošnice	170739	Třemošnice	Chrudim	49.86912	15.58002	navrh	odhad, 4 km od fary
 vca/sebranice	leznik	Lezník	80829	Lezník	Svitavy	49.75366	16.26634	navrh	odhad, 2 km od fary
 vca/sebranice	lubna	Lubná	88013	Lubná	Svitavy	49.77409	16.22369	navrh	odhad, 2 km od fary
 vca/sebranice	pohora	Pohora	wikidata:Q94994679	Pohora		49.7721	16.2553	wikidata	Wikidata Q94994679 „Pohora“, 0 km od fary
@@ -3070,25 +2789,43 @@ vca/sedlonov	rozkos	Rozkoš	321648	Rozkoš	Rychnov nad Kněžnou	50.2935	16.2710
 vca/sedlonov	sediviny	Šediviny	71196	Šediviny	Rychnov nad Kněžnou	50.30672	16.30749	navrh	odhad, 4 km od fary
 vca/sedlonov	sedlonov	Sedloňov		Sedloňov	Rychnov nad Kněžnou	50.34093	16.31367	navrh	farní obec, 0 km od fary
 vca/sedlonov	serlich	Šerlich						chybi	nenalezeno; Wikidata nic do 25 km od fary
-vca/sign-120-15	opocno	Opočno	111953	Opočno	Rychnov nad Kněžnou	50.26742	16.1148	navrh	odhad
-vca/sign-26-13	dobruska	Dobruška	410705	Dobruška	Rychnov nad Kněžnou	50.29201	16.16001	navrh	odhad
-vca/sign-26-3860	dobruska	Dobruška	410705	Dobruška	Rychnov nad Kněžnou	50.29201	16.16001	navrh	odhad
+vca/skuhrov	hoglova-hut	Hoglova huť						chybi	nenalezeno
+vca/skuhrov	lucice	Lučice	88285	Lučice	Havlíčkův Brod	49.6623	15.49666	navrh	odhad, 4 km od fary
+vca/skuhrov	sedletin	Sedletín	146854	Sedletín	Havlíčkův Brod	49.70845	15.56453	navrh	odhad, 4 km od fary
+vca/skuhrov	skuhrov	Skuhrov		Skuhrov	Havlíčkův Brod	49.68381	15.53317	navrh	farní obec, 0 km od fary
 vca/skuhrov-nad-belou	kvasiny	Kvasiny	78191	Kvasiny	Rychnov nad Kněžnou	50.2125	16.26323	navrh	odhad, 3 km od fary
 vca/skuhrov-nad-belou	proloh	Proloh	112828	Proloh	Rychnov nad Kněžnou	50.24809	16.30415	navrh	odhad, 2 km od fary
+vca/skutec	paseky	Paseky	118176	Paseky	Chrudim	49.78409	16.12479	navrh	odhad, 11 km od fary
+vca/skutec	skutec	Skuteč		Skuteč	Chrudim	49.84231	15.99674	navrh	farní obec, 0 km od fary
 vca/slavonov	ohnisov	Ohnišov	109266	Ohnišov	Rychnov nad Kněžnou	50.32259	16.21381	navrh	odhad, 3 km od fary
 vca/slavonov	sendraz	Sendraž	59102	Sendraž	Náchod	50.36761	16.20208	navrh	odhad, 3 km od fary
 vca/slavonov	slavonov	Slavoňov		Slavoňov	Náchod	50.343	16.1975	navrh	farní obec, 0 km od fary
 vca/slavonov	vanovka	Vanovka	6203	Vanovka	Rychnov nad Kněžnou	50.33025	16.20092	navrh	odhad, 1 km od fary
 vca/sloupno	prasek	Prasek	132888	Prasek	Hradec Králové	50.23868	15.54859	navrh	odhad, 4 km od fary
 vca/sloupno	zdechovice	Zdechovice	132896	Zdechovice	Hradec Králové	50.22473	15.56165	navrh	odhad, 6 km od fary
+vca/smidary	loucna-hora	Loučná Hora	150932	Loučná Hora	Hradec Králové	50.30255	15.50189	navrh	odhad, 2 km od fary
 vca/snet	dolni-rapotice	Dolní Rápotice	162418	Dolní Rápotice	Benešov	49.63794	15.2332	navrh	odhad, 1 km od fary
+vca/sobcice	ostromer	Ostroměř	115720	Ostroměř	Jičín	50.37246	15.54949	navrh	odhad, 2 km od fary
+vca/sobcice	podhorni-ujezd	Podhorní Újezd	123668	Podhorní Újezd	Jičín	50.38887	15.52093	navrh	odhad, 2 km od fary
 vca/solnice	kvasiny	Kvasiny	78191	Kvasiny	Rychnov nad Kněžnou	50.2125	16.26323	navrh	odhad, 2 km od fary
 vca/solnice	proloh	Proloh	112828	Proloh	Rychnov nad Kněžnou	50.24809	16.30415	navrh	odhad, 7 km od fary
+vca/svetla-nad-sazavou	svetla-nad-sazavou	Světlá nad Sázavou		Světlá nad Sázavou	Havlíčkův Brod	49.66749	15.405	navrh	farní obec, 0 km od fary
+vca/teleci	teleci	Telecí		Telecí	Svitavy	49.70026	16.18	navrh	farní obec, 0 km od fary
+vca/teplice-nad-metuji	dolni-teplice	Dolní Teplice (Unterwekelsdorf)	166324	Dolní Teplice	Náchod	50.58439	16.17262	navrh	odhad, 1 km od fary
+vca/teplice-nad-metuji	horni-teplice	Horní Teplice (Oberwekelsdorf)	166332	Horní Teplice	Náchod	50.60586	16.16666	navrh	odhad, 1 km od fary
+vca/teplice-nad-metuji	oberwekelsdorf	Oberwekelsdorf						chybi	nenalezeno
+vca/teplice-nad-metuji	unterwekelsdorf	Unterwekelsdorf (Dolní Teplice)						chybi	nenalezeno
+vca/trebechovice-pod-orebem	bedovice	Bědovice						chybi	nenalezeno
 vca/trebechovice-pod-orebem	blesno	Blešno	5584	Blešno	Hradec Králové	50.21391	15.93064	navrh	odhad, 4 km od fary
+vca/trebechovice-pod-orebem	dolni-polanka	Dolní Polánka						chybi	nenalezeno
+vca/trebechovice-pod-orebem	dolni-polanky	Dolní Polánky						chybi	nenalezeno
 vca/trebechovice-pod-orebem	jenikovice	Jeníkovice	58360	Jeníkovice	Hradec Králové	50.22818	16.00263	navrh	odhad, 3 km od fary
+vca/trebechovice-pod-orebem	ledce	Ledce	79669	Ledce	Hradec Králové	50.22381	16.04273	navrh	odhad, 4 km od fary
 vca/trebechovice-pod-orebem	nepasice	Nepasice	103373	Nepasice	Hradec Králové	50.20834	15.95565	navrh	odhad, 3 km od fary
+vca/trebechovice-pod-orebem	trebechovice-pod-orebem	Třebechovice pod Orebem		Třebechovice pod Orebem	Hradec Králové	50.2022	15.9906	navrh	farní obec, 0 km od fary
 vca/trebechovice-pod-orebem	ujezdec	Újezdec	79677	Újezdec	Hradec Králové	50.2184	16.05285	navrh	odhad, 5 km od fary
 vca/trstenice	trstenice	Trstěnice		Trstěnice	Svitavy	49.79108	16.34043	navrh	farní obec, 0 km od fary
+vca/turkovice	sovolusky	Sovolusky	152684	Sovolusky	Pardubice	49.96925	15.5372	navrh	odhad, 2 km od fary
 vca/tyniste-nad-orlici	albrechtice	Albrechtice	wikidata:Q1911596	Albrechtice nad Orlicí		50.13982	16.06444	wikidata	Wikidata Q1911596 „Albrechtice nad Orlicí“, 2 km od fary
 vca/tyniste-nad-orlici	bedovice	Bědovice	wikidata:Q100328264	Bědovice		50.20013	16.01815	wikidata	Wikidata Q100328264 „Bědovice“, 7 km od fary
 vca/tyniste-nad-orlici	houdkovice	Houdkovice	168335	Houdkovice	Rychnov nad Kněžnou	50.22844	16.16869	navrh	odhad, 11 km od fary
@@ -3107,11 +2844,16 @@ vca/tyniste-nad-orlici	uhrinovice	Uhřínovice	184217	Uhřínovice	Rychnov nad K
 vca/tyniste-nad-orlici	velke-petrovice	Velké Petrovice						chybi	daleko od fary (42 km); Wikidata nic do 25 km od fary
 vca/tyniste-nad-orlici	voderady	Voděrady	184225	Voděrady	Rychnov nad Kněžnou	50.20869	16.15314	navrh	odhad, 9 km od fary
 vca/tyniste-nad-orlici	vojenice	Vojenice	105635	Vojenice	Rychnov nad Kněžnou	50.21733	16.13213	navrh	odhad, 9 km od fary
+vca/usti-nad-orlici	retova	Řetová	145351	Řetová	Ústí nad Orlicí	49.94579	16.38122	navrh	odhad, 3 km od fary
+vca/vapno	prepychy	Přepychy	134694	Přepychy	Pardubice	50.10636	15.51989	navrh	odhad, 1 km od fary
+vca/vapno	vapno	Vápno		Vápno	Pardubice	50.10436	15.53207	navrh	farní obec, 0 km od fary
 vca/velka-jesenice	rohenice	Rohenice	22691	Rohenice	Rychnov nad Kněžnou	50.30928	16.03214	navrh	odhad, 6 km od fary
 vca/velka-jesenice	rychnovek	Rychnovek	144380	Rychnovek	Náchod	50.35737	15.97031	navrh	odhad, 5 km od fary
 vca/velka-jesenice	velka-jesenice	Velká Jesenice		Velká Jesenice	Náchod	50.3592	16.0389	navrh	farní obec, 0 km od fary
 vca/velky-uhrinov	padoli	Pádolí						chybi	nenalezeno
 vca/velky-uhrinov	velky-uhrinov	Velký Uhřínov		Velký Uhřínov	Rychnov nad Kněžnou	50.24799	16.34682	navrh	farní obec, 0 km od fary
+vca/vilemov	moravany	Moravany	98485	Moravany	Pardubice	50.00095	15.94071	navrh	odhad, 36 km od fary
+vca/vilemov	vilemov	Vilémov		Vilémov	Havlíčkův Brod	49.80978	15.53002	navrh	farní obec, 0 km od fary
 vca/voderady	houdkovice	Houdkovice	168335	Houdkovice	Rychnov nad Kněžnou	50.22844	16.16869	navrh	odhad, 2 km od fary
 vca/voderady	jezkovice	Ježkovice	59471	Ježkovice	Rychnov nad Kněžnou	50.19072	16.13887	navrh	odhad, 2 km od fary
 vca/voderady	panska-ves	Panská Ves						chybi	daleko od fary (119 km); Wikidata nic do 25 km od fary
@@ -3120,7 +2862,20 @@ vca/voderady	radostovice	Radostovice	83615	Radostovice	Rychnov nad Kněžnou	50.
 vca/voderady	uhrinovice	Uhřínovice	184217	Uhřínovice	Rychnov nad Kněžnou	50.19239	16.15986	navrh	odhad, 2 km od fary
 vca/voderady	voderady	Voděrady		Voděrady	Rychnov nad Kněžnou	50.20889	16.15289	navrh	farní obec, 0 km od fary
 vca/voderady	vyhnanice	Vyhnanice	187542	Vyhnanice	Rychnov nad Kněžnou	50.19907	16.11504	navrh	odhad, 3 km od fary
+vca/vsestary	chlum	Chlum	51543	Chlum	Hradec Králové	50.27781	15.74785	navrh	odhad, 2 km od fary
+vca/vysoke-chvojno	chvojno	Chvojno						chybi	nenalezeno
 vca/vysoke-myto	vysoke-myto	Vysoké Mýto (farnost)		Vysoké Mýto	Ústí nad Orlicí	49.95232	16.15877	navrh	farní obec, 0 km od fary
+vca/vysoke-veseli	hrobicany	Hrobičany	146315	Hrobičany	Jičín	50.30898	15.43533	navrh	odhad, 2 km od fary
+vca/vysoke-veseli	lhota-veselska	Lhota Veselská						chybi	nenalezeno
+vca/vysoke-veseli	veseli	Veselí	180645	Veselí	Pardubice	50.01114	15.61882	navrh	odhad, 38 km od fary
+vca/vysoke-veseli	veselska-lhota	Veselská Lhota	188344	Veselská Lhota	Jičín	50.34036	15.43931	navrh	odhad, 1 km od fary
+vca/vysoky-ujezd	jilovice	Jílovice	60160	Jílovice	Hradec Králové	50.25062	16.01268	navrh	odhad, 1 km od fary
+vca/zdechovice	labetin	Labětín	144771	Labětín	Pardubice	50.0351	15.49668	navrh	odhad, 3 km od fary
+vca/zdonov	zdonov	Zdoňov		Zdoňov	Náchod	50.63293	16.13787	navrh	farní obec, 0 km od fary
+vca/zlunice	chroustov	Chroustov	54259	Chroustov	Jičín	50.42952	15.67264	navrh	odhad, 25 km od fary
+vca/zlunice	dubecno	Dubečno	66915	Dubečno	Nymburk	50.2718	15.3236	navrh	odhad, 5 km od fary
+vca/zlunice	dvoriste	Dvořiště						chybi	nenalezeno
+vca/zlunice	osek	Osek	113000	Osek	Jičín	50.46385	15.15951	navrh	odhad, 24 km od fary
 zaopava/albrechticky	albrechticky	Albrechtičky	302	Albrechtičky	Nový Jičín	49.70169	18.09552	navrh	farní obec, 0 km od fary
 zaopava/be926b90	pavlovice	Pavlovice	6050	Pavlovice	Vyškov	49.21213	17.05963	navrh	odhad
 zaopava/be930f8c	busin	Bušín	16306	Bušín	Šumperk	49.97613	16.83787	navrh	odhad
