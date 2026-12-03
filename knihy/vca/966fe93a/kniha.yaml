@@ -1,0 +1,22 @@
+archiv: "vca"
+kniha: "966fe93a"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 171-2796 (poř.č. 12177), 1665-1717 – matrika (farnost Velký Uhřínov)"
+farnost: "Velký Uhřínov"
+obsah: "97 snímků; snímek = pořadí snímku v ARON"
+url: "https://aron.vychodoceskearchivy.cz/apu/966fe93a-39b9-4290-8185-e3389ffc90b2"
+poznamka: "OCR snímků 1–97 ze šedotónových JPEG 2400 px; zápisy přečtené očima v precteno.tsv"
+import:
+  prefix: "vu2796"
+  delitel: 1
+ocr:
+- soubor: "ocr-pero.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "2f20e131-dacc-4754-a080-1098e48119c9"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-03"
+  export: "vca-171-2796.pagexml.zip"
+  snimky: "1–97"
+  stranek: 97
+  radku: 3714
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"
