@@ -19,3 +19,14 @@ ocr:
   stranek: 41
   radku: 5350
   poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"
+- soubor: "ocr-pero.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "271e9aa4-ab49-4346-8bd9-6cf9a9e79058"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-03"
+  export: "vca-144-5-zbytek.pagexml.zip"
+  snimky: "1–39, 81–265"
+  stranek: 224
+  radku: 39366
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"
