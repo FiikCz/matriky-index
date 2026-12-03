@@ -4,7 +4,7 @@ nazev: "Malý Bor 02"
 druh: "matrika"
 farnost: "Malý Bor"
 roky: "1670–1703"
-obsah: "N, O, Z 1670–1703 (209 souborů: N přípona -n, O soubory 1340–1820, Z -z); OCR jen oddíl O; snímek = pořadí snímku na portálu"
+obsah: "N, O, Z 1670–1703 (209 souborů: N přípona -n, O soubory 1340–1820, Z -z); OCR oddíl O (Kurrent) a N (Czech Handwritten, snímky 2–133); snímek = pořadí snímku na portálu"
 url: "https://www.portafontium.eu/register/soap-pn/maly-bor-02"
 poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha"
 import:
@@ -21,3 +21,14 @@ ocr:
   stranek: 49
   radku: 3565
   poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"
+- soubor: "ocr-pero-czech.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "3609b781-ffeb-4351-854c-5f2670950a7f"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-03"
+  export: "pf-maly-bor-02-n.pagexml.zip"
+  snimky: "2–133"
+  stranek: 132
+  radku: 10269
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky-pero-czech.tsv); text je strojový, nekontrolovaný"
