@@ -1,0 +1,11 @@
+archiv: "portafontium"
+kniha: "maly-bor-01"
+nazev: "Malý Bor 01"
+druh: "matrika"
+farnost: "Malý Bor"
+roky: "1644–1681"
+obsah: "N 1644–1648 (snímky 4–18), N 1669–1681 (28–187), Z 1669–1681 (189–223); N 1649–1668 se nedochovalo; snímek = pořadí snímku na portálu"
+url: "https://www.portafontium.eu/register/soap-pn/maly-bor-01"
+poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha"
+import:
+  prefix: "maly-bor-01"
