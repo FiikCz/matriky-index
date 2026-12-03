@@ -3,4 +3,19 @@ kniha: "52a94bca"
 nazev: "Sbírka matrik Východočeského kraje, sign.: 144-5 (poř.č. 10018), 1705-1794 – Sedloňov Z a O (Ošerov, Polom, Sedloňov, Šerlich)"
 obsah: "OZ do 7/1784, pak po obcích; O Sattel 5/1784–11/1794 = sn. 89–97, Polom 1785–2/1793 = sn. 98–100; snímek = pořadí snímku v ARON"
 url: "https://aron.vychodoceskearchivy.cz/apu/52a94bca-6a12-4e51-a187-7c54a202b3c1"
-poznamka: "jen jednotlivé stránky"
+poznamka: "OCR snímků 40–80 (oddaní asi 1745–1775) ze šedotónových JPEG 2400 px; zápisy přečtené očima v precteno.tsv"
+import:
+  prefix: "sd1445"
+  delitel: 1
+ocr:
+- soubor: "ocr-pero.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "ff2cadef-eb6d-462c-9318-5608a0d91cee"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-03"
+  export: "vca-144-5-o.pagexml.zip"
+  snimky: "40–80"
+  stranek: 41
+  radku: 5350
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"

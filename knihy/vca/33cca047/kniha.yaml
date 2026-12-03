@@ -3,4 +3,19 @@ kniha: "33cca047"
 nazev: "Sbírka matrik Východočeského kraje, sign.: 171-1 (poř.č. 12178), 1724-1752 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH (farnost Bělá, Benátky, Bukový, Hutě, Kamenec, Malý Uhřínov, Podolí, Tisovec, Velký Uhřínov + ojediněle Pičberk)"
 obsah: "80 snímků; N souvislý latinský text, sn. 31 = 11/1742–11/1743, sn. 32 = 11/1743–6/1744, sn. 33 = 7/1744–3/1745; O asi sn. 49–62, sn. 53 = 7/1734–10/1737; snímek = pořadí snímku v ARON"
 url: "https://aron.vychodoceskearchivy.cz/apu/33cca047-d9ca-4eeb-8e61-af116518c522"
-poznamka: "jen jednotlivé stránky"
+poznamka: "OCR snímků 1–80 ze šedotónových JPEG 2400 px; zápisy přečtené očima v precteno.tsv"
+import:
+  prefix: "vu1711"
+  delitel: 1
+ocr:
+- soubor: "ocr-pero.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "7de1eca5-f8a9-4474-af01-5c153cf24959"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-03"
+  export: "vca-171-1.pagexml.zip"
+  snimky: "1–80"
+  stranek: 80
+  radku: 9821
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"
