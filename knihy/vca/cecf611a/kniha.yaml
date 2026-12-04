@@ -1,6 +1,24 @@
 archiv: "vca"
 kniha: "cecf611a"
 nazev: "Sbírka matrik Východočeského kraje, sign.: 1317 (poř.č. 6490), 1761-4.1784"
-obsah: "O, Litomyšl a okolí; snímek = pořadí snímku v ARON"
+druh: "matrika"
+farnost: "Litomyšl"
+roky: "1761–1784"
+obsah: "O, Litomyšl a okolí, latinsky, chronologicky; snímek 135 = pag. 259/260 (IX–XI 1772), 200 = V–VI 1780, 205 = XI 1780, 210 = X 1781, 213 = 1782, 220 = I–II 1783, 226 = XI 1783 – I 1784, 229 = IV 1784 (konec); snímek = pořadí snímku v ARON"
 url: "https://aron.vychodoceskearchivy.cz/apu/cecf611a-a52d-47a4-92ab-462006433927"
-poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha"
+poznamka: "zápisy přečtené při práci na rodokmenu; jen vybrané zápisy, ne celá kniha; OCR jen snímky 200–229"
+import:
+  prefix: "o1317"
+  delitel: 1
+ocr:
+- soubor: "ocr-pero.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "ba8215f1-96c2-4e57-b4b4-4000140bf522"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-04"
+  export: "vca-litomysl-o-1317-sn200-229.pagexml.zip"
+  snimky: "200–229"
+  stranek: 30
+  radku: 8764
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"

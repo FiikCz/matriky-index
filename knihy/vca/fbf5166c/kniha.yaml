@@ -1,0 +1,24 @@
+archiv: "vca"
+kniha: "fbf5166c"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 1315, 1725-1736 – Litomyšl ODDANÝCH"
+druh: "matrika"
+farnost: "Litomyšl"
+roky: "1725–1736"
+obsah: "O Litomyšl chronologicky, česky; snímek 100 = pag. 188/189 (X 1732), 104 = 196/197 (I 1733), 115 = 218/219 (XI 1733), 120 = 228/229 (II 1734), 125 = 238/239 (VII–VIII 1734), 140 = 269/270 (V 1735), 155 = 299/300 (II 1736), 165 = 319/320 (XI 1736, konec); stránka vlevo = 2 × snímek − 12; silný propis z rubu; rejstřík ve sign. 1337; snímek = pořadí snímku v ARON"
+url: "https://aron.vychodoceskearchivy.cz/apu/fbf5166c-1513-4910-a434-1c0713ea7dfc"
+poznamka: "jen jednotlivé stránky; OCR jen snímky 104–165"
+import:
+  prefix: "o1315"
+  delitel: 1
+ocr:
+- soubor: "ocr-pero.tsv"
+  nastroj: "PERO OCR (pero-ocr.fit.vutbr.cz)"
+  dokument: "803f1185-0210-4c8d-9b88-5f94feb3a084"
+  model: "Czech Handwritten"
+  nastaveni: "rozbor rozložení Handwritten layout, řádky Universal, jazykový model žádný"
+  datum: "2026-12-04"
+  export: "vca-litomysl-o-1315-sn104-165.pagexml.zip"
+  snimky: "104–165"
+  stranek: 62
+  radku: 7028
+  poznamka: "souřadnice v pixelech nahraného obrázku (viz stranky.tsv); text je strojový, nekontrolovaný"
