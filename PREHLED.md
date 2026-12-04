@@ -2,9 +2,9 @@
 
 Stav k 4. 12. 2026 (generuje `python tools/prehled.py`).
 
-- **2316 knih** (matrika 2189, sčítání lidu 59, pozemková kniha 29, policejní přihlášky 13, indikační skica stabilního katastru 8, soupis poddaných 5, berní rula 3, noviny 3, kniha smluv 3, kmenové listiny (Musterlisten) 1, urbář 1, kronika 1, náhrobky 1)
-- **12 746 stran** převedených strojově (PERO OCR), **2 456 208 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **147 043 zápisů přečtených očima**: narození 60821, sňatky 24110, úmrtí 56134, převody gruntů 154, soupisy 4147, jiné 1637
+- **2325 knih** (matrika 2198, sčítání lidu 59, pozemková kniha 29, policejní přihlášky 13, indikační skica stabilního katastru 8, soupis poddaných 5, berní rula 3, noviny 3, kniha smluv 3, kmenové listiny (Musterlisten) 1, urbář 1, kronika 1, náhrobky 1)
+- **12 859 stran** převedených strojově (PERO OCR), **2 477 251 řádků** strojového textu – nekontrolovaný, slouží k hledání
+- **147 142 zápisů přečtených očima**: narození 60834, sňatky 24148, úmrtí 56156, převody gruntů 154, soupisy 4147, jiné 1663
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -252,12 +252,12 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Žihobce 08, Matrika zemřelých](https://www.portafontium.eu/register/soap-pn/zihobce-08) | matrika |  |  |  | 1 (Z 1) |
 | [Žinkovy 02](https://www.portafontium.eu/register/soap-pn/zinkovy-02) | matrika | 1683–1715 | 152 | 13262 | 1 (N 1) |
 
-## SOA Zámrsk – Východočeské archivy (ARON) (647)
+## SOA Zámrsk – Východočeské archivy (ARON) (656)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
-| [Sbírka matrik Východočeského kraje, sign.: 6-1 (poř.č. 234), 1703-1746](https://aron.vychodoceskearchivy.cz/apu/002dab6e-b678-4d6c-951d-88b48a88a844) | matrika | 1703–1746 |  |  | 11 (N 6 O 5) |
-| [Sbírka matrik Východočeského kraje, sign.: 1300 (poř.č. 6456), 1735-8.1763](https://aron.vychodoceskearchivy.cz/apu/0042c435-fb11-4c74-88c1-b3cf903e16a9) | matrika |  |  |  | 1 (N 1) |
+| [Sbírka matrik Východočeského kraje, sign.: 6-1 (poř.č. 234), 1703-1746](https://aron.vychodoceskearchivy.cz/apu/002dab6e-b678-4d6c-951d-88b48a88a844) | matrika | 1703–1746 |  |  | 13 (N 7 O 6) |
+| [Sbírka matrik Východočeského kraje, sign.: 1300 (poř.č. 6456), 1735-8.1763](https://aron.vychodoceskearchivy.cz/apu/0042c435-fb11-4c74-88c1-b3cf903e16a9) | matrika |  |  |  | 3 (N 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 115-2 (poř.č. 7995), 1659-1679 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost Nový Bydžov (Barchůvek, Bydžovská Lhotka, Chudonice, Libeň, Luková, Měník, Nový Bydžov, Vysočany, Zadražany, Zachrašťany) + filiální obvod Metličany (Humburky, Metličany, Prasek, Sloupno, …](https://aron.vychodoceskearchivy.cz/apu/01a361e0-ccb3-4e8f-86b3-3908e55cb6d0) | matrika | 1659–1679 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 117-14 (poř.č. 8109), 1771-1787 – římskokatolický index NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost Nový Hrádek (Borová, Dlouhé, Nový Hrádek, Rzy, Sněžné, Tis) + filiální obvod Slavoňov](https://aron.vychodoceskearchivy.cz/apu/01a73cb2-72e9-482f-988f-10ca2e8ecd79) | matrika | 1771–1787 |  |  | 27 (J 27) |
 | [Sbírka matrik Východočeského kraje, sign.: 14-3 (poř.č. 710), 1822-6.1854](https://aron.vychodoceskearchivy.cz/apu/02418c37-d8cc-4e29-81f9-8599e7c1eee2) | matrika |  |  |  | 1 (N 1) |
@@ -270,7 +270,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Okresní úřad Hradec Králové I, poř. č.: 76, 1869-1870 – Dolní Polánky](https://aron.vychodoceskearchivy.cz/apu/04844753-7658-4a91-8b7e-f7c2fffe98a9) | sčítání lidu | 1869–1870 |  |  | 1 (S 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 138-11 (poř.č. 9465), 5.1812-1857 – Rokytnice v Orlických horách O](https://aron.vychodoceskearchivy.cz/apu/0484f35a-faa1-428b-b53c-b3fbe9171eba) | matrika | 1812–1857 | 171 | 30902 |  |
 | [Sbírka matrik Východočeského kraje, sign.: 165-6 (poř.č. 11638), 1769-9.1785 – římskokatolická matrika ODDANÝCH, farnost Týniště nad Orlicí (Bědovice, Lípa nad Orlicí, Petrovice, Petrovičky, Rašovice, Týniště nad Orlicí), filiální obvod Voděrady (Houdkovice, Ježkovice, Nová Ves, Radostovice, Uhřínovice, Voděrady, Vojenice, Vyhnanice)](https://aron.vychodoceskearchivy.cz/apu/05476d0b-6889-4713-b9d3-e778535c3aec) | matrika | 1769–1785 |  |  | 10 (O 10) |
-| [Sbírka matrik Východočeského kraje, sign.: 114-7333 (poř.č. 7990), 1642-1905 – Nové Město nad Metují, index O](https://aron.vychodoceskearchivy.cz/apu/060e88a7-18e2-419a-8e49-b958f7b76396) | matrika | 1642–1905 | 19 | 10891 | 1 (O 1) |
+| [Sbírka matrik Východočeského kraje, sign.: 114-7333 (poř.č. 7990), 1642-1905 – Nové Město nad Metují, index O](https://aron.vychodoceskearchivy.cz/apu/060e88a7-18e2-419a-8e49-b958f7b76396) | matrika | 1642–1905 | 19 | 10891 | 2 (J 1 O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 85-6263 (poř.č. 5857), 1842-6.1919 – římskokatolická matrika NAROZENÝCH, Dolní Nová Ves](https://aron.vychodoceskearchivy.cz/apu/0617377e-3c69-45c6-9a34-ea523167eb61) | matrika | 1842–1919 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 20-42 (poř.č. 1071), 1759-1784](https://aron.vychodoceskearchivy.cz/apu/0788cb9f-7c8d-4295-bf8d-c6e69b5c7be0) | matrika | 1759–1784 |  |  | 3 (Z 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 53-26 (poř.č. 3683), 1784-1807](https://aron.vychodoceskearchivy.cz/apu/07e774c6-29d4-416a-8d4b-40947748f5ff) | matrika | 1784–1807 |  |  | 1 (N 1) |
@@ -299,7 +299,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 42-19 (poř.č. 2868), 1758-1784 – římskokatolická matrika ZEMŘELÝCH, ODDANÝCH, farnost Holohlavy (Čáslavky, Černožice, Habřina, Holohlavy, Neznášov, Rožnov, Semonice, Smiřice, Zderaz) + filiální obvod Číbuz (Číbuz, Hubíles, Skalice, Skalička, Smržov, Újezd, Vlkov) + lokality z okolí (Bukovina, Černilov, Jasenná, Jeřičky, Librantice,](https://aron.vychodoceskearchivy.cz/apu/10f32a80-2816-4f3d-91eb-c07bc5ae8133) | matrika | 1758–1784 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 26-10 (poř.č. 1751), 1806-1843](https://aron.vychodoceskearchivy.cz/apu/11288369-9a18-4ffe-bd74-ddb8dd721cc5) | matrika |  |  |  | 3 (O 3) |
 | [Okresní úřad Nový Bydžov, poř. č.: 498, 1900 – Prasek čp. 1-30, 32-190](https://aron.vychodoceskearchivy.cz/apu/112cd078-1769-49c3-bb1e-9cd86737b2fe) | sčítání lidu | 1900 |  |  | 1 (S 1) |
-| [Sbírka matrik Východočeského kraje, sign.: 120-1 (poř.č. 8227), 1723-1797 – Opočno NOZ (Opočno, Podchlumí, Pohoří, Puličky, Semechnice, Trnov)](https://aron.vychodoceskearchivy.cz/apu/1215ac03-cbfc-4b1c-9f7f-0a0ebf8f4f45) | matrika | 1723–1797 | 490 | 87028 | 85 (J 2 N 54 O 11 Z 18) |
+| [Sbírka matrik Východočeského kraje, sign.: 120-1 (poř.č. 8227), 1723-1797 – Opočno NOZ (Opočno, Podchlumí, Pohoří, Puličky, Semechnice, Trnov)](https://aron.vychodoceskearchivy.cz/apu/1215ac03-cbfc-4b1c-9f7f-0a0ebf8f4f45) | matrika | 1723–1797 | 490 | 87028 | 88 (J 3 N 55 O 12 Z 18) |
 | [Sbírka matrik Východočeského kraje, sign.: 577 (poř.č. 2332), 1819-1827](https://aron.vychodoceskearchivy.cz/apu/12241719-4193-43ca-9006-6faa1f4f0494) | matrika |  |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 130 (poř.č. 9488), 4.1798-6.1819](https://aron.vychodoceskearchivy.cz/apu/1227d3d8-1c1e-45d9-b26d-edcedae3fb88) | matrika |  |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 56-3 (poř.č. 3937), 1804-1863](https://aron.vychodoceskearchivy.cz/apu/139956a9-30ea-4b7f-815b-09725b1f8d96) | matrika |  |  |  | 4 (N 4) |
@@ -315,7 +315,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 2119, 1750-1810 – index NAROZENÝCH fary Choceň](https://aron.vychodoceskearchivy.cz/apu/16a8d512-c944-432b-892c-e9e052070427) | matrika |  |  |  | 6 (J 6) |
 | [Sbírka matrik Východočeského kraje, sign.: 22-7 (poř.č. 1423), 1784-1792](https://aron.vychodoceskearchivy.cz/apu/1739b54e-ac4c-4f4b-8571-a3686f1a9e48) | matrika | 1784–1792 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 136-13 (poř.č. 9217), 1833-1857 – římskokatolická matrika ODDANÝCH, Přepychy (1833-1857), Bolehošť (1833-1857), Čánka (1835-1857), Dobříkovec (1835-1854), Křivice (11.1835-1857), Bolehošťská Lhota (1834-1857), Lipiny (1835-1857), Mokré (1833-1857), Nová Ves (1836-1851), Očelice (1836-1857), Vyhnanice (1842-1855), Záhornice (1835-185](https://aron.vychodoceskearchivy.cz/apu/1822d5f5-8940-41da-97d0-c800a72d069a) | matrika | 1833–1857 |  |  | 4 (O 4) |
-| [Sbírka matrik Východočeského kraje, sign.: 8-1 (poř.č. 307), 1742-1784](https://aron.vychodoceskearchivy.cz/apu/18c2143e-deb3-42ce-8c93-918c0ba4599d) | matrika | 1742–1784 |  |  | 5 (N 2 O 1 Z 2) |
+| [Sbírka matrik Východočeského kraje, sign.: 8-1 (poř.č. 307), 1742-1784](https://aron.vychodoceskearchivy.cz/apu/18c2143e-deb3-42ce-8c93-918c0ba4599d) | matrika | 1742–1784 |  |  | 6 (J 1 N 2 O 1 Z 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 136-2 (poř.č. 9200), 1663-1706 – Přepychy N (oddíly Opočno, Semechnice, Pohoří, Trnov), O](https://aron.vychodoceskearchivy.cz/apu/18df5472-68cb-4552-ae90-e750907c8781) | matrika |  |  |  | 342 (N 194 O 148) |
 | [Sbírka matrik Východočeského kraje, sign.: 22-2 (poř.č. 1409), 1713-1744](https://aron.vychodoceskearchivy.cz/apu/19661472-8576-4036-98e0-e771f1a878cb) | matrika | 1713–1744 |  |  | 9 (N 4 O 2 Z 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 190-12 (poř.č. 12995), 1788-1808 – římskokatolická matrika ODDANÝCH, římskokatolický index ODDANÝCH, Chroustov (do 1.1808), Dubečno (do 1.1807), Dvořiště (do 2.1806), Osek (do 2.1806), Židovice (do 1.1808)](https://aron.vychodoceskearchivy.cz/apu/19a144b7-5575-4320-9bba-ca64a8a21867) | matrika | 1788–1808 |  |  | 2 (O 2) |
@@ -369,7 +369,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 115-21 (poř.č. 8025), 1851-1870 – římskokatolická matrika ODDANÝCH, římskokatolický index ODDANÝCH, Chudonice (2.1851-10.1870), Bydžovská Lhotka (2.1852-2.1870), Libeň + Měník (2.1851-11.1870), Vysočany (2.1851-5.1869), Zábědov (5.1851-11.1870), Zachrašťany (do 11.1870), Zadražany (3.1851-11.1870)](https://aron.vychodoceskearchivy.cz/apu/2f28a95f-26e2-4235-b772-9f553ecf9692) | matrika | 1851–1870 |  |  | 2 (O 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 6-3 (poř.č. 236), 1768-1784](https://aron.vychodoceskearchivy.cz/apu/2fccc1c0-a07c-4c5f-a507-82be2e57bb2e) | matrika | 1768–1784 |  |  | 9 (N 2 O 4 Z 3) |
 | [Sbírka matrik Východočeského kraje, sign.: M-6 5425, 1865-1894 – Jevíčko NAROZENÝCH (Jevíčko-Město, Jevíčko-Předměstí)](https://aron.vychodoceskearchivy.cz/apu/30cce508-c526-4715-aa34-8cb799fbff2b) | matrika | 1865–1894 |  |  | 4 (N 4) |
-| [Sbírka matrik Východočeského kraje, sign.: 1318 (poř.č. 6491), 5.1784-1799](https://aron.vychodoceskearchivy.cz/apu/30f5240d-d991-43e5-a64c-0f8f0d11ede2) | matrika |  |  |  | 11 (O 11) |
+| [Sbírka matrik Východočeského kraje, sign.: 1318 (poř.č. 6491), 5.1784-1799](https://aron.vychodoceskearchivy.cz/apu/30f5240d-d991-43e5-a64c-0f8f0d11ede2) | matrika |  |  |  | 15 (O 15) |
 | [Sbírka matrik Východočeského kraje, sign.: 56-8331 (poř.č. 3944), 1787-1899](https://aron.vychodoceskearchivy.cz/apu/31523fc4-959b-46d5-8514-9286922b97dc) | matrika |  |  |  | 1 (J 1) |
 | [Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 484 (poř.č. 2817), 6.1824-1836](https://aron.vychodoceskearchivy.cz/apu/317234b7-aaf3-4e98-a473-5bc778d24d78) | matrika | 6.1824-1836 |  |  | 3 (J 1 Z 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 91-1 (poř.č. 6439), 1787-1814](https://aron.vychodoceskearchivy.cz/apu/319c1781-404b-409a-bd28-deb034dbab7d) | matrika |  |  |  | 1 (N 1) |
@@ -383,6 +383,8 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 5979 (poř.č. 4056), 3.1891-1913](https://aron.vychodoceskearchivy.cz/apu/3425c49f-51b1-427f-a73c-d149f3a4b111) | matrika | 1891–1913 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: M-6 1587, 1814-1835 – Jevíčko NAROZENÝCH](https://aron.vychodoceskearchivy.cz/apu/345a6d33-2355-487e-bbf3-fe18f68a5d93) | matrika | 1814–1835 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 8-5 (poř.č. 312), 1784-1841](https://aron.vychodoceskearchivy.cz/apu/353a82a2-82f4-485d-bea4-83670327506e) | matrika | 1784–1841 |  |  | 1 (O 1) |
+| [Sbírka matrik Východočeského kraje, sign.: 2107 (poř.č. 3900), 1785-1810](https://aron.vychodoceskearchivy.cz/apu/358e256c-6bf1-446c-87b7-6bcd2d3a8cbe) | matrika |  |  |  | 7 (O 7) |
+| [Sbírka matrik Východočeského kraje, sign.: 164-16 (poř.č. 11462), 1685-1784](https://aron.vychodoceskearchivy.cz/apu/3721961e-ccf4-483f-b0dc-d8801edbcb7f) | matrika |  |  |  | 2 (J 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 59-5343 (poř.č. 4093), 1787-1878 – římskokatolická matrika ZEMŘELÝCH, Choteč (do 11.1848), Valdov (do 11.1851), Hřídelec (do 7.1878)](https://aron.vychodoceskearchivy.cz/apu/37deb7cc-d2bd-480e-b0d3-42d5864e4ad5) | matrika | 1787–1878 |  |  | 2 (Z 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 47-7 (poř.č. 3319), 1810-1842](https://aron.vychodoceskearchivy.cz/apu/38020cae-1b6e-477c-bd00-6e8172037507) | matrika |  |  |  | 4 (N 4) |
 | [Sbírka matrik Východočeského kraje, sign.: 106-33 (poř.č. 7491), 1708-1750](https://aron.vychodoceskearchivy.cz/apu/38559f8d-a990-4d84-b3c4-a9f050381fde) | matrika | 1708–1750 |  |  | 2 (N 2) |
@@ -420,6 +422,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 170-2 (poř.č. 12106), 1701-1716](https://aron.vychodoceskearchivy.cz/apu/4470bbc4-9b33-47da-9f8b-53fcca3a8a8a) | matrika | 1701–1716 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 53-27 (poř.č. 3684), 1807-1837](https://aron.vychodoceskearchivy.cz/apu/44b4deab-7b8a-41be-973c-b15bb6456659) | matrika | 1807–1837 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 15-16 (poř.č. 916), 1839-1858 – římskokatolická matrika ODDANÝCH, Čestice (1840-1858), Ledská (1839-1858), Libel (1839-1858), Paseky (1841-1858), Hřibiny (1842-1858), Synkov (1839-1858), Olešnice (1839-1858)](https://aron.vychodoceskearchivy.cz/apu/44ed47e2-25b7-425b-a633-ed1907814406) | matrika | 1839–1858 |  |  | 5 (O 5) |
+| [Sbírka matrik Východočeského kraje, sign.: 164-1 (poř.č. 11440), 1685-1716](https://aron.vychodoceskearchivy.cz/apu/450c5a62-1640-4760-a5bb-51a28a0c9f9e) | matrika |  |  |  | 5 (N 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 22-3845 (poř.č. 1413), 1836-3.1872](https://aron.vychodoceskearchivy.cz/apu/456c421c-fd92-4b9e-9c28-834068340871) | matrika | 1836–1872 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 42A-4842 (poř.č. 1465), 1813-10.1894 – římskokatolická matrika ODDANÝCH, Skalice](https://aron.vychodoceskearchivy.cz/apu/45ba61af-21bd-4730-b733-091b06633d6c) | matrika | 1813–1894 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 100-4 (poř.č. 6924), 1818-1840 – římskokatolická matrika NAROZENÝCH, Metličany (1819-3.1840), Sloupno (5.1818-2.1840), Prasek (5.1818-1.1840), Zdechovice (6.1818-1.1840), Humburky (6.1818-2.1840), Králíky (6.1818-2.1840), Řehoty (6.1818-1839)](https://aron.vychodoceskearchivy.cz/apu/4650bdb3-9ce7-4cb9-9892-201a08eb9523) | matrika | 1818–1840 |  |  | 2 (N 2) |
@@ -446,6 +449,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Okresní úřad Rychnov nad Kněžnou I, inv. č.: 2281, 1890 – Radostovice - Panská Ves čp. 1 -11](https://aron.vychodoceskearchivy.cz/apu/4fd0c120-454b-4399-b723-18025f8e8794) | sčítání lidu | 1890 |  |  | 1 (S 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 101-18 (poř.č. 7080), 1740-1806](https://aron.vychodoceskearchivy.cz/apu/50baeb37-d54e-4e6d-8c21-af585d522621) | matrika |  |  |  | 1 (J 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 24-9 (poř.č. 1650), 1784-1835 – Deštné, index N/Z/O (farnost Deštné, Dříš, Jedlová, Mnichová …)](https://aron.vychodoceskearchivy.cz/apu/50e30184-3b2b-40c6-a01b-4ff04d029a95) | matrika |  |  |  | 2 (N 1 O 1) |
+| [Sbírka matrik Východočeského kraje, sign.: 1316 (poř.č. 6489), 1737-1760](https://aron.vychodoceskearchivy.cz/apu/5142d0cf-f76c-4a2e-b1ea-5c1c9c035cce) | matrika | 1737–1760 |  |  | 3 (O 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 114-12 (poř.č. 7976), 1789-1853](https://aron.vychodoceskearchivy.cz/apu/5165463e-c3c4-41c4-9d1c-148ee3262670) | matrika | 1789–1853 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 25-6188 (poř.č. 1702), 11.1839-6.1916](https://aron.vychodoceskearchivy.cz/apu/519b125a-b6ab-41e5-98b9-9ce2715303c3) | matrika |  |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 134-3523 (poř.č. 8981), 4.1844-11.1878 – římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Rusek](https://aron.vychodoceskearchivy.cz/apu/5252692a-7120-49ab-b4e4-350e64e0a154) | matrika | 1844–1878 |  |  | 2 (N 2) |
@@ -453,13 +457,14 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 144-5 (poř.č. 10018), 1705-1794 – Sedloňov Z a O (Ošerov, Polom, Sedloňov, Šerlich)](https://aron.vychodoceskearchivy.cz/apu/52a94bca-6a12-4e51-a187-7c54a202b3c1) | matrika |  | 265 | 44716 | 171 (J 4 O 164 Z 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 3255 (poř.č. 11919), 1700-1826 – index NOZ fary Ústí nad Orlicí](https://aron.vychodoceskearchivy.cz/apu/5309dcaf-ae95-4008-a875-c4725167deae) | matrika |  |  |  | 3 (J 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 134-7662 (poř.č. 8993), 1866-1923 – římskokatolická matrika ZEMŘELÝCH, Pouchov (do 11.1923), Piletice (12.1866-7.1923), Rusek (do 7.1923), Slezské Předměstí, Slatina, Podhůří + Svinárky (od 2.1866), Správčice (3.1866-5.1921), Věkoše (od 4.1866)](https://aron.vychodoceskearchivy.cz/apu/537fb104-fa45-4835-aba5-859dad1fc9ea) | matrika | 1866–1923 |  |  | 2 (Z 2) |
+| [Sbírka matrik Východočeského kraje, sign.: 3128 – index O Horní Sloupnice 1711–1891 (kód SDRWDQDN)](https://aron.vychodoceskearchivy.cz/apu/5458fc4d-ce77-41ab-99cd-65126a2bbb48) | matrika | 1711–1891 |  |  | 1 (J 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 100-3541 (poř.č. 6933), 1853-1878 – římskokatolická matrika ODDANÝCH, Metličany (7.1853-8.1878), Sloupno (10.1853-7.1878), Prasek (7.1853-8.1878), Zdechovice (2.1854-2.1878), Humburky (10.1853-2.1878), Králíky (8.1853-2.1878), Řehoty (2.1854-2.1878)](https://aron.vychodoceskearchivy.cz/apu/55c9ca01-63c2-42e9-a715-b51115cd6f64) | matrika | 1853–1878 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 164-12 (poř.č. 11456), 1785-1819 – římskokatolická matrika ODDANÝCH, Třebechovice pod Orebem (1785-1819), Újezdec (1786-1818), Běleč nad Orlicí (1785-1819), Bělečko (1785-1787, 1802), Blešno (1785-1819), Jílovice (1785-1786, 1790, 1796), Jeníkovice (1785-1819), Klášter nad Dědinou (1785-1786), Krňovice (1785-1819), Ledce (1786-1819),](https://aron.vychodoceskearchivy.cz/apu/55dec46f-b696-42df-8d41-f5ea564dff14) | matrika | 1785–1819 |  |  | 9 (O 9) |
 | [Sbírka matrik Východočeského kraje, sign.: 114-9346 (poř.č. 7977), 1854-1945](https://aron.vychodoceskearchivy.cz/apu/5656cb94-2f97-4a9e-a84e-5840323ff15d) | matrika | 1854–1945 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 5886 (poř.č. 1216), 2.1785-11.1907](https://aron.vychodoceskearchivy.cz/apu/566097a9-6053-48dc-9abc-ebc33b43dfd1) | matrika |  |  |  | 4 (O 4) |
 | [Sbírka matrik Východočeského kraje, sign.: 164-15 (poř.č. 11460), 1820-1870 – římskokatolická matrika ZEMŘELÝCH, Třebechovice pod Orebem (1820-1859), Běleč nad Orlicí (1820-1870), Blešno (1820-1870), Bědovice (1820-1870), Jeníkovice (1820-8.1843), Krňovice (1820-1870), Ledce (1820-1870), Nepasice (1820-1870), Horní Polánky (1820-1870), Dolní Polánky (1820-1870), Štěnkov (1820](https://aron.vychodoceskearchivy.cz/apu/56d5eaf9-22c5-4fe7-8f65-f33d7b19071a) | matrika | 1820–1870 |  |  | 11 (Z 11) |
 | [Sbírka matrik Východočeského kraje, sign.: 47-3 (poř.č. 3315), 1731-1747](https://aron.vychodoceskearchivy.cz/apu/572e91d2-3112-4007-a53b-a7261b584987) | matrika |  |  |  | 4 (N 4) |
-| [Sbírka matrik Východočeského kraje, sign.: 2120, 1785-1810 – index ODDANÝCH fary Choceň](https://aron.vychodoceskearchivy.cz/apu/5801f102-3ba7-4c6a-8968-a9331debe2a4) | matrika |  |  |  | 2 (J 2) |
+| [Sbírka matrik Východočeského kraje, sign.: 2120, 1785-1810 – index ODDANÝCH fary Choceň](https://aron.vychodoceskearchivy.cz/apu/5801f102-3ba7-4c6a-8968-a9331debe2a4) | matrika |  |  |  | 3 (J 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 114-5 (poř.č. 7963), 1754-1773](https://aron.vychodoceskearchivy.cz/apu/584b7cab-9632-4672-9d4a-6fc159f2cb0c) | matrika | 1754–1773 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 47-2 (poř.č. 3314), 1691-1730](https://aron.vychodoceskearchivy.cz/apu/5854b841-eaef-4a8a-bb51-4cc8c98bb6f3) | matrika |  |  |  | 1 (N 1) |
 | [Okresní úřad Hradec Králové I, poř. č.: 244, 1890 – Dolní Polánky](https://aron.vychodoceskearchivy.cz/apu/58573527-c7d0-4bad-9524-d7e0af881c02) | sčítání lidu | 1890 |  |  | 1 (S 1) |
@@ -472,6 +477,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 115-5 (poř.č. 7998), 1728-1751 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost Nový Bydžov (Barchůvek, Bydžovská Lhotka, Chudonice, Libeň, Luková, Měník, Nový Bydžov, Vysočany, Zadražany, Zachrašťany, Zábědov) + filiální obvod Metličany (Humburky, Králíky, Metličany, Prasek, Sloupno, Zdechovice) O do 11.1751, Z d](https://aron.vychodoceskearchivy.cz/apu/5c6c8442-b43f-4888-b0bb-23c7ebe5ebf9) | matrika | 1728–1751 |  |  | 6 (N 5 Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 2376 (poř.č. 6377), 1785-1822](https://aron.vychodoceskearchivy.cz/apu/5cdd612c-dc9e-4f1f-88f8-ec765c4c5a32) | matrika | 1785–1822 |  |  | 1 (Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 56-3468 (poř.č. 3938), 1835-1896](https://aron.vychodoceskearchivy.cz/apu/5d07bf50-3fb3-46b1-8f3e-10a1b2ab3235) | matrika |  |  |  | 1 (N 1) |
+| [Sbírka matrik Východočeského kraje, sign.: 1336 (poř.č. 6526), 1622-1784 – index NAROZENÝCH fary Litomyšl](https://aron.vychodoceskearchivy.cz/apu/5d32641e-7fdb-4f6a-a491-912dec5b6d7c) | matrika | 1622–1784 |  |  | 1 (J 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 120-6 (poř.č. 8235), 1784-1810](https://aron.vychodoceskearchivy.cz/apu/5d66da06-2037-485d-99d3-b2700b882058) | matrika |  |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 171-3 (poř.č. 12180), 1784-1842 – Velký Uhřínov N (Velký Uhřínov 1784–1842, ostatní obce farnosti jen 1784–1797)](https://aron.vychodoceskearchivy.cz/apu/5d82c88b-3a14-4c48-a1ac-bc9b3cace57a) | matrika |  |  |  | 21 (J 5 N 16) |
 | [Sbírka matrik Východočeského kraje, sign.: 115-7264 (poř.č. 8039), 1852-1909 – římskokatolická matrika ZEMŘELÝCH, římskokatolický index ZEMŘELÝCH, Chudonice, Bydžovská Lhotka (4.1852-10.1909), Libeň + Měník (do 11.1909), Vysočany, Zábědov (od 6.1852), Zachrašťany (2.1852-9.1909), Zadražany (do 11.1909)](https://aron.vychodoceskearchivy.cz/apu/5dcc51a0-520c-4583-a7d0-dc1cbe5c9ae3) | matrika | 1852–1909 |  |  | 4 (Z 4) |
@@ -618,7 +624,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 171-10 (poř.č. 12195), 1724-1799 – římskokatolický index NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH (farnost Bělá, Benátky, Bukový, Hutě, Kamenec, Malý Uhřínov, Podolí, Tisovec, Velký Uhřínov)](https://aron.vychodoceskearchivy.cz/apu/99630e87-b1e2-4ff1-bca5-b8e3de72419d) | matrika |  |  |  | 66 (J 6 N 38 O 19 Z 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 5923 (poř.č. 6657), 3.1838-1914](https://aron.vychodoceskearchivy.cz/apu/999b5545-32b7-4245-998f-bbd8c685343a) | matrika |  |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 301 (poř.č. 10246), 1796-1817](https://aron.vychodoceskearchivy.cz/apu/99b7e57a-d2a0-44c5-a80c-80fb60449abb) | matrika | 1796–1817 |  |  | 1 (N 1) |
-| [Sbírka matrik Východočeského kraje, sign.: 6-0 (poř.č. 231), 1663-1702 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost Bílý Újezd (Bílý Újezd, Brocná, Hroška, Chábory, Lhota u Dobrušky, Masty, Netřeba, Ostrov, Podbřezí, Polom, Roudné, Skalka, Víska) + filiální obvod Černíkovice (Byzhradec, Černíkovice, Domašín, Třebešov) + filiální obvod Dobré (Bačetín](https://aron.vychodoceskearchivy.cz/apu/9a8cab13-4575-4a07-84e8-d97cde88ffc6) | matrika | 1663–1702 |  |  | 5 (N 2 O 3) |
+| [Sbírka matrik Východočeského kraje, sign.: 6-0 (poř.č. 231), 1663-1702 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, farnost Bílý Újezd (Bílý Újezd, Brocná, Hroška, Chábory, Lhota u Dobrušky, Masty, Netřeba, Ostrov, Podbřezí, Polom, Roudné, Skalka, Víska) + filiální obvod Černíkovice (Byzhradec, Černíkovice, Domašín, Třebešov) + filiální obvod Dobré (Bačetín](https://aron.vychodoceskearchivy.cz/apu/9a8cab13-4575-4a07-84e8-d97cde88ffc6) | matrika | 1663–1702 |  |  | 6 (N 3 O 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 582 (poř.č. 2340), 1799-1842](https://aron.vychodoceskearchivy.cz/apu/9aebe839-b7e2-45ae-a1d4-0beea6b96c23) | matrika |  |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 575 (poř.č. 2330), 1793-1811](https://aron.vychodoceskearchivy.cz/apu/9b3105b7-e39c-4d69-8a3e-08e00592c3b1) | matrika |  |  |  | 2 (N 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 581 (poř.č. 2339), 1784-1801](https://aron.vychodoceskearchivy.cz/apu/9bf9b7bd-4df9-48eb-b1f8-ebf3ebe076bd) | matrika |  |  |  | 1 (O 1) |
@@ -655,7 +661,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 171-9 (poř.č. 12182), 1784-1847 – římskokatolická matrika ZEMŘELÝCH, Velký Uhřínov (1784-1847), Malý Uhřínov, Benátky, Bělá, Bukový, Tisovec, Hutě, Podolí, Kamenec (1784-1797)](https://aron.vychodoceskearchivy.cz/apu/a56cfc73-d272-4f88-aef6-feafbf1fa353) | matrika |  |  |  | 1 (Z 1) |
 | [Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 410 (poř.č. 812), 1812-1822](https://aron.vychodoceskearchivy.cz/apu/a58588c9-5271-4d0a-84c6-1046b4985404) | matrika | 1812-1822 |  |  | 1 (Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 90-4000 (poř.č. 6337), 2.1836-1893 – římskokatolická matrika ZEMŘELÍ, Lično](https://aron.vychodoceskearchivy.cz/apu/a6344ef4-529a-4683-9dde-9721b5a97d7d) | matrika | 1836–1893 |  |  | 33 (J 1 Z 32) |
-| [Sbírka matrik Východočeského kraje, sign.: 26-3860 (poř.č. 1762), 1806-1886](https://aron.vychodoceskearchivy.cz/apu/a6aabf16-8ebd-479c-9e30-d743b2408eb4) | matrika |  |  |  | 3 (J 3) |
+| [Sbírka matrik Východočeského kraje, sign.: 26-3860 (poř.č. 1762), 1806-1886](https://aron.vychodoceskearchivy.cz/apu/a6aabf16-8ebd-479c-9e30-d743b2408eb4) | matrika |  |  |  | 5 (J 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 8172 (poř.č. 13910), 1927-1934](https://aron.vychodoceskearchivy.cz/apu/a6fc94f3-1da3-49f0-a971-7ed912be696e) | matrika | 1927–1934 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 164-6665 (poř.č. 11453), 7.1843-1911 – římskokatolická matrika NAROZENÝCH, Nepasice](https://aron.vychodoceskearchivy.cz/apu/a7383263-796b-4250-b1bd-77601aa0e345) | matrika | 1843–1911 |  |  | 2 (N 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 43-3 (poř.č. 2942), 1784-1827](https://aron.vychodoceskearchivy.cz/apu/a76b0451-9da2-44ee-8edf-c690704814db) | matrika | 1784–1827 |  |  | 1 (N 1) |
@@ -668,6 +674,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 135-7 (poř.č. 9035), 1789-1868 – římskokatolická matrika ZEMŘELÝCH, římskokatolický index ZEMŘELÝCH, Bor + Probluz (9.1789-1867), Dolní Přím + Nový Přím (9.1789-7.1854), Horní Přím (1790-5.1867), Popovice (12.1789-5.1868), Střezetice (2.1790-4.1868), Stěžírky (11.1789-3.1860), Charbuzice (3.1790-7.1859)](https://aron.vychodoceskearchivy.cz/apu/aaf8f51b-dda3-41c7-9d88-5de1838606bc) | matrika | 1789–1868 |  |  | 2 (Z 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 90-8 (poř.č. 6334), 1784-1809 – římskokatolická matrika ZEMŘELÍ, Lično (5.1784-4.1809), Hoděčín (8.1784-3.1809), Ježkovice (9.1784-10.1786), Třebešov (do 9.1786), Ostašovice (5.1784-3.1809)](https://aron.vychodoceskearchivy.cz/apu/ab25a432-55c2-4824-8209-5d0027cc0f72) | matrika | 1784–1809 |  |  | 21 (J 1 Z 20) |
 | [Sbírka matrik Východočeského kraje, sign.: 47-3342 (poř.č. 3351), 1866-1893](https://aron.vychodoceskearchivy.cz/apu/ab305e21-80c6-4ec3-9c5a-31931c697696) | matrika |  |  |  | 1 (N 1) |
+| [Sbírka matrik Východočeského kraje, sign.: 2105 (poř.č. 3898), 1785-1810](https://aron.vychodoceskearchivy.cz/apu/ab4a4121-890d-4a8e-9aa5-7e668e4a145c) | matrika |  |  |  | 4 (O 4) |
 | [Sbírka matrik Východočeského kraje, sign.: 120-11 (poř.č. 8246), 1784-1834](https://aron.vychodoceskearchivy.cz/apu/ab67b4df-8c81-4421-97bc-508551f5366d) | matrika | 1784–1834 | 110 | 19165 | 5 (O 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 2399 (poř.č. 6665), 1824-1880](https://aron.vychodoceskearchivy.cz/apu/ab6c299c-d9fd-42b9-b41b-c0d0d312d884) | matrika |  |  |  | 1 (Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 136-3893 (poř.č. 9218), 1858-1895 – římskokatolická matrika ODDANÝCH, Přepychy (1858-6.1895), Bolehošť (1858-1895), Čánka (1858-2.1895), Dobříkovec (1858-1894), Křivice (1858-1894), Bolehošťská Lhota (1859-5.1895), Lipiny (1858-2.1895), Mokré (1858-1894), Nová Ves (1872-1888), Očelice (1858-2.1895), Vyhnanice (1864-1869), Zádolí (1859](https://aron.vychodoceskearchivy.cz/apu/abc8ff31-9fd4-4594-8c76-a928a363eaf4) | matrika | 1858–1895 |  |  | 9 (O 9) |
@@ -684,7 +691,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 142 (poř.č. 9507), 1784-1843](https://aron.vychodoceskearchivy.cz/apu/b135ae94-8f88-4fe5-8fdf-f0564bde849b) | matrika |  |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: R 12-11 (poř.č. 13280), 12.1849-5.1872 – evangelická matrika ZEMŘELÝCH, Albrechtice nad Orlicí, Běleč nad Orlicí, Bělečko, Blešno, Bolehošť, Bolehošťská Lhota, Borohrádek, Borová, Bystré, Čánka, České Meziříčí, Dobruška, Dobříkovec, Dolní Polánky, Hoděčín, Horní Kostelec, Horní Polánky, Horní Radechová, Hronov, Jeníkovice, Jílovice, …](https://aron.vychodoceskearchivy.cz/apu/b21965c9-4ed4-484a-896d-1d829b92612d) | matrika | 1849–1872 |  |  | 1 (Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: M-11 1666 (poř.č. 7377), 1756-1790](https://aron.vychodoceskearchivy.cz/apu/b2400fd7-e384-4651-ad91-da1d6c3ba9bc) | matrika |  |  |  | 1 (N 1) |
-| [Sbírka matrik Východočeského kraje, sign.: 1302 (poř.č. 6458), 5.1784-2.1791](https://aron.vychodoceskearchivy.cz/apu/b259a4de-8881-4932-b4d8-4bc3ac30afd6) | matrika |  |  |  | 7 (N 7) |
+| [Sbírka matrik Východočeského kraje, sign.: 1302 (poř.č. 6458), 5.1784-2.1791](https://aron.vychodoceskearchivy.cz/apu/b259a4de-8881-4932-b4d8-4bc3ac30afd6) | matrika |  |  |  | 10 (J 1 N 9) |
 | [Sbírka matrik Východočeského kraje, sign.: 84-9 (poř.č. 5837), 1784-1821](https://aron.vychodoceskearchivy.cz/apu/b2977291-77dc-4bba-98c2-5997e283eeb2) | matrika | 1784–1821 |  |  | 1 (Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 20-2780 (poř.č. 1066), 1655-1700](https://aron.vychodoceskearchivy.cz/apu/b2de5250-01d4-40f7-8ed6-4b67a10a3209) | matrika | 1655–1700 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 165-7507 (poř.č. 11656), 1860-1895 – římskokatolický index ZEMŘELÝCH, farnost Týniště nad Orlicí (Dlouhá Louka, Lípa nad Orlicí, Petrovice, Petrovičky, Rašovice, Týniště nad Orlicí) + filiální obvod Albrechtice nad Orlicí (Albrechtice nad Orlicí, Nová Ves, Suté Břehy, Štěpánovsko)](https://aron.vychodoceskearchivy.cz/apu/b30fc125-498c-49ea-a3a2-2d6bf55f9946) | matrika | 1860–1895 |  |  | 1 (Z 1) |
@@ -711,7 +718,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 120-13 (poř.č. 8255), 1784-1834 – Opočno Z a index Z (Pohoří 12.1784–1834, Puličky 10.1786–1834, Semechnice + Podchlumí 12.1784–1834, Trnov 1785–1834)](https://aron.vychodoceskearchivy.cz/apu/bd0430dc-aa01-43e0-82de-9f7ee2231829) | matrika |  |  |  | 9 (Z 9) |
 | [Sbírka matrik Východočeského kraje, sign.: 96-3 (poř.č. 6793), 1784-1846](https://aron.vychodoceskearchivy.cz/apu/bd32c3f6-8ffe-424d-b95f-f31e6707d373) | matrika |  |  |  | 5 (N 1 O 3 Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 9776 (poř.č. 9492), 1871-1921](https://aron.vychodoceskearchivy.cz/apu/bd48710b-534f-42a5-b8d9-69d8f28710b1) | matrika |  |  |  | 2 (N 2) |
-| [Sbírka matrik Východočeského kraje, sign.: 26-12 (poř.č. 1756), 1806-1843](https://aron.vychodoceskearchivy.cz/apu/be1a4e7b-0ad8-4683-97ba-c516976dffe9) | matrika |  |  |  | 10 (Z 10) |
+| [Sbírka matrik Východočeského kraje, sign.: 26-12 (poř.č. 1756), 1806-1843](https://aron.vychodoceskearchivy.cz/apu/be1a4e7b-0ad8-4683-97ba-c516976dffe9) | matrika |  |  |  | 28 (Z 28) |
 | [Sbírka matrik Východočeského kraje, sign.: 53-4177 (poř.č. 3785), 1836-1874](https://aron.vychodoceskearchivy.cz/apu/be1b9eca-d210-4946-8a16-b29d97c43c84) | matrika | 1836–1874 |  |  | 2 (Z 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 14-7 (poř.č. 719), 1811-1863](https://aron.vychodoceskearchivy.cz/apu/be25d5ce-337a-4599-8853-3f218ea1d3ca) | matrika |  | 145 | 33096 | 35 (J 3 Z 32) |
 | [Sbírka matrik Východočeského kraje, sign.: 164-8 (poř.č. 11449), 1803-1866 – římskokatolická matrika NAROZENÝCH, Mitrov (1803-1862), Nepasice (1803-6.1843), Horní Polánky (1803-1863), Jeníkovice (7.1837-4.1841), Dolní Polánky (1803-1862), Štěnkov (1803-2.1851), Stráňka (1803-1861), Krňovice (9.1864-5.1866)](https://aron.vychodoceskearchivy.cz/apu/c012411e-8a60-42e2-99fc-d8eb184dd5d2) | matrika | 1803–1866 |  |  | 5 (N 5) |
@@ -751,7 +758,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Okresní úřad Rychnov nad Kněžnou I, inv. č.: 2280, 1880 – Ježkovice - Vyhnanice čp. 1 - 32](https://aron.vychodoceskearchivy.cz/apu/ce462a38-56fe-46d1-8fc2-584244d5abd3) | sčítání lidu | 1880 |  |  | 1 (S 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 42-3589 (poř.č. 2877), 1854-1891 – římskokatolická matrika ZEMŘELÝCH, Čáslavky + Černožice, Habřina, Neznášov (do 6.1891), Semonice (3.1854-11.1891), Rožnov (od 5.1854), Zderaz (8.1860-5.1878)](https://aron.vychodoceskearchivy.cz/apu/ce883707-6e08-4cc2-a617-d8733877f007) | matrika | 1854–1891 |  |  | 2 (Z 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 148-3626 (poř.č. 10380), 1874-1890 – římskokatolická matrika NAROZENÝCH, Smidary (do 1888), Chotělice (do 11.1886), Červeněves (do 2.1890), Smidarská Lhota (2.1874-9.1888), Loučná Hora (do 1.1890), Skřivany (do 11.1886)](https://aron.vychodoceskearchivy.cz/apu/ceb4a643-62fb-46b2-861e-f22930235d62) | matrika | 1874–1890 |  |  | 1 (N 1) |
-| [Sbírka matrik Východočeského kraje, sign.: 1317 (poř.č. 6490), 1761-4.1784](https://aron.vychodoceskearchivy.cz/apu/cecf611a-a52d-47a4-92ab-462006433927) | matrika |  |  |  | 3 (O 3) |
+| [Sbírka matrik Východočeského kraje, sign.: 1317 (poř.č. 6490), 1761-4.1784](https://aron.vychodoceskearchivy.cz/apu/cecf611a-a52d-47a4-92ab-462006433927) | matrika | 1761–1784 | 30 | 8764 | 6 (O 6) |
 | [Sbírka matrik Východočeského kraje, sign.: 7935 (poř.č. 12577), 1860-1924 – římskokatolická matrika ZEMŘELÝCH, římskokatolický index ZEMŘELÝCH, Vysoké Chvojno, Chvojenec (2.1860-9.1924), Poběžovice u Holic (3.1860-10.1924)](https://aron.vychodoceskearchivy.cz/apu/cf69a077-f46f-4f42-ac3b-4b84d5e2502a) | matrika | 1860–1924 |  |  | 3 (Z 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 1262 (poř.č. 2132), 1652-1806 – index ODDANÝCH fary Dolní Újezd u Litomyšle](https://aron.vychodoceskearchivy.cz/apu/d0350fe6-12df-4e2c-b383-e22042309ae5) | matrika |  |  |  | 6 (J 6) |
 | [Sbírka matrik Východočeského kraje, sign.: 15-20 (poř.č. 923), 1836-9.1879 – římskokatolická matrika ZEMŘELÝCH, Častolovice](https://aron.vychodoceskearchivy.cz/apu/d03d4652-c4d1-4b39-82eb-392809d7f2a8) | matrika | 1836–1879 |  |  | 1 (Z 1) |
@@ -804,7 +811,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 101-6 (poř.č. 7060), 1743-1781](https://aron.vychodoceskearchivy.cz/apu/e3dccf61-10fb-4ee5-ac96-041da8f0c825) | matrika |  |  |  | 4 (N 2 O 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 134-1 (poř.č. 8974), 1784-1799 – římskokatolická matrika NAROZENÝCH, Pouchov + Slezské Předměstí + Věkoše (pouze 1784) + dvory (8.1784-5.1799), Věkoše (3.1785-4.1799), Rusek (10.1784-5.1799), Piletice (7.1784-5.1799), Slatina (8.1784-6.1799), Podhůří + Svinárky (3.1787-5.1799) fol. 183-204 volně vložené listy se zápisy N 1793-1798](https://aron.vychodoceskearchivy.cz/apu/e402119a-7227-42a0-8312-919cf72c0ff7) | matrika | 1784–1799 |  |  | 2 (N 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 118-6241 (poř.č. 8132), 1837-1903](https://aron.vychodoceskearchivy.cz/apu/e4693eaa-bf71-458e-b8eb-4a7e7b059fd9) | matrika |  |  |  | 1 (Z 1) |
-| [Sbírka matrik Východočeského kraje, sign.: 26-1 (poř.č. 1738), 1799-1806](https://aron.vychodoceskearchivy.cz/apu/e4e9e2f5-da2c-4a6a-af25-d8f2a8d0ccb0) | matrika |  |  |  | 2 (N 2) |
+| [Sbírka matrik Východočeského kraje, sign.: 26-1 (poř.č. 1738), 1799-1806](https://aron.vychodoceskearchivy.cz/apu/e4e9e2f5-da2c-4a6a-af25-d8f2a8d0ccb0) | matrika |  |  |  | 6 (N 2 Z 4) |
 | [Sbírka matrik Východočeského kraje, sign.: 15-8 (poř.č. 903), 1809-1833 – římskokatolická matrika NAROZENÝCH, Častolovice, Čestice (od 2.1809), Ledská (od 2.1809), Libel, Paseky, Hřibiny (od 3.1809), Synkov (od 4.1809), Olešnice](https://aron.vychodoceskearchivy.cz/apu/e50a1b6b-c3df-4b03-924f-15076db3e563) | matrika | 1809–1833 |  |  | 5 (N 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 136-3 (poř.č. 9201), 1688-1707 – Přepychy NOZ, index NO](https://aron.vychodoceskearchivy.cz/apu/e62c8364-6077-4140-a3fc-379e309dfb9f) | matrika |  | 33 | 2404 | 30 (J 5 N 14 O 11) |
 | [Sbírka matrik Východočeského kraje, sign.: 47-6 (poř.č. 3318), 1795-1809](https://aron.vychodoceskearchivy.cz/apu/e63b8ac6-9420-457a-ab39-4664a1163f1b) | matrika |  |  |  | 3 (N 3) |
@@ -830,7 +837,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 164-11 (poř.č. 11455), 1758-1784 – římskokatolická matrika ZEMŘELÝCH, ODDANÝCH, farnost Třebechovice pod Orebem (Běleč nad Orlicí, Bělečko, Blešno, Jeníkovice, Krňovice, Ledce, Mitrov, Nepasice, Horní Polánky, Dolní Polánky, Stráňka, Štěnkov, Třebechovice pod Orebem, Újezdec), filiální obvod Vysoký Újezd (Jílovice, …](https://aron.vychodoceskearchivy.cz/apu/ec05fad4-9a0b-4e63-8946-5552e3a67816) | matrika | 1758–1784 |  |  | 5 (O 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 165-6098 (poř.č. 11641), 1841-1905 – římskokatolická matrika ODDANÝCH, Albrechtice nad Orlicí (11.1844-1905), Štěpánovsko (10.1844-1905), Nová Ves (6.1841-1905), Suté Břehy (5.1842-1905) fol. 1 perokresba](https://aron.vychodoceskearchivy.cz/apu/ec282ea4-037e-4a5a-bec0-cfd66cb2e108) | matrika | 1841–1905 |  |  | 2 (O 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 114-3 (poř.č. 7961), 1695-1726](https://aron.vychodoceskearchivy.cz/apu/ec736184-8cef-40ab-bb4c-98875a95b734) | matrika | 1695–1726 |  |  | 4 (N 1 O 2 Z 1) |
-| [Sbírka matrik Východočeského kraje, sign.: 25-2770 (poř.č. 256), 1663-1770 – index NOZ fary Bílý Újezd](https://aron.vychodoceskearchivy.cz/apu/ec956979-2a84-44af-94c0-0a8ab722dcae) | matrika |  | 80 | 24896 | 11 (J 11) |
+| [Sbírka matrik Východočeského kraje, sign.: 25-2770 (poř.č. 256), 1663-1770 – index NOZ fary Bílý Újezd](https://aron.vychodoceskearchivy.cz/apu/ec956979-2a84-44af-94c0-0a8ab722dcae) | matrika |  | 80 | 24896 | 15 (J 15) |
 | [Sbírka matrik Východočeského kraje, sign.: 190-4 (poř.č. 12982), 1785-1817 – římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Žlunice, Sekeřice (2.1785-11.1817), Kozojídky (do 10.1817), Chroustov (4.1785-1787, 4.1807-11.1817), Dvořiště (3.1785-10.1787, od 5.1807), Osek (do 1787), Dubečno (2.1785-1787), Židovice (2.1785-1787, od 3.1807), Kozojedy, …](https://aron.vychodoceskearchivy.cz/apu/ed254416-6e36-47fe-b003-a7782a445489) | matrika | 1785–1817 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 114-6 (poř.č. 7964), 1774-1784](https://aron.vychodoceskearchivy.cz/apu/ed4a72d5-51f9-4782-ba05-108f8cf40bab) | matrika | 1774–1784 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 165-3964 (poř.č. 11633), 4.1837-1871 – římskokatolická matrika NAROZENÝCH, Týniště nad Orlicí](https://aron.vychodoceskearchivy.cz/apu/ed63c5e5-f9b9-4925-bca0-c8d9ae8594f9) | matrika | 1837–1871 |  |  | 1 (N 1) |
@@ -846,6 +853,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 181-11 (poř.č. 12672), 1823-1863 – římskokatolická matrika ZEMŘELÝCH, římskokatolický index ZEMŘELÝCH, Vysoké Veselí (od 2.1823), Veselská Lhota (do 11.1863), Velešice (od 6.1823), Hrobičany, Sběř, Volanice (6.1823-10.1863)](https://aron.vychodoceskearchivy.cz/apu/f147c796-9d38-4a0a-981f-0afabe447655) | matrika | 1823–1863 |  |  | 4 (Z 4) |
 | [Sbírka matrik Východočeského kraje, sign.: 148-16 (poř.č. 10393), 1821-1860 – římskokatolická matrika ZEMŘELÝCH, Smidary, Skřivany, Chotělice, Smidarská Lhota (do 11.1860), Červeněves (od 2.1821), Loučná Hora](https://aron.vychodoceskearchivy.cz/apu/f16985a8-f58a-4896-9614-a42aff25efdb) | matrika | 1821–1860 |  |  | 1 (Z 1) |
 | [Okresní úřad Rychnov nad Kněžnou I, inv. č.: 2280, 1880 – Voděrady čp. 1 - 50](https://aron.vychodoceskearchivy.cz/apu/f174cb6e-7365-466b-9bae-68fa66239b28) | sčítání lidu | 1880 |  |  | 2 (S 2) |
+| [Sbírka matrik Východočeského kraje, sign.: 2104 (poř.č. 3896), 1725-1785 – Choceň ODDANÝCH](https://aron.vychodoceskearchivy.cz/apu/f216e5ed-8619-44d6-9443-605455762eb2) | matrika | 1725–1785 | 21 | 5251 | 13 (O 13) |
 | [Sbírka matrik Východočeského kraje, sign.: 114-4304 (poř.č. 7970), 1856-1900](https://aron.vychodoceskearchivy.cz/apu/f2cfae00-363e-44c8-adf7-c8c3d18c9e02) | matrika | 1856–1900 |  |  | 2 (N 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 25-7694 (poř.č. 1727), 6.1839-10.1928 – římskokatolická matrika ZEMŘELÝCH, Rovné](https://aron.vychodoceskearchivy.cz/apu/f314c421-e5d9-4597-bf66-3ac6a06a3551) | matrika | 1839–1928 |  |  | 3 (Z 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 2321 (poř.č. 1211), 1785-10.1857](https://aron.vychodoceskearchivy.cz/apu/f33251ef-87f3-4a39-adf7-335ad6311f5a) | matrika |  |  |  | 10 (N 10) |
@@ -856,11 +864,11 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 85-7 (poř.č. 5849), 1795-1810 – římskokatolická matrika NAROZENÝCH, Lázně Bělohrad, Brtev (do 11.1810), Černín (do 8.1810), Dolní Nová Ves, Horní Nová Ves, Lány, Lukavec u Hořic (do 11.1810), Nový Dvůr (od 8.1796), Svatojánský Újezd (do 11.1810), Přibyslav (8.1795-8.1810), Okrouhle (od 3.1795), Vřesník (do 11.1810)](https://aron.vychodoceskearchivy.cz/apu/f5060110-681d-49de-8208-a2c4f7b416b8) | matrika | 1795–1810 |  |  | 3 (N 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 665 (poř.č. 3244), 10.1784-5.1826](https://aron.vychodoceskearchivy.cz/apu/f5685a42-97eb-4251-a133-b139aa1f81e8) | matrika | 1784–1826 |  |  | 1 (Z 1) |
 | [Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 450 (poř.č. 2778), 1805-5.1819](https://aron.vychodoceskearchivy.cz/apu/f591926b-9658-41e5-ab18-c73f3bcacc6f) | matrika | 1805-5.1819 |  |  | 2 (N 2) |
-| [Sbírka matrik Východočeského kraje, sign.: 1337 – rejstřík O Litomyšl 1725–1799 (kód OBWKJ56Y)](https://aron.vychodoceskearchivy.cz/apu/f6040e2c-eff8-4029-9e15-a266b5f364b2) | matrika | 1725–1799 |  |  | 5 (J 5) |
+| [Sbírka matrik Východočeského kraje, sign.: 1337 – rejstřík O Litomyšl 1725–1799 (kód OBWKJ56Y)](https://aron.vychodoceskearchivy.cz/apu/f6040e2c-eff8-4029-9e15-a266b5f364b2) | matrika | 1725–1799 |  |  | 12 (J 12) |
 | [Sbírka matrik Východočeského kraje, sign.: 100-3 (poř.č. 6923), 1799-1818 – římskokatolická matrika NAROZENÝCH, Metličany (8.1799-1817), Sloupno (5.1799-5.1818), Prasek (4.1799-5.1818), Zdechovice (5.1799-4.1818), Humburky (8.1799-4.1818), Králíky (5.1799-5.1818), Řehoty (4.1799-9.1817)](https://aron.vychodoceskearchivy.cz/apu/f609baed-ecf3-407f-85c4-3dc87440ca33) | matrika | 1799–1818 |  |  | 2 (N 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 84-4553 (poř.č. 5825), 1803-1821](https://aron.vychodoceskearchivy.cz/apu/f612c69c-f7df-412e-b492-9e7d0bd304da) | matrika | 1803–1821 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 56-8332 (poř.č. 3945), 1787-1894](https://aron.vychodoceskearchivy.cz/apu/f68fb0f4-04d4-4d7b-bb0f-d9d2f7faa488) | matrika |  |  |  | 2 (J 2) |
-| [Sbírka matrik Východočeského kraje, sign.: 1303 (poř.č. 6459), 3.1791-5.1802](https://aron.vychodoceskearchivy.cz/apu/f6976c73-6eac-4f48-8ee7-3104a05785a6) | matrika |  |  |  | 6 (N 6) |
+| [Sbírka matrik Východočeského kraje, sign.: 1303 (poř.č. 6459), 3.1791-5.1802](https://aron.vychodoceskearchivy.cz/apu/f6976c73-6eac-4f48-8ee7-3104a05785a6) | matrika |  |  |  | 7 (N 7) |
 | [Sbírka matrik Východočeského kraje, sign.: 26-3855 (poř.č. 1757), 1844-1882](https://aron.vychodoceskearchivy.cz/apu/f6bc6ae5-4b95-4580-9287-6366a93d06ec) | matrika |  |  |  | 5 (Z 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 53-31 (poř.č. 3690), 1835-1847](https://aron.vychodoceskearchivy.cz/apu/f700e507-6ab1-4b2c-932b-88c02b03df39) | matrika | 1835–1847 |  |  | 1 (N 1) |
 | [Okresní úřad Rychnov nad Kněžnou I, inv. č.: 2279, 1869 – Petrovice - Velké Petrovice čp. 1-41](https://aron.vychodoceskearchivy.cz/apu/f746dc94-3c93-40ac-af5e-004ab28415c5) | sčítání lidu | 1869 |  |  | 1 (S 1) |
@@ -872,11 +880,12 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: M-6 1594, 1789-1831 – Jevíčko ODDANÝCH (Jevíčko-Město, Předměstí, Bělá, Víska, Přední a Zadní Arnoštov, Lípa)](https://aron.vychodoceskearchivy.cz/apu/f82bd5c6-0fd8-4276-a214-bbeea4825b06) | matrika | 1789–1831 |  |  | 5 (O 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 1301 (poř.č. 6457), 9.1763-4.1784](https://aron.vychodoceskearchivy.cz/apu/f83d2c6d-bf83-4193-bf20-d8ddc9c9e774) | matrika |  |  |  | 9 (N 9) |
 | [Chroustovice O 1778–4/1784, sign. 2157](https://aron.vychodoceskearchivy.cz/apu/f8790450-3056-455c-83d1-1fb4624c5794) | matrika | 1778–1784 |  |  | 1 (O 1) |
-| [Sbírka matrik Východočeského kraje, sign.: 1335 (poř.č. 6525), 1622-1784 – index NAROZENÝCH fary Litomyšl, příjmení H–P](https://aron.vychodoceskearchivy.cz/apu/f8794015-cb81-4aa1-abb5-e55b8d76dc7b) | matrika |  |  |  | 2 (J 2) |
+| [Sbírka matrik Východočeského kraje, sign.: 1335 (poř.č. 6525), 1622-1784 – index NAROZENÝCH fary Litomyšl, příjmení H–P](https://aron.vychodoceskearchivy.cz/apu/f8794015-cb81-4aa1-abb5-e55b8d76dc7b) | matrika |  |  |  | 5 (J 5) |
 | [Sbírka matrik Východočeského kraje, sign.: 136-7 (poř.č. 9209), 1796-1843 – římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Křivice (1796-10.1843), Bolehošťská Lhota (1796-1839), Nová Ves (1796-1842), Vyhnanice (1812-4.1838) fol. 184 mrtvě narození 1829, 1834](https://aron.vychodoceskearchivy.cz/apu/f8b90cf5-b859-4275-9465-1c4b63483e93) | matrika | 1796–1843 |  |  | 7 (N 7) |
 | [Sbírka matrik Východočeského kraje, sign.: 14-4 (poř.č. 714), 1785-1826 – Bystré O (Bystré, Bačetín, Janov, Kounov, Sudín, Ohnišov)](https://aron.vychodoceskearchivy.cz/apu/f9ac826b-d61c-4270-b416-f20a88bb1417) | matrika | 1785–1826 | 126 | 19738 | 81 (J 11 O 70) |
 | [Sbírka matrik Východočeského kraje, sign.: 136-3897 (poř.č. 9225), 1839-1895 – římskokatolická matrika ZEMŘELÝCH, Čánka, Dobříkovec, Mokré, Nová Ves, Očelice](https://aron.vychodoceskearchivy.cz/apu/fa694e7c-0b71-4c59-bc7f-33a75ffa81d1) | matrika | 1839–1895 |  |  | 1 (Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: M-11 1671 (poř.č. 7382), 1843-1854](https://aron.vychodoceskearchivy.cz/apu/fa7c9344-e737-49c3-942b-19a3d7897155) | matrika |  |  |  | 1 (N 1) |
+| [Sbírka matrik Východočeského kraje, sign.: 1315, 1725-1736 – Litomyšl ODDANÝCH](https://aron.vychodoceskearchivy.cz/apu/fbf5166c-1513-4910-a434-1c0713ea7dfc) | matrika | 1725–1736 | 62 | 7028 | 2 (O 2) |
 | [Sbírka matrik Východočeského kraje, sign.: 25-9 (poř.č. 1735), 1817-1839 – římskokatolický index ZEMŘELÝCH, farnost (Dobré, Dolní Spáleniště, Hlinné, Chmeliště, Kamenice, Lomy, Netřeba, Osečnice, Petrovice, Rovenské Šediviny, Rovné, Sekyrka, Skutina, Žákovec, Živina)](https://aron.vychodoceskearchivy.cz/apu/fc356355-b0f8-4ae1-a868-9cfae86db423) | matrika |  |  |  | 38 (J 2 Z 36) |
 | [Sbírka matrik Východočeského kraje, sign.: 53-1 (poř.č. 3643), 1751-1784](https://aron.vychodoceskearchivy.cz/apu/fdbcf250-e756-4b60-a6e7-0a5c15a4c50e) | matrika | 1751–1784 |  |  | 6 (N 2 O 3 Z 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 149-2 (poř.č. 10407), 1789-1831 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, římskokatolický index NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, Ostroměř](https://aron.vychodoceskearchivy.cz/apu/fe69ab10-5cab-44c2-bb65-89f81ffe715b) | matrika | 1789–1831 |  |  | 5 (N 3 O 1 Z 1) |
@@ -884,7 +893,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 14-1 (poř.č. 708), 1784-1799](https://aron.vychodoceskearchivy.cz/apu/ff03e2c0-8943-480b-af44-4661b9256755) | matrika |  |  |  | 84 (J 10 N 74) |
 | [Sbírka matrik Východočeského kraje, sign.: M-6 1584, 1736-1781 – Jevíčko NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH](https://aron.vychodoceskearchivy.cz/apu/ff2226fe-bc31-42ef-87b8-91f9aa4b6dd9) | matrika | 1736–1781 |  |  | 9 (N 6 O 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 57-8323 (poř.č. 3984), 1735-1760 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, Chomutice + Obora (N 2.1735-11.1759, O 6.1735-7.1759, Z do 1759), Chomutičky (N do 10.1759, O 6.1735-10.1759, Z 3.1735-1759), Nevratice (N do 1759, O do 7.1759, Z do 10.1759), Ohnišťany (N do 1.1760, O 5.1735-7.1759, Z 2.1735-1759), Staré Smrk](https://aron.vychodoceskearchivy.cz/apu/ff6d78f8-ab32-4200-809d-71396baae546) | matrika | 1735–1760 |  |  | 2 (N 2) |
-| [Sbírka matrik Východočeského kraje, sign.: 14-2765 (poř.č. 724), 1785-1812 – římskokatolický index ZEMŘELÝCH, farnost (Bačetín, Bystré, Janov, Kounov, Ohnišov, Sudín)](https://aron.vychodoceskearchivy.cz/apu/ffcc1f51-2ef4-46e6-a08e-ed8f523c237e) | matrika |  |  |  | 24 (J 13 Z 11) |
+| [Sbírka matrik Východočeského kraje, sign.: 14-2765 (poř.č. 724), 1785-1812 – římskokatolický index ZEMŘELÝCH, farnost (Bačetín, Bystré, Janov, Kounov, Ohnišov, Sudín)](https://aron.vychodoceskearchivy.cz/apu/ffcc1f51-2ef4-46e6-a08e-ed8f523c237e) | matrika |  |  |  | 25 (J 14 Z 11) |
 | [Sbírka matrik Východočeského kraje, sign.: 164-6667 (poř.č. 11458), 1860-6.1918 – římskokatolická matrika ODDANÝCH, Třebechovice pod Orebem](https://aron.vychodoceskearchivy.cz/apu/ffe4a59b-2d26-4266-afc1-2275b700c9fc) | matrika | 1860–1918 |  |  | 7 (O 7) |
 | [Opočno N, Z, O 1723–1797, sign. 120-1 (kód VCACWBOV)](https://aron.vychodoceskearchivy.cz/apu/1215ac03-cbfc-4b1c-9f7f-0a0ebf8f4f45) | matrika |  |  |  | 4 (O 4) |
 | [Opočno O 1784–1834 (Pohoří, Puličky, Semechnice, Trnov), sign. 120-11 (kód 5JZN4DBO)](https://aron.vychodoceskearchivy.cz/apu/ab67b4df-8c81-4421-97bc-508551f5366d) | matrika |  |  |  | 6 (O 6) |
@@ -2117,6 +2126,41 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Josefský katastr Svatobořice 1787–1789 (MZA D 6, sign. 1899, sada B1872)](https://www.familysearch.org/search/film/105754610) | matrika |  |  |  | 6 (K 6) |
 | [Josefský katastr Vacenovice 1787–1789 (MZA D 6, sada B1877, panství Milotice)](https://www.familysearch.org/search/film/105754625) | matrika |  |  |  | 1 (K 1) |
 
+## cuzk (8)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Pulice (Gross Pulitz a Klein Pulitz), indikační skica 1840, Hradecký kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=HRA372018400) | indikační skica stabilního katastru | 1840 |  |  | 4 (K 4) |
+| [Libákovice (Libaken), indikační skica 1838, Klatovský kraj; ves na zvláštním listu (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=KLA222018380) | indikační skica stabilního katastru | 1838 |  |  | 5 (K 5) |
+| [Svojšice (Swoischitz) s Novou Vsí (Neudorf), indikační skica 1841, Kouřimský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=KRM398018410) | indikační skica stabilního katastru | 1841 |  |  | 5 (K 5) |
+| [Malý Bor (Klein Bor), indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA043018370) | indikační skica stabilního katastru | 1837 |  |  | 1 (K 1) |
+| [Malé Hydčice, indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA188018370) | indikační skica stabilního katastru | 1837 |  |  | 4 (K 4) |
+| [Defurovy Lažany (Laschan Desfours), indikační skica 1837, Prácheňský kraj; ves na zvláštním listu (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA330018370) | indikační skica stabilního katastru | 1837 |  |  | 4 (K 4) |
+| [Maňovice (Maniowitz), indikační skica 1837, Prácheňský kraj; ves na zvláštním listu ve větším měřítku (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA380018370) | indikační skica stabilního katastru | 1837 |  |  | 3 (K 3) |
+| [Dol (u Sedlic), indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA426018370) | indikační skica stabilního katastru | 1837 |  |  | 3 (K 3) |
+
+## nacr (11)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [inv. č. 1408 (Nový Bydžov N)](https://vademecum.nacr.cz/vademecum/permalink?xid=425dc3e2-2075-478d-890b-833ced1107cd) | matrika |  |  |  | 1 (N 1) |
+| [inv. č. 1547 (Plzeň, narození 1901–1915)](https://vademecum.nacr.cz/vademecum/permalink?xid=65bd0468-79cf-4bbc-8ec9-e5cd3bacb1f6) | matrika |  |  |  | 1 (N 1) |
+| [inv. č. 2677 (Praha, oddaní 1881)](https://vademecum.nacr.cz/vademecum/permalink?xid=c96bd90d-00c8-49b1-9919-82a9c516939f) | matrika |  |  |  | 1 (O 1) |
+| [inv. č. 2709 (Praha, oddaní 1913)](https://vademecum.nacr.cz/vademecum/permalink?xid=d8b27e9f-a023-4520-9d52-4ce2158cf3f1) | matrika |  |  |  | 2 (O 2) |
+| [inv. č. 2713 (Praha, oddaní 1917)](https://vademecum.nacr.cz/vademecum/permalink?xid=dd5e2abb-1aa6-4b1c-b1b2-fef16f57a3a3) | matrika |  |  |  | 1 (O 1) |
+| [Náchod, inv. č. 1340, N 1866–1873 (s indexem; duplikát, Tom VIII–XI)](https://vademecum.nacr.cz/vademecum/permalink?xid=e0c4568a-a325-4d10-b8d8-64c1dfb403df) | matrika | 1866–1873 |  |  | 1 (N 1) |
+| [Náchod, inv. č. 1341, N 1874–1901 (s indexem)](https://vademecum.nacr.cz/vademecum/permalink?xid=26db411b-4bc5-467e-b248-3b48c7ba5f05) | matrika | 1874–1901 |  |  | 1 (N 1) |
+| [Náchod, inv. č. 1342, N 1900–1940, 1942–1949 (index pro roky 1901–1904)](https://vademecum.nacr.cz/vademecum/permalink?xid=f410698d-1da7-4eef-bd85-c72d9d5442fb) | matrika | 1900–1940 |  |  | 1 (N 1) |
+| [Náchod, inv. č. 1346, O 1874–1901 (s indexem)](https://vademecum.nacr.cz/vademecum/permalink?xid=60877a01-5f64-4055-94ee-a872b7df10bb) | matrika | 1874–1901 |  |  | 1 (O 1) |
+| [Náchod, inv. č. 1352, Z 1900–1902, 1905–1949 (index 1905–1912)](https://vademecum.nacr.cz/vademecum/permalink?xid=07f0ee74-aa22-4e76-b5e4-046e37da47fd) | matrika | 1900–1902, 1905–1949 |  |  | 2 (Z 2) |
+| [Soupis poddaných podle víry z roku 1651 – Hradecko-Bydžovsko (edice NA)](https://www.nacr.cz/wp-content/uploads/2019/02/Hradecko-Bydzovsko_cele_H_zamceno.pdf) | soupis poddaných | 1651 |  |  | 1 (S 1) |
+
+## zob (1)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
+
 ## zaopava (226)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -2348,19 +2392,6 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Dubicko (fara), N, I-N Bohuslavice, Dubicko, Hrabová, Třeština 1850–1898, sign. Zá IV 7, inv. č. 8382](https://digi.archives.cz/da/permalink/be97f934-f13c-102f-8255-0050568c0263) | matrika | 1850–1898 |  |  | 7 (N 7) |
 | [Dubicko (fara), O, I-O Bohuslavice, Brníčko, Dubicko, Hrabová, Kolšov, Lesnice, Strupšín, Třeština 1784–1809, sign. Zá IV 9, inv. č. 8384](https://digi.archives.cz/da/permalink/be97aa74-f13c-102f-8255-0050568c0263) | matrika | 1784–1809 |  |  | 1 (O 1) |
 
-## cuzk (8)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Pulice (Gross Pulitz a Klein Pulitz), indikační skica 1840, Hradecký kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=HRA372018400) | indikační skica stabilního katastru | 1840 |  |  | 4 (K 4) |
-| [Libákovice (Libaken), indikační skica 1838, Klatovský kraj; ves na zvláštním listu (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=KLA222018380) | indikační skica stabilního katastru | 1838 |  |  | 5 (K 5) |
-| [Svojšice (Swoischitz) s Novou Vsí (Neudorf), indikační skica 1841, Kouřimský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=KRM398018410) | indikační skica stabilního katastru | 1841 |  |  | 5 (K 5) |
-| [Malý Bor (Klein Bor), indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA043018370) | indikační skica stabilního katastru | 1837 |  |  | 1 (K 1) |
-| [Malé Hydčice, indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA188018370) | indikační skica stabilního katastru | 1837 |  |  | 4 (K 4) |
-| [Defurovy Lažany (Laschan Desfours), indikační skica 1837, Prácheňský kraj; ves na zvláštním listu (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA330018370) | indikační skica stabilního katastru | 1837 |  |  | 4 (K 4) |
-| [Maňovice (Maniowitz), indikační skica 1837, Prácheňský kraj; ves na zvláštním listu ve větším měřítku (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA380018370) | indikační skica stabilního katastru | 1837 |  |  | 3 (K 3) |
-| [Dol (u Sedlic), indikační skica 1837, Prácheňský kraj (Národní archiv, fond Stabilní katastr)](https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicic&idrastru=PRA426018370) | indikační skica stabilního katastru | 1837 |  |  | 3 (K 3) |
-
 ## ndk (6)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -2371,25 +2402,3 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 16 (1804)](https://ndk.cz/view/uuid:b1942b3d-435d-11dd-b505-00145e5790ea) | noviny | 1804 | 24 | 1840 |  |
 | [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 17 (1805)](https://ndk.cz/view/uuid:b1942b3e-435d-11dd-b505-00145e5790ea) | noviny | 1805 | 52 | 3940 |  |
 | [Včela moravská: časopis včelařů moravských, ročník 1911](https://ndk.cz/uuid/uuid:07f526a5-c85d-4af9-bef0-48764dbec38d) | noviny | 1911 |  |  | 1 (J 1) |
-
-## zob (1)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
-
-## nacr (11)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [inv. č. 1408 (Nový Bydžov N)](https://vademecum.nacr.cz/vademecum/permalink?xid=425dc3e2-2075-478d-890b-833ced1107cd) | matrika |  |  |  | 1 (N 1) |
-| [inv. č. 1547 (Plzeň, narození 1901–1915)](https://vademecum.nacr.cz/vademecum/permalink?xid=65bd0468-79cf-4bbc-8ec9-e5cd3bacb1f6) | matrika |  |  |  | 1 (N 1) |
-| [inv. č. 2677 (Praha, oddaní 1881)](https://vademecum.nacr.cz/vademecum/permalink?xid=c96bd90d-00c8-49b1-9919-82a9c516939f) | matrika |  |  |  | 1 (O 1) |
-| [inv. č. 2709 (Praha, oddaní 1913)](https://vademecum.nacr.cz/vademecum/permalink?xid=d8b27e9f-a023-4520-9d52-4ce2158cf3f1) | matrika |  |  |  | 2 (O 2) |
-| [inv. č. 2713 (Praha, oddaní 1917)](https://vademecum.nacr.cz/vademecum/permalink?xid=dd5e2abb-1aa6-4b1c-b1b2-fef16f57a3a3) | matrika |  |  |  | 1 (O 1) |
-| [Náchod, inv. č. 1340, N 1866–1873 (s indexem; duplikát, Tom VIII–XI)](https://vademecum.nacr.cz/vademecum/permalink?xid=e0c4568a-a325-4d10-b8d8-64c1dfb403df) | matrika | 1866–1873 |  |  | 1 (N 1) |
-| [Náchod, inv. č. 1341, N 1874–1901 (s indexem)](https://vademecum.nacr.cz/vademecum/permalink?xid=26db411b-4bc5-467e-b248-3b48c7ba5f05) | matrika | 1874–1901 |  |  | 1 (N 1) |
-| [Náchod, inv. č. 1342, N 1900–1940, 1942–1949 (index pro roky 1901–1904)](https://vademecum.nacr.cz/vademecum/permalink?xid=f410698d-1da7-4eef-bd85-c72d9d5442fb) | matrika | 1900–1940 |  |  | 1 (N 1) |
-| [Náchod, inv. č. 1346, O 1874–1901 (s indexem)](https://vademecum.nacr.cz/vademecum/permalink?xid=60877a01-5f64-4055-94ee-a872b7df10bb) | matrika | 1874–1901 |  |  | 1 (O 1) |
-| [Náchod, inv. č. 1352, Z 1900–1902, 1905–1949 (index 1905–1912)](https://vademecum.nacr.cz/vademecum/permalink?xid=07f0ee74-aa22-4e76-b5e4-046e37da47fd) | matrika | 1900–1902, 1905–1949 |  |  | 2 (Z 2) |
-| [Soupis poddaných podle víry z roku 1651 – Hradecko-Bydžovsko (edice NA)](https://www.nacr.cz/wp-content/uploads/2019/02/Hradecko-Bydzovsko_cele_H_zamceno.pdf) | soupis poddaných | 1651 |  |  | 1 (S 1) |
