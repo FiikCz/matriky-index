@@ -292,6 +292,8 @@ def kostely():
         # u Kolína a u Sušice) kostel nedostane.
         if not all(b) or any(web.vzdalenost(x, b[0]) > STEJNA_FARA_KM for x in b):
             continue
+        if "civilní" in popisy[farnost][0]:
+            continue  # matriční úřad v kostele nesídlil; jeho budovu zapisuje jen člověk
         if farnost in stare:
             navrhy[farnost] = stare[farnost]
         else:

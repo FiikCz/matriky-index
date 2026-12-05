@@ -2,7 +2,7 @@ fara	obec	napsano	misto	nazev	okres	lat	lon	stav	zdroj
 ahmp/brevnov-sv-mark	praha-brevnov	Praha – Břevnov	490032	Břevnov	území Hlavního města Prahy	50.08572	14.36957	navrh	odhad, 1 km od fary
 ahmp/brevnov-sv-mark	praha-liboc	Praha – Liboc (Hvězda)	400408	Liboc	území Hlavního města Prahy	50.09144	14.32178	navrh	odhad, 3 km od fary
 ahmp/brevnov-sv-mark	praha-stare-mesto	Praha – Staré Město	400017	Staré Město	území Hlavního města Prahy	50.08455	14.41778	navrh	odhad, 4 km od fary
-ahmp/bubenec	praha-holesovice	Praha – Holešovice (Vinice 113)	490067	Holešovice	území Hlavního města Prahy	50.10064	14.4355	navrh	odhad, 3 km od fary
+ahmp/bubenec	praha-holesovice	Praha – Holešovice (Vinice 113)	490067	Holešovice	území Hlavního města Prahy	50.10064	14.4355	navrh	odhad, 2 km od fary
 ahmp/chvaly-sv-ludm	chvaly	Chvaly		Chvaly – sv. Ludmila	území Hlavního města Prahy	50.11141	14.59523	navrh	farní obec, 0 km od fary
 ahmp/chvaly-sv-ludm	horni-pocernice	Horní Počernice	43770	Horní Počernice	území Hlavního města Prahy	50.11511	14.62151	navrh	odhad, 2 km od fary
 ahmp/dejvice	praha-lysolaje	Praha – Lysolaje	400521	Lysolaje	území Hlavního města Prahy	50.12485	14.38092	navrh	odhad, 3 km od fary
@@ -438,7 +438,7 @@ mza/bitov	vysocany	Vysočany	187852	Vysočany	Znojmo	48.94105	15.68969	navrh	odh
 mza/boskovice	boskovice	Boskovice		Boskovice	Blansko	49.4884	16.6585	navrh	farní obec, 0 km od fary
 mza/breclav	breclav	Břeclav		Břeclav	Břeclav	48.7595	16.8807	navrh	farní obec, 0 km od fary
 mza/breclav	stara-breclav	Stará Břeclav	wikidata:Q124306381	Stará Břeclav		48.7698	16.889	wikidata	Wikidata Q124306381 „Stará Břeclav“, 1 km od fary
-mza/brno-husovice	brno-husovice	Brno – Husovice		Brno-Husovice	Brno-město	49.2119	16.631	navrh	farní obec, 0 km od fary
+mza/brno-husovice	brno-husovice	Brno – Husovice		Brno-Husovice	Brno-město	49.21193	16.63066	navrh	farní obec, 0 km od fary
 mza/brno-lisen-sv-jilj	slatina	Slatina	411892	Slatina	Brno-město	49.17599	16.68715	navrh	odhad, 3 km od fary
 mza/brno-obrany	brno-husovice	Brno – Husovice	411701	Husovice	Brno-město	49.21249	16.6313	navrh	odhad, 2 km od fary
 mza/brno-obrany	brno-obrany	Brno – Obřany		Brno-Obřany	Brno-město	49.2305	16.6499	navrh	farní obec, 0 km od fary
@@ -991,7 +991,7 @@ ndk/berni-rula-28	polanka	Polánka	125059	Polánka	Plzeň-jih	49.43569	13.55554	
 ndk/berni-rula-28	prebudov	Přebudov	65307	Přebudov	Plzeň-jih	49.49524	13.69591	navrh	odhad
 ndk/berni-rula-28	resanice	Řesanice	64327	Řesanice	Plzeň-jih	49.44035	13.71151	navrh	odhad
 ndk/berni-rula-28	zivotice	Životice	197360	Životice	Plzeň-jih	49.46648	13.68519	navrh	odhad
-portafontium/albrechtice	albrechtice	Albrechtice		Albrechtice	Klatovy	49.1991	13.5667	navrh	farní obec, 0 km od fary
+portafontium/albrechtice	albrechtice	Albrechtice		Albrechtice	Klatovy	49.19904	13.56667	navrh	farní obec, 0 km od fary
 portafontium/albrechtice	kadesice	Kadešice	142328	Kadešice	Klatovy	49.21048	13.59823	navrh	odhad, 3 km od fary
 portafontium/albrechtice	podmokly	Podmokly	124044	Podmokly	Klatovy	49.23008	13.57816	navrh	odhad, 4 km od fary
 portafontium/albrechtice	rozsedly	Rozsedly	142336	Rozsedly	Klatovy	49.20514	13.61022	navrh	odhad, 3 km od fary
@@ -1330,7 +1330,7 @@ portafontium/kozlany	strachovice	Strachovice	wikidata:Q12056491	Strachovice		50.
 portafontium/kozojedy	bohy	Bohy	71901	Bohy	Plzeň-sever	49.9379	13.57567	navrh	odhad, 2 km od fary
 portafontium/kozojedy	brodeslavy	Brodeslavy	71927	Brodeslavy	Plzeň-sever	49.95367	13.55699	navrh	odhad, 3 km od fary
 portafontium/kralovice	kralovice	Kralovice		Kralovice	Plzeň-sever	49.97937	13.48315	navrh	farní obec, 0 km od fary
-portafontium/kralovice-civilni-matrika	kralovice	Kralovice		Kralovice – civilní matrika	Plzeň-sever	49.97937	13.48312	navrh	farní obec, 0 km od fary
+portafontium/kralovice-civilni-matrika	kralovice	Kralovice	406538	Kralovice	Plzeň-sever	49.98192	13.48747	navrh	farní obec, 0 km od fary
 portafontium/kvasnovice	brezany	Břežany	14893	Břežany	Klatovy	49.34876	13.61735	navrh	odhad, 7 km od fary
 portafontium/kvasnovice	cernice	Černice (Z Černic)	25348	Černice	Klatovy	49.41807	13.6779	navrh	odhad, 3 km od fary
 portafontium/kvasnovice	chlum	Chlum	37303	Chlum	Klatovy	49.18313	13.44772	navrh	odhad, 29 km od fary
@@ -2159,6 +2159,7 @@ soapraha/zbecno	belc	Bělč						chybi	nenalezeno
 soapraha/zbecno	branov	Bránov	9458	Branov	Rakovník	50.01287	13.84291	navrh	odhad, 6 km od fary
 soapraha/zbecno	bratronice	Bratronice	wikidata:Q56414893	Bratronice		50.06783	14.01423	wikidata	Wikidata Q56414893 „Bratronice“, 7 km od fary
 soapraha/zbecno	bukova	Buková						chybi	nenalezeno
+soapraha/zbecno	dauzna	Dauzna						chybi	nenalezeno
 soapraha/zbecno	hladkovice	Hlaďkovice						chybi	nenalezeno
 soapraha/zbecno	kalubice	Kalubice	62316	Kalubice	Rakovník	50.04931	13.82456	navrh	odhad, 7 km od fary
 soapraha/zbecno	mala-bukova	Malá Buková	178241	Malá Buková	Rakovník	50.03396	13.80377	navrh	odhad, 8 km od fary
@@ -2167,6 +2168,7 @@ soapraha/zbecno	nezabudice	Nezabudice	104370	Nezabudice	Rakovník	50.01317	13.82
 soapraha/zbecno	nova-hut	Nová Huť						chybi	nenalezeno
 soapraha/zbecno	otrocineves	Otročiněves	116718	Otročiněves	Beroun	49.98049	13.97876	navrh	odhad, 8 km od fary
 soapraha/zbecno	pazderna-pod-krivoklatem	Pazderna pod Křivoklátem						chybi	nenalezeno
+soapraha/zbecno	pustovety	Pustověty	136964	Pustověty	Rakovník	50.0556	13.81401	navrh	odhad, 8 km od fary
 soapraha/zbecno	racice	Račice	137316	Račice	Rakovník	50.02473	13.92293	navrh	odhad, 2 km od fary
 soapraha/zbecno	roztoky	Roztoky	142557	Roztoky	Rakovník	50.02671	13.86787	navrh	odhad, 4 km od fary
 soapraha/zbecno	rysina	Ryšina						chybi	nenalezeno; Wikidata nic do 25 km od fary
@@ -2191,7 +2193,7 @@ soatrebon/bavorov	tourov	Tourov	1198	Tourov	Strakonice	49.12224	14.0343	navrh	od
 soatrebon/bavorov	utesov	Útěšov	72320	Útěšov	Strakonice	49.13796	14.05947	navrh	odhad, 2 km od fary
 soatrebon/bechyne	cernysovice	Černýšovice	158844	Černýšovice	Tábor	49.32513	14.52044	navrh	odhad, 5 km od fary
 soatrebon/bechyne	czenkow	Czenkow						chybi	nenalezeno; Wikidata nic do 25 km od fary
-soatrebon/bernartice	bernartice	Bernartice		Bernartice	Písek	49.36935	14.38106	navrh	farní obec, 0 km od fary
+soatrebon/bernartice	bernartice	Bernartice		Bernartice	Písek	49.36934	14.38105	navrh	farní obec, 0 km od fary
 soatrebon/bernartice	bojenice	Bojenice	2682	Bojenice	Písek	49.36121	14.35871	navrh	odhad, 2 km od fary
 soatrebon/bernartice	kolisov	Kolišov	191418	Kolišov	Písek	49.37829	14.41229	navrh	odhad, 2 km od fary
 soatrebon/bernartice	zbesice	Zběšice	2691	Zběšice	Písek	49.35956	14.41573	navrh	odhad, 3 km od fary
@@ -2729,7 +2731,7 @@ vca/dolni-ujezd	dolni-ujezd	Dolní Újezd		Dolní Újezd	Svitavy	49.82543	16.253
 vca/dolni-ujezd	horni-ujezd	Horní Újezd	44504	Horní Újezd	Svitavy	49.80348	16.23294	navrh	odhad, 3 km od fary
 vca/dolni-ujezd	osik	Osík	113107	Osík	Svitavy	49.84355	16.28467	navrh	odhad, 3 km od fary
 vca/dolni-ujezd	vidlata-sec	Vidlatá Seč	181692	Vidlatá Seč	Svitavy	49.83604	16.20521	navrh	odhad, 4 km od fary
-vca/dvur-kralove-nad-labem-civilni-matrika	dvur-kralove-nad-labem	Dvůr Králové nad Labem		Dvůr Králové nad Labem – civilní matrika	Trutnov	50.4339	15.8136	navrh	farní obec, 0 km od fary
+vca/dvur-kralove-nad-labem-civilni-matrika	dvur-kralove-nad-labem	Dvůr Králové nad Labem	411248	Dvůr Králové nad Labem	Trutnov	50.43172	15.81402	navrh	farní obec, 0 km od fary
 vca/e125d6f9	kamen	Kámen	62383	Kámen	Havlíčkův Brod	49.7126	15.51993	navrh	odhad
 vca/eeced368	voderady	Voděrady	184225	Voděrady	Rychnov nad Kněžnou	50.20869	16.15314	navrh	odhad
 vca/f174cb6e	voderady	Voděrady	184225	Voděrady	Rychnov nad Kněžnou	50.20869	16.15314	navrh	odhad
@@ -2843,7 +2845,7 @@ vca/nachod	drevic	Dřevíč						chybi	nenalezeno
 vca/nachod	horni-radechova	Horní Radechová	43877	Horní Radechová	Náchod	50.46735	16.14477	navrh	odhad, 6 km od fary
 vca/nachod	hronov	Hronov	48372	Hronov	Náchod	50.47968	16.1823	navrh	odhad, 7 km od fary
 vca/nachod	velky-drevic	Velký Dřevíč	48402	Velký Dřevíč	Náchod	50.49829	16.18439	navrh	odhad, 9 km od fary
-vca/nachod-civilni-matrika	nachod	Náchod		Náchod – civilní matrika	Náchod	50.4166	16.1629	navrh	farní obec, 0 km od fary
+vca/nachod-civilni-matrika	nachod	Náchod	410373	Náchod	Náchod	50.4167	16.16289	navrh	farní obec, 0 km od fary
 vca/nechanice	radikovice	Radíkovice	137766	Radíkovice	Hradec Králové	50.20933	15.69355	navrh	odhad, 5 km od fary
 vca/nechanice	radostov	Radostov	409766	Radostov	Hradec Králové	50.20967	15.66363	navrh	odhad, 4 km od fary
 vca/nove-mesto-nad-metuji	bohuslavice	Bohuslavice	6467	Bohuslavice	Náchod	50.31263	16.08858	navrh	odhad, 6 km od fary
