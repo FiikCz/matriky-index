@@ -92,7 +92,8 @@ POSOUDIT = {
     "nizka-jistota": "velký podíl zápisů s nízkou jistotou",
     "slaby-model": "starý zápis čtený slabším modelem nebo s nízkým effortem",
     "baba-muz": "porodní bába s mužským křestním jménem",
-    "odkaz-na-zapis": "osoby nebo ostatni berou údaj z jiného zápisu nebo ztotožňují osoby",
+    "odkaz-na-zapis": "osoby nebo ostatni spojují osoby s jinými zápisy (výklad)",
+    "doplneni-poznamky": "připojuje poznámku ke čtení do ostatni existujícího řádku",
 }
 VELKY_PR = 150
 NIZKA_JISTOTA_PODIL = 0.3
@@ -104,12 +105,11 @@ VYKLAD_SLOVA = re.compile(r"\b(sestr(?:a|y|u|o|ou|ám|ách|ami)|sester|sestř(?:
                           r"neteř\w*|synov[ec]\w*|sestřenic\w*|bratran\w*|totožn\w*|ztotožn\w*|před(?:ek|k\w+)|"
                           r"praděd\w*|prabab\w*|prapra\w*|rodokmen\w*|pravděpodobně|nejspíš|tentýž|tatáž|náš|naše\w*|"
                           r"můj|moje\w*)\b", re.I)
-# Údaj převzatý z jiného zápisu nebo ztotožnění osob („matka podle zápisu 8/1822 dcera …“, „ženich asi Franz Pazitka
-# ze sňatku 7. 2. 1832“, „častý svědek“, „druhé dítě téže matky (1840 Anna)“, „rodina Czmiel“, „= rodina báby“) je
-# výklad. Vzory jsou úzké, protože doslovné zápisy znají „téže matky“ u dvojčat, „hlavu rodiny“ ve sčítání,
-# příjmení Rodina a „podle sn. 294“ u roku ze záhlaví sousední strany.
+# Spojení osob s jinými zápisy je genealogický výklad („ženich asi Franz Pazitka ze sňatku 7. 2. 1832“, „častý svědek“,
+# „druhé dítě téže matky (1840 Anna)“, „rodina Czmiel“, „= rodina báby“). Poznámka ke čtení, která cituje jiný zápis
+# jako pomůcku („příjmení čteno podle sn. 46“, „měsíc podle předchozího zápisu“), do indexu patří (issue #144).
+# Vzory jsou úzké, protože doslovné zápisy znají „téže matky“ u dvojčat, „hlavu rodiny“ ve sčítání a příjmení Rodina.
 ODKAZ_NA_ZAPIS = re.compile(
-    r"\bpodle\s+zápisu\s+(?:z\s+)?\d|\bpodle\s+sn\.?\s*\d+\s*:|"
     r"\bčast(?:ý|á|é)\s+(?:svěd\w*|kmot\w*)|"
     r"\bté[žz]e\s+(?:matky|rodiny)\b[^;|]{0,20}?\b1\d{3}\b|\b1\d{3}\s+u\s+té[žz]e\s+matky|"
     r"(?-i:\brodin(?:a|y|u|ou)\s+[A-ZČŘŠŽ][a-zá-ž]+)|=\s*rodin\w*|\(rodin(?:a|y)\b|"
@@ -446,27 +446,65 @@ def zmenene_knihy(zaklad):
     return knihy
 
 
+def doplnena_poznamka(stary, novy):
+    """Vrátí poznámku, kterou nový řádek precteno.tsv jen připojil na konec `ostatni` (za „; “, nebo do prázdného),
+    jinak None. Ostatní sloupce musí zůstat znak po znaku stejné."""
+    s, n = stary.split("\t"), novy.split("\t")
+    i = HLAVICKY["precteno.tsv"].index("ostatni")
+    if len(s) != len(n) or len(s) <= i or any(a != b for k, (a, b) in enumerate(zip(s, n)) if k != i):
+        return None
+    if s[i] and not n[i].startswith(s[i] + "; "):
+        return None
+    poznamka = n[i][len(s[i]) + 2:] if s[i] else n[i]
+    return poznamka if poznamka.strip() else None
+
+
 def projdi_diff(zaklad, h):
     """Nahlásí odebrané nebo přepsané řádky v NEPREPISOVAT (změna se v diffu ukáže jako - a +) a vrátí čísla
-    přidaných řádků těchto souborů {cesta: set}."""
+    přidaných řádků těchto souborů {cesta: set}. Úsek diffu, který v precteno.tsv jen připojuje poznámky ke čtení do
+    `ostatni` existujících řádků, není chyba, ale bod k posouzení (správce ověří, že jde o poznámku ke čtení)."""
     diff = subprocess.run(["git", "diff", "--unified=0", f"{zaklad}...HEAD", "--", "knihy"], cwd=ROOT,
                           capture_output=True, text=True, encoding="utf-8", check=True).stdout
     pridane = collections.defaultdict(set)
     soubor = None
+    odebrane, nove = [], []
+
+    def uzavri_usek():
+        doplnene = []
+        if odebrane and len(odebrane) == len(nove) and Path(soubor).name == "precteno.tsv":
+            doplnene = [doplnena_poznamka(a, b) for a, b in zip(odebrane, nove)]
+        if doplnene and all(doplnene):
+            for a, poznamka in zip(odebrane, doplnene):
+                sn, datum = (a.split("\t") + [""])[:2]
+                h.posud("doplneni-poznamky", soubor, f"řádek {sn} {datum}: připojeno „{poznamka}“ – poznámka ke čtení?")
+        else:
+            for a in odebrane:
+                h.chyba(soubor, f"odebraný nebo změněný řádek: {a[:80]}… – cizí řádky se nemění, oprava patří do "
+                                f"opravy.tsv nebo jako nový řádek; poznámku ke čtení jde jen připojit na konec "
+                                f"`ostatni` za „; “")
+        odebrane.clear()
+        nove.clear()
+
     for radek in diff.splitlines():
         if radek.startswith("--- "):
             continue
         if radek.startswith("+++ "):
+            if soubor:
+                uzavri_usek()
             soubor = radek[6:] if radek.startswith("+++ b/") else None
             continue
         if not soubor or Path(soubor).name not in NEPREPISOVAT:
             continue
         if m := HUNK.match(radek):
+            uzavri_usek()
             zacatek, pocet = int(m[1]), int(m[2]) if m[2] is not None else 1
             pridane[soubor].update(range(zacatek, zacatek + pocet))
         elif radek.startswith("-"):
-            h.chyba(soubor, f"odebraný nebo změněný řádek: {radek[1:80]}… – cizí řádky se nemění, oprava patří do "
-                            f"opravy.tsv nebo jako nový řádek")
+            odebrane.append(radek[1:])
+        elif radek.startswith("+"):
+            nove.append(radek[1:])
+    if soubor:
+        uzavri_usek()
     return pridane
 
 
@@ -562,8 +600,8 @@ def posouzeni_pr(zaklad, zmeny, pridane, h):
         if m := VYKLAD_SLOVA.search(f"{osoby} {ostatni}"):
             h.posud("vyklad-v-osobach", kde, f"„{m[0]}“ – je to v zápisu, nebo výklad?")
         if m := ODKAZ_NA_ZAPIS.search(f"{osoby} {ostatni}"):
-            h.posud("odkaz-na-zapis", kde, f"„{m[0]}“ – údaj z jiného zápisu nebo ztotožnění osob? Do indexu patří jen "
-                                           f"to, co stojí v tomto zápisu")
+            h.posud("odkaz-na-zapis", kde, f"„{m[0]}“ – spojení s jiným zápisem? Poznámka ke čtení (podle čeho byl údaj "
+                                           f"přečten) do indexu patří, příbuzenství a ztotožnění osob ne")
         for m in BABA.finditer(KNEZ_BABA.sub("bába:", f"{osoby}; {ostatni}")):
             if BABA_JEN_PRIJMENI.fullmatch(m[1]):
                 continue

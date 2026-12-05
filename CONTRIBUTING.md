@@ -36,15 +36,31 @@ pull requestu, který knihu dočte, napište `Closes #<číslo issue>`; GitHub i
   ideálně i `roky`, `farnost`, `obsah`, a pokud knihu má [Mapa matrik](https://github.com/ondrnovy/mapa-matrik), i `mapa`
   (odkaz na mapu knihy, např. `https://ondrnovy.github.io/mapa-matrik/v1/svazky/soa-plzen/kozlany-22.json`).
 
-Nepatří sem: skeny a celé exporty z PERO (dají se kdykoli stáhnout znovu), jiný výklad než doložená chyba písaře (kdo
-osoba ve skutečnosti je, čí je sourozenec – to patří do vašeho rodokmenu, ve sloupci `odkaz` se na něj dá odkázat), a to
-ani do sloupců `osoby` a `ostatni`, a nic o žijících lidech.
+## Informace z jiných zápisů
+
+Řádek v `precteno.tsv` říká jen to, co stojí v tomto jednom zápisu. Co se k němu dozvíte z jiných zápisů, patří do
+jedné ze tří skupin:
+
+1. **Poznámka ke čtení** – jak byl údaj tohoto zápisu přečten a podle čeho; jako pomůcku smí citovat jiný zápis nebo
+   stranu téže knihy. Patří do `ostatni`. Příklady: „příjmení čteno podle sn. 46, kde je zřetelně Hrbek“, „měsíc podle
+   předchozího zápisu“, „rok podle záhlaví strany“, „věk čten 107 – ověřit“.
+2. **Chyba písaře** – údaj zápisu odporuje jinému zápisu (věk při úmrtí 50, ale křest dokládá 54). Patří do
+   `vyklad.tsv` (nástroj `tools/vyklad.py`), ne do `ostatni`.
+3. **Genealogický výklad** – kdo osoba ve skutečnosti je a s kým je spřízněná nebo co se dělo kolem („bratr
+   předchozího“, „tentýž Jan jako ženich 1765“, „rodina Kleinů“, „příbuzný faráře?“, „epidemie cholery 1849“). Do
+   indexu nepatří ani do `osoby` a `ostatni`; patří do vašeho rodokmenu, na který jde odkázat sloupcem `odkaz`.
+
+Překlad nebo vysvětlení slova ze zápisu („Brechruhr – cholera“, „vietor = bednář“) je čtení, ne výklad, a smí zůstat.
+
+Dál sem nepatří skeny a celé exporty z PERO (dají se kdykoli stáhnout znovu) a nic o žijících lidech.
 
 ## Pravidla
 
 - **Jen přidávat.** Řádky se nemažou ani nepřepisují – cizí ani vlastní, které už jsou v `main`. Nesouhlasíte se čtením
   nebo jste ho zpřesnili? Přidejte nový řádek k témuž zápisu nebo opravu do `opravy.tsv`; čtení zůstanou vedle sebe a
-  rozhodne sken.
+  rozhodne sken. Jediná výjimka: k vlastnímu řádku jde dodatečně připojit poznámku ke čtení na konec `ostatni`
+  (za „; “, do prázdného `ostatni` samotnou), ostatní sloupce zůstanou znak po znaku stejné; kontrola to dá správci
+  k posouzení.
 - **Vlastní čtení zápisu, který už v indexu je, pošlete taky**, když jste ho přečetli ze snímku sami (třeba proto, že
   jde o vašeho přímého předka): i shodné čtení od jiného čtenáře je cenné, potvrzuje zápis. Index z něj pozná shodu
   nebo rozpor (viz [README](README.md#index-matrik)). Jen kvůli ověření ale snímky znovu nestahujte.
@@ -64,7 +80,8 @@ ani do sloupců `osoby` a `ostatni`, a nic o žijících lidech.
      snímku (snímek je pořadí v prohlížeči portálu, viz `snimky.tsv` knihy). Opravte a pošlete změny
      do téže větve, kontrola proběhne znovu.
    - `k-posouzeni` – bez chyb, jen pár míst nechává kontrola na správci: rok mimo roky knihy, snímek za koncem knihy,
-     slovo příbuzenství nebo ztotožnění v `osoby` či `ostatni`, nové jméno v `cetl`, hodně nízké jistoty, víc než 150
+     slovo příbuzenství nebo ztotožnění či spojení s jiným zápisem v `osoby` či `ostatni`, poznámka ke čtení připojená
+     k existujícímu řádku, nové jméno v `cetl`, hodně nízké jistoty, víc než 150
      řádků, strojové čtení, oprava nebo výklad, změna `kniha.yaml` existující knihy, nový archiv, soubor mimo `knihy/`.
      Opravovat nic nemusíte, správce pull request projde a sloučí. Tato pravidla jsou zatím přísná a podle zkušeností
      se budou povolovat.
