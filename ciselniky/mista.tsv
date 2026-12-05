@@ -445,7 +445,7 @@ mza/brno-obrany	brno-obrany	Brno – Obřany		Brno-Obřany	Brno-město	49.23053	
 mza/brno-sv-toma	brno	Brno	obec:582786	Brno	Brno-město	49.20354	16.6043	navrh	farní obec, 0 km od fary
 mza/brno-turany	chrlice	Chrlice	54135	Chrlice	Brno-město	49.1312	16.65252	navrh	odhad, 2 km od fary
 mza/brno-turany	turany	Tuřany	12173	Tuřany	Brno-město	49.14724	16.663	navrh	odhad, 0 km od fary
-mza/brno-zabrdovice	brno-husovice	Brno – Husovice	411701	Husovice	Brno-město	49.21249	16.6313	navrh	odhad, 2 km od fary
+mza/brno-zabrdovice	brno-husovice	Brno – Husovice	411701	Husovice	Brno-město	49.21249	16.6313	navrh	odhad, 1 km od fary
 mza/brod-nad-dyji	brod-nad-dyji	Brod nad Dyjí		Brod nad Dyjí	Břeclav	48.87579	16.53785	navrh	farní obec, 0 km od fary
 mza/brod-nad-dyji	novosedly	Novosedly	106976	Novosedly	Břeclav	48.83704	16.49273	navrh	odhad, 5 km od fary
 mza/buchlovice	buchlovice	Buchlovice		Buchlovice	Uherské Hradiště	49.08487	17.33518	navrh	farní obec, 0 km od fary
@@ -921,7 +921,7 @@ mza/nove-mesto-na-morave	petrovice	Petrovice	120189	Petrovice	Žďár nad Sázav
 mza/nove-mesto-na-morave	pohledec	Pohledec	106429	Pohledec	Žďár nad Sázavou	49.57904	16.10025	navrh	odhad, 3 km od fary
 mza/nove-mesto-na-morave	radnovice	Radňovice	138185	Radňovice	Žďár nad Sázavou	49.56401	16.03486	navrh	odhad, 3 km od fary
 mza/nove-mesto-na-morave	slavkovice	Slavkovice	150312	Slavkovice	Žďár nad Sázavou	49.55224	16.02979	navrh	odhad, 3 km od fary
-mza/nove-mesto-na-morave-evangelicka-fara	nove-mesto-na-morave	Nové Město na Moravě		Nové Město na Moravě – evangelická fara	Žďár nad Sázavou	49.56295	16.07589	navrh	farní obec, 0 km od fary
+mza/nove-mesto-na-morave-evangelicka-fara	nove-mesto-na-morave	Nové Město na Moravě		Nové Město na Moravě – evangelická fara	Žďár nad Sázavou	49.56364	16.07558	navrh	farní obec, 0 km od fary
 mza/nove-mesto-na-morave-evangelicka-fara	pohledec	Pohledec	106429	Pohledec	Žďár nad Sázavou	49.57904	16.10025	navrh	odhad, 2 km od fary
 mza/nove-veseli	nove-veseli	Nové Veselí		Nové Veselí	Žďár nad Sázavou	49.52	15.90807	navrh	farní obec, 0 km od fary
 mza/nove-veseli	slavkovice	Slavkovice	150312	Slavkovice	Žďár nad Sázavou	49.55224	16.02979	navrh	odhad, 9 km od fary
@@ -1324,22 +1324,22 @@ portafontium/kotoun	zivotice-smolivec	Životice / Smolivec	197360	Životice	Plze
 portafontium/kotoun	ziwotic	Ziwotic (Životice)						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/kotoun	ziwoticz	Ziwoticz (Životice)						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/kotoun	zyrowitz	Zyrowitz (Životice)						chybi	nenalezeno; Wikidata nic do 25 km od fary
-portafontium/kozlany	chric	Chříč	54551	Chříč	Plzeň-sever	49.97181	13.64589	navrh	odhad, 8 km od fary
-portafontium/kozlany	kozlany	Kožlany		Kožlany	Plzeň-sever	49.99361	13.54639	navrh	farní obec, 0 km od fary
+portafontium/kozlany	chric	Chříč	54551	Chříč	Plzeň-sever	49.97181	13.64589	navrh	odhad, 7 km od fary
+portafontium/kozlany	kozlany	Kožlany		Kožlany	Plzeň-sever	49.99371	13.54709	navrh	farní obec, 0 km od fary
 portafontium/kozlany	strachovice	Strachovice	wikidata:Q12056491	Strachovice		50.0217	13.5142	wikidata	Wikidata Q12056491 „Strachovice“, 4 km od fary
 portafontium/kozojedy	bohy	Bohy	71901	Bohy	Plzeň-sever	49.9379	13.57567	navrh	odhad, 2 km od fary
 portafontium/kozojedy	brodeslavy	Brodeslavy	71927	Brodeslavy	Plzeň-sever	49.95367	13.55699	navrh	odhad, 3 km od fary
 portafontium/kralovice	kralovice	Kralovice		Kralovice	Plzeň-sever	49.97937	13.48315	navrh	farní obec, 0 km od fary
 portafontium/kralovice-civilni-matrika	kralovice	Kralovice	406538	Kralovice	Plzeň-sever	49.98192	13.48747	navrh	farní obec, 0 km od fary
 portafontium/kvasnovice	brezany	Břežany	14893	Břežany	Klatovy	49.34876	13.61735	navrh	odhad, 7 km od fary
-portafontium/kvasnovice	cernice	Černice (Z Černic)	25348	Černice	Klatovy	49.41807	13.6779	navrh	odhad, 3 km od fary
+portafontium/kvasnovice	cernice	Černice (Z Černic)	25348	Černice	Klatovy	49.41807	13.6779	navrh	odhad, 2 km od fary
 portafontium/kvasnovice	chlum	Chlum	37303	Chlum	Klatovy	49.18313	13.44772	navrh	odhad, 29 km od fary
 portafontium/kvasnovice	czernitz	Czernitz (Ex)						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/kvasnovice	defurovy-lazany	Defurovy Lažany	25356	Defurovy Lažany	Klatovy	49.40804	13.6743	navrh	odhad, 2 km od fary
 portafontium/kvasnovice	ex-maniowicz	Ex Maniowicz						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/kvasnovice	hrasice	Hrašice						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/kvasnovice	kottaun-n	Kottaun N.						chybi	nenalezeno; Wikidata nic do 25 km od fary
-portafontium/kvasnovice	kvasnovice	Kvasňovice (Z Kwasniowic)		Kvasňovice	Klatovy	49.41302	13.64197	navrh	farní obec, 0 km od fary
+portafontium/kvasnovice	kvasnovice	Kvasňovice (Z Kwasniowic)		Kvasňovice	Klatovy	49.41278	13.64432	navrh	farní obec, 0 km od fary
 portafontium/kvasnovice	kwaschniowitz	Kwaschniowitz (ex pago)						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/kvasnovice	laschan	Laschan	wikidata:Q1128487	Lažánky		49.39149	13.83676	wikidata	Wikidata Q1128487 „Lažánky“, 14 km od fary
 portafontium/kvasnovice	lazan	Lažan	wikidata:Q1128487	Lažánky		49.39149	13.83676	wikidata	Wikidata Q1128487 „Lažánky“, 14 km od fary
@@ -1478,11 +1478,11 @@ portafontium/mirosov	visky	Vísky	406619	Vísky	Rokycany	49.6512	13.68264	navrh	
 portafontium/mysliv	boudy-rybnicne	Boudy rybničné						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/mysliv	dvory-panske	Dvory panské (nový dvůr)						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/mysliv	kovcin	Kovčín	71544	Kovčín	Klatovy	49.41583	13.60661	navrh	odhad, 2 km od fary
-portafontium/mysliv	kramolin	nemanželské (Kramolín?)	73091	Kramolín	Plzeň-jih	49.44607	13.57696	navrh	odhad, 4 km od fary
+portafontium/mysliv	kramolin	nemanželské (Kramolín?)	73091	Kramolín	Plzeň-jih	49.44607	13.57696	navrh	odhad, 3 km od fary
 portafontium/mysliv	louzna	Loužná	100650	Loužná	Klatovy	49.39675	13.56768	navrh	odhad, 2 km od fary
 portafontium/mysliv	luzna	nemanželské (Lužná)						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/mysliv	milcice	Milčice	71552	Milčice	Klatovy	49.40821	13.60576	navrh	odhad, 2 km od fary
-portafontium/mysliv	mysliv	Myslív		Myslív	Klatovy	49.41421	13.57243	navrh	farní obec, 0 km od fary
+portafontium/mysliv	mysliv	Myslív		Myslív	Klatovy	49.41485	13.5728	navrh	farní obec, 0 km od fary
 portafontium/mysliv	nehodiv	Nehodiv	100676	Nehodiv	Klatovy	49.41075	13.55636	navrh	odhad, 1 km od fary
 portafontium/mysliv	ovciny	Ovčíny						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/mysliv	pohori	Pohoří	87611	Pohoří	Klatovy	49.41828	13.53001	navrh	odhad, 3 km od fary
@@ -1517,7 +1517,7 @@ portafontium/strasin	zuklin	Zuklín	156272	Zuklín	Klatovy	49.15848	13.65238	nav
 portafontium/susice	susice	Sušice		Sušice	Klatovy	49.22961	13.51949	navrh	farní obec, 0 km od fary
 portafontium/tynec	neznasovy	Neznašovy	186261	Neznašovy	Klatovy	49.3272	13.30136	navrh	odhad, 3 km od fary
 portafontium/tynec	radinovy	Radinovy	186279	Radinovy	Klatovy	49.32617	13.30846	navrh	odhad, 4 km od fary
-portafontium/tynec	tynec	Týnec		Týnec	Klatovy	49.34722	13.26391	navrh	farní obec, 0 km od fary
+portafontium/tynec	tynec	Týnec		Týnec	Klatovy	49.34544	13.26155	navrh	farní obec, 0 km od fary
 portafontium/velhartice	celetice	Čeletice	39071	Čeletice	Klatovy	49.22856	13.35993	navrh	odhad, 5 km od fary
 portafontium/velhartice	javoricko	Javoříčko	406040	Javoříčko	Klatovy	49.22124	13.37183	navrh	odhad, 5 km od fary
 portafontium/velhartice	kotesov	Kotěšov						chybi	nenalezeno; Wikidata nic do 25 km od fary
@@ -1529,7 +1529,7 @@ portafontium/velky-bor	jetenowice	Jetenowice						chybi	nenalezeno; Wikidata nic
 portafontium/velky-bor	jettenowitz	Jettenowitz						chybi	nenalezeno; Wikidata nic do 25 km od fary
 portafontium/velky-bor	pacejov	Pačejov	117307	Pačejov	Klatovy	49.3729	13.63273	navrh	odhad, 5 km od fary
 portafontium/velky-bor	trebomyslice	Třebomyslice	170224	Třebomyslice	Klatovy	49.34975	13.67035	navrh	odhad, 3 km od fary
-portafontium/velky-bor	velky-bor	Velký Bor		Velký Bor	Klatovy	49.36492	13.70141	navrh	farní obec, 0 km od fary
+portafontium/velky-bor	velky-bor	Velký Bor		Velký Bor	Klatovy	49.36308	13.70397	navrh	farní obec, 0 km od fary
 portafontium/vrcen	bezdekov	Bezděkov (Lištkova)	3531	Bezděkov	Plzeň-jih	49.41507	13.74065	navrh	odhad, 13 km od fary
 portafontium/vrcen	bezdekov-lipkova	Bezděkov Lipkova	3531	Bezděkov	Plzeň-jih	49.41507	13.74065	navrh	odhad, 13 km od fary
 portafontium/vrcen	bezdekov-nejiste	Bezděkov nejisté	3531	Bezděkov	Plzeň-jih	49.41507	13.74065	navrh	odhad, 13 km od fary
@@ -2244,7 +2244,7 @@ soatrebon/brloh	ruglwitz	Ruglwitz (?)						chybi	nenalezeno
 soatrebon/brloh	stupna	Stupná	75795	Stupná	Český Krumlov	48.92217	14.29582	navrh	odhad, 5 km od fary
 soatrebon/brloh	trebanice	Třebanice	169340	Třebanice	Prachatice	49.01533	14.12656	navrh	odhad, 12 km od fary
 soatrebon/ceske-budejovice	budweis	Budweis	wikidata:Q16506	České Budějovice		48.97472	14.47472	wikidata	Wikidata Q16506 „České Budějovice“, 0 km od fary
-soatrebon/ceske-budejovice	ceske-budejovice	České Budějovice		České Budějovice	České Budějovice	48.97736	14.47426	navrh	farní obec, 0 km od fary
+soatrebon/ceske-budejovice	ceske-budejovice	České Budějovice		České Budějovice	České Budějovice	48.98141	14.47329	navrh	farní obec, 0 km od fary
 soatrebon/ceske-budejovice	dlouha-ulice	Dlouhá ulice	104027	Dlouhá	Český Krumlov	48.80773	14.48093	navrh	odhad, 19 km od fary
 soatrebon/ceske-budejovice	prager-vorstadt	Prager Vorstadt						chybi	nenalezeno; Wikidata nic do 25 km od fary
 soatrebon/ceske-budejovice	roznov	Rožnov	wikidata:Q8311179	Rožnov		48.9488	14.4653	wikidata	Wikidata Q8311179 „Rožnov“, 3 km od fary
@@ -2781,7 +2781,7 @@ vca/jevicko	jevicko	Jevíčko		Jevíčko	Svitavy	49.63326	16.70981	navrh	farní 
 vca/jevicko	jevicko-predmesti	Jevíčko-Předměstí	411124	Jevíčko	Svitavy	49.6322	16.71125	navrh	odhad, 0 km od fary
 vca/jevicko	viska-u-jevicka	Víska u Jevíčka	182524	Víska u Jevíčka	Svitavy	49.65254	16.70773	navrh	odhad, 2 km od fary
 vca/klaster-nad-dedinou-evangelicka-fara	jilovice	Jílovice	60160	Jílovice	Hradec Králové	50.25062	16.01268	navrh	odhad, 2 km od fary
-vca/klaster-nad-dedinou-evangelicka-fara	klaster	Klášter		Klášter nad Dědinou – evangelická fara	Hradec Králové	50.23804	16.03836	navrh	farní obec, 0 km od fary
+vca/klaster-nad-dedinou-evangelicka-fara	klaster	Klášter		Klášter nad Dědinou – evangelická fara	Hradec Králové	50.23868	16.0387	navrh	farní obec, 0 km od fary
 vca/klaster-nad-dedinou-evangelicka-fara	krivice	Křivice	76368	Křivice	Rychnov nad Kněžnou	50.17942	16.11138	navrh	odhad, 8 km od fary
 vca/kostelec-nad-orlici	doudleby	Doudleby						chybi	nenalezeno
 vca/kostelec-nad-orlici	kostelec-nad-orlici	Kostelec nad Orlicí		Kostelec nad Orlicí	Rychnov nad Kněžnou	50.12176	16.21388	navrh	farní obec, 0 km od fary
