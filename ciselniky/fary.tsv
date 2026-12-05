@@ -1,6 +1,7 @@
 farnost	okres	lat	lon	wikidata	stav	zdroj
 Albrechtice	Klatovy	49.1991	13.5667	Q12030959	navrh	Wikidata „Kostel svatého Petra a Pavla“, 55 m od bodu obce Albrechtice
 Albrechtice nad Vltavou	Písek	49.2564	14.3094	Q12030961	navrh	Wikidata „Kostel svatého Petra a Pavla“, 593 m od bodu obce Albrechtice nad Vltavou
+Albrechtičky	Nový Jičín	49.70156	18.09608		overeno	kostel sv. Mikuláše (podle Wikipedie z let 1890–1892 na místě kaple z roku 1411, ve Wikidatech bez souřadnic); souřadnice z mapy (Petr)
 Arnoštovice	Benešov	49.61415	14.60385	Q36865554	navrh	Wikidata „kostel svatého Šimona a Judy“, 13 m od bodu obce Arnoštovice
 Bakov nad Jizerou	Mladá Boleslav	50.48208	14.93597	Q24074497	navrh	Wikidata „Kostel svatého Bartoloměje v Bakově nad Jizerou“, 391 m od bodu obce Bakov nad Jizerou
 Batelov – židovská obec	Jihlava	49.31436	15.39656	Q5307962	navrh	Wikidata „Synagoga v Batelově“, 139 m od bodu obce Batelov
@@ -9,6 +10,7 @@ Bechyně	Tábor	49.29521	14.46778	Q31988486	navrh	Wikidata „Kostel svatého Ma
 Benešov	Benešov	49.78236	14.68911	Q114909676	navrh	Wikidata „kostel svaté Anny v Benešově“, 174 m od bodu obce Benešov
 Bernartice	Písek	49.36935	14.38106	Q37005182	navrh	Wikidata „kostel svatého Martina“, 52 m od bodu obce Bernartice
 Beroun	Beroun	49.96387	14.07156	Q37005393	navrh	Wikidata „kostel svatého Jakuba Většího v Berouně“, 334 m od bodu obce Beroun
+Blovice	Plzeň-jih	49.58528	13.53778	Q12030769	overeno	Wikidata „Kostel svatého Jana Evangelisty“; souřadnice z mapy (Petr)
 Bohdaneč	Kutná Hora	49.77843	15.2229	Q37009531	navrh	Wikidata „kostel Zvěstování Panny Marie“, 38 m od bodu obce Bohdaneč
 Bohuslavice	Náchod	50.3129	16.0863	Q12030920	navrh	Wikidata „kostel svatého Mikuláše v Bohuslavicích“, 165 m od bodu obce Bohuslavice
 Borohrádek	Rychnov nad Kněžnou	50.09666	16.09498	Q37012099	overeno	Wikidata „kostel Archanděla Michaela“ (u fary); souřadnice ověřené na mapě
@@ -103,7 +105,7 @@ Hořepník	Pelhřimov	49.5128	15.1064	Q12030438	navrh	Wikidata „Kostel Nejsvě
 Hořice	Jičín	50.36691	15.63209	Q27623862	navrh	Wikidata „kostel Narození Panny Marie v Hořicích“, 94 m od bodu obce Hořice
 Hořiněves	Hradec Králové	50.3111	15.76522	Q33295283	navrh	Wikidata „kostel svatého Prokopa v Hořiněvsi“, 229 m od bodu obce Hořiněves
 Hořovice	Beroun	49.83655	13.90289	Q37278454	navrh	Wikidata „kostel Nejsvětější Trojice v Hořovicích“, 67 m od bodu obce Hořovice
-Hořátev – evangelická fara	Nymburk	50.14994	15.04042	Q37278504	navrh	Wikidata „toleranční modlitebna“, 53 m od bodu obce Hořátev
+Hořátev – evangelická fara	Nymburk	50.14994	15.04042	Q37278504	overeno	Wikidata „toleranční modlitebna“ (z roku 1792); souřadnice ověřené na mapě
 Hradešice	Klatovy	49.32551	13.59814	Q37291043	navrh	Wikidata „Kostel Proměnění Páně“, 295 m od bodu obce Hradešice
 Hronov	Náchod	50.4831	16.1823	Q11775277	navrh	Wikidata „Kostel Všech svatých“, 380 m od bodu obce Hronov
 Hroubovice – židovská obec	Chrudim	49.88206	15.99068	Q55753837	navrh	Wikidata „synagoga v Hroubovicích“, 52 m od bodu obce Hroubovice
@@ -132,6 +134,7 @@ Karlín – sv. Cyril a Metoděj	území Hlavního města Prahy	50.09145	14.4480
 Karlín – židovská obec	území Hlavního města Prahy	50.09168	14.44478	Q9350012	overeno	Wikidata „Karlínská synagoga“ (židovské matriky Karlína; synagoga z roku 1861, starší modlitebna neznámá); souřadnice ověřené na mapě
 Kasejovice	Plzeň-jih	49.465	13.74	Q37341433	navrh	Wikidata „Kostel svatého Jakuba“, 259 m od bodu obce Kasejovice
 Kladno	Kladno	50.1475	14.1025	Q12030335	navrh	Wikidata „Kostel Nanebevzetí Panny Marie v Kladně“, 31 m od bodu obce Kladno
+Klatovy	Klatovy	49.39577	13.29558	Q12030393	overeno	Wikidata „Kostel Narození Panny Marie“ (děkanský); souřadnice z mapy (Petr)
 Klučenice	Příbram	49.55344	14.21224	Q37421823	navrh	Wikidata „Kostel svatého Jana Křtitele a svatého Antonína Poustevníka“, 38 m od bodu obce Klučenice
 Klášter nad Dědinou – evangelická fara	Hradec Králové	50.23804	16.03836	Q11993574	navrh	Wikidata „Farní sbor Českobratrské církve evangelické v Klášteře nad Dědinou“, 302 m od bodu obce Klášter nad Dědinou
 Kněževes	Rakovník	50.14638	13.6354	Q37422702	navrh	Wikidata „kostel svatého Jakuba Většího v Kněževsi“, 123 m od bodu obce Kněževes
@@ -140,6 +143,7 @@ Kostelec nad Orlicí	Rychnov nad Kněžnou	50.12176	16.21388	Q37427470	navrh	Wik
 Kostelec nad Vltavou	Písek	49.49945	14.21266	Q37427502	navrh	Wikidata „kostel Nanebevzetí Panny Marie“, 81 m od bodu obce Kostelec nad Vltavou
 Kostelec u Kyjova	Hodonín	49.02491	17.15035	Q27925938	navrh	Wikidata „kostel svatého Václava“, 298 m od bodu obce Kostelec
 Kotouň	Plzeň-jih	49.45273	13.6774	Q37428198	navrh	Wikidata „kostel Narození Panny Marie“, 222 m od bodu obce Kotouň
+Kounice	Nymburk	50.10792	14.85559	Q37428461	overeno	Wikidata „Kostel svatého Jakuba Většího v Kounicích“ (Kounice u Českého Brodu); souřadnice z mapy (Petr)
 Kovanec – evangelická fara	Mladá Boleslav	50.41396	14.78187	Q37428806	navrh	Wikidata „evangelický kostel v Kovanci“, 559 m od bodu obce Kovanec
 Kovanice	Nymburk	50.17038	15.07517	Q37428824	navrh	Wikidata „kostel svatého Václava“, 328 m od bodu obce Kovanice
 Kovářov	Písek	49.51834	14.27717	Q37428900	navrh	Wikidata „kostel Všech svatých“, 106 m od bodu obce Kovářov
@@ -148,6 +152,7 @@ Kozojedy	Plzeň-sever	49.9294	13.5461	Q12030929	navrh	Wikidata „Kostel svatéh
 Košetice	Pelhřimov	49.55675	15.11329	Q27493783	navrh	Wikidata „kostel svatého Jana Křtitele“, 279 m od bodu obce Košetice
 Košíře	území Hlavního města Prahy	50.06884	14.36616	Q19970476	navrh	Wikidata „Kostel svatého Jana Nepomuckého“, 347 m od bodu obce Košíře
 Kožlany	Plzeň-sever	49.99361	13.54639	Q2841151	navrh	Wikidata „Kostel svatého Vavřince“, 382 m od bodu obce Kožlany
+Kralovice	Plzeň-sever	49.97937	13.48315	Q2957154	overeno	Wikidata „kostel svatého Petra a Pavla v Kralovicích“; souřadnice z mapy (Petr)
 Kralovice – civilní matrika	Plzeň-sever	49.97937	13.48312	Q2957154	navrh	Wikidata „kostel svatého Petra a Pavla v Kralovicích“, 421 m od bodu obce Kralovice
 Krucemburk	Havlíčkův Brod	49.68943	15.85243	Q27477566	navrh	Wikidata „kostel svatého Mikuláše“, 116 m od bodu obce Krucemburk
 Královské Vinohrady – sv. Ludmila	území Hlavního města Prahy	50.07547	14.43718	Q632057	overeno	Wikidata „Bazilika svaté Ludmily“; souřadnice z mapy (Petr)
@@ -271,6 +276,7 @@ Pertoltice	Kutná Hora	49.75502	15.18137	Q38047460	navrh	Wikidata „Kostel svat
 Petrovice	Rakovník	50.06006	13.64011	Q38047742	navrh	Wikidata „Kostel Navštívení Panny Marie“, 803 m od bodu obce Petrovice
 Petrovice / Hlavňovice	Klatovy	49.23849	13.39348	Q37274172	overeno	Wikidata „Kostel svatého Jana Nepomuckého“ v Hlavňovicích (kniha Petrovice 40, dříve Hlavňovice 12, Zámyšl 1784–1800); souřadnice ověřené na mapě
 Petrovice u Sušice	Klatovy	49.21807	13.44158	Q38047806	overeno	Wikidata „Kostel svatých Petra a Pavla“; souřadnice z mapy (Petr)
+Plzeň – židovská obec	Plzeň-město	49.74662	13.37299	Q1548449	overeno	Wikidata „Velká synagoga“ (z roku 1893, kniha N 1901–1915; Stará synagoga 49.74431, 13.37434); souřadnice z mapy (Petr)
 Poděbrady	Nymburk	50.1417	15.1234	Q12030518	overeno	Wikidata „kostel Povýšení svatého Kříže v Poděbradech“ (farní, u děkanství); souřadnice ověřené na mapě
 Police nad Metují	Náchod	50.5385	16.2345	Q12030352	navrh	Wikidata „Kostel Nanebevzetí Panny Marie“, 195 m od bodu obce Police nad Metují
 Polička	Svitavy	49.71363	16.26355	Q1153880	navrh	Wikidata „Kostel svatého Jakuba“, 1066 m od bodu obce Polička
@@ -313,6 +319,7 @@ Rožmitál na Šumavě	Český Krumlov	48.69999	14.38938	Q38092778	navrh	Wikidat
 Rožnov pod Radhoštěm	Vsetín	49.45747	18.1406	Q12030561	navrh	Wikidata „kostel Všech svatých“, 211 m od bodu obce Rožnov pod Radhoštěm
 Ruda nad Moravou	Šumperk	49.9827	16.8796	Q12031040	navrh	Wikidata „Kostel svatého Vavřince“, 228 m od bodu obce Ruda nad Moravou
 Rychaltice	Frýdek-Místek	49.63976	18.21872	Q38093318	navrh	Wikidata „Kostel svatého Mikuláše“, 510 m od bodu obce Rychaltice
+Rychnov nad Kněžnou – židovská obec	Rychnov nad Kněžnou	50.16268	16.27621	Q9350058	overeno	Wikidata „synagoga v Rychnově nad Kněžnou“; souřadnice ověřené na mapě
 Rychnov nad Malší	Český Krumlov	48.66784	14.48247	Q38093520	navrh	Wikidata „Kostel svatého Ondřeje“, 102 m od bodu obce Rychnov nad Malší
 Sebranice	Svitavy	49.7729	16.2484	Q17375865	navrh	Wikidata „Kostel svatého Mikuláše“, 176 m od bodu obce Sebranice
 Sedlec-BN	Příbram	49.57325	14.5325	Q38094576	navrh	Wikidata „kostel svatého Jeronýma v Sedlci“, 158 m od bodu obce Sedlec
@@ -350,6 +357,7 @@ Střezimíř	Benešov	49.53135	14.61169	Q38135790	navrh	Wikidata „Kostel svat�
 Střešovice – sv. Norbert	území Hlavního města Prahy	50.09159	14.37797	Q12030950	navrh	Wikidata „Kostel svatého Norberta ve Střešovicích“, 37 m od bodu obce Střešovice
 Stříbrnice	Uherské Hradiště	49.05889	17.31083	Q68590015	navrh	Wikidata „Kostel svatého Prokopa“, 351 m od bodu obce Stříbrnice
 Sudoměřice u Bechyně	Tábor	49.28938	14.53983	Q38140832	navrh	Wikidata „Kostel Všech svatých v Sudoměřicích u Bechyně“, 108 m od bodu obce Sudoměřice u Bechyně
+Sušice	Klatovy	49.22961	13.51949	Q12031085	overeno	Wikidata „Kostel svatého Václava“ (děkanský); souřadnice z mapy (Petr)
 Svaté Pole	Příbram	49.75103	14.16914	Q38141172	navrh	Wikidata „Kostel svaté Alžběty Durynské“, 33 m od bodu obce Svaté Pole
 Svatý Jan pod Skalou	Beroun	49.969	14.13419	Q47109736	navrh	Wikidata „kostel Narození svatého Jana Křtitele“, 74 m od bodu obce Svatý Jan pod Skalou
 Svojšice	Kolín	50.0026	15.04401	Q38141970	overeno	Wikidata „kostel svatého Václava ve Svojšicích“ (Svojšice u Kolína); souřadnice ověřené na mapě
@@ -373,6 +381,7 @@ Uhlířské Janovice – židovská obec	Kutná Hora	49.88003	15.06433	Q19941880
 Uhříněves – Všech svatých	území Hlavního města Prahy	50.0301	14.6049	Q17317303	navrh	Wikidata „kostel Všech svatých v Uhříněvsi“, 1132 m od bodu obce Uhříněves
 Uničov	Olomouc	49.771	17.11989	Q28722401	navrh	Wikidata „kostel Nanebevzetí Panny Marie v Uničově“, 112 m od bodu obce Uničov
 Vacov	Prachatice	49.13702	13.72891	Q38186170	navrh	Wikidata „Kostel svatého Mikuláše ve Vacově“, 23 m od bodu obce Vacov
+Valašská Senice	Vsetín	49.22528	18.11695		overeno	bod obce Valašská Senice z RÚIAN (kostel nenalezen; knihy ve fondu VK III jako Francova Lhota, kostel sv. Štěpána Uherského 2 km jižně); bod v obci podle Petra
 Valašské Klobouky	Zlín	49.14143	18.00601	Q38186252	navrh	Wikidata „Kostel Nalezení svatého Kříže“, 145 m od bodu obce Valašské Klobouky
 Valašské Meziříčí	Vsetín	49.47255	17.97078	Q21704550	navrh	Wikidata „Kostel Nanebevzetí Panny Marie“, 86 m od bodu obce Valašské Meziříčí
 Valašské Meziříčí – civilní matrika	Vsetín	49.47493	17.97215	Q19631245	overeno	Wikidata „Radnice ve Valašském Meziříčí“ (radnice Krásna; sídlo okresního úřadu nedoloženo); souřadnice z mapy (Petr)
@@ -413,6 +422,7 @@ Zdoňov	Náchod	50.63293	16.13787	Q24755280	navrh	Wikidata „Kostel Nejsvětěj
 Zdíkovec	Prachatice	49.09631	13.68939	Q29583406	navrh	Wikidata „kostel svatého Petra a Pavla“, 115 m od bodu obce Zdíkovec
 Zhoř	Pelhřimov	49.49531	14.94171	Q27493472	navrh	Wikidata „kostel Nanebevzetí Panny Marie“, 11 m od bodu obce Zhoř
 Zlatá Koruna	Český Krumlov	48.8554	14.37069	Q47105029	navrh	Wikidata „kostel Nanebevzetí Panny Marie“, 110 m od bodu obce Zlatá Koruna
+Zálší	Tábor	49.21745	14.60111	Q38229297	overeno	Wikidata „Kostel Navštívení Panny Marie s kaplí svatého Václava“; souřadnice z mapy (Petr)
 nemocnice Milosrdných bratří	území Hlavního města Prahy	50.09234	14.42157	Q23770558	overeno	Wikidata „Nemocnice Na Františku“ (kostel sv. Šimona a Judy je vedle); souřadnice z mapy (Petr)
 panství Kostelec nad Černými lesy	Praha-východ	49.99572	14.86252	Q2241921	overeno	Wikidata „zámek Kostelec nad Černými lesy“ (sídlo panství, knihy familiantů); souřadnice z mapy (Petr)
 panství Kounice	Nymburk	50.10879	14.85591	Q15631228	overeno	Wikidata „Zámek Kounice“ (sídlo panství, knihy familiantů); souřadnice z mapy (Petr)
@@ -439,8 +449,8 @@ sv. Apolinář	území Hlavního města Prahy	50.07085	14.42384	Q1779315	overeno
 České Meziříčí	Rychnov nad Kněžnou	50.28653	16.04378	Q20057667	navrh	Wikidata „Kostel svaté Kateřiny“, 46 m od bodu obce České Meziříčí
 Čestlice	Praha-východ	50.00318	14.58357	Q12031002	navrh	Wikidata „Kostel svatého Prokopa“, 75 m od bodu obce Čestlice
 Čestín	Kutná Hora	49.80767	15.10355	Q36862714	navrh	Wikidata „kostel svatých Petra a Pavla“, 61 m od bodu obce Čestín
-Čistá	Rakovník	50.02839	13.57057	Q36863177	navrh	Wikidata „kostel svatého Václava“, 48 m od bodu obce Čistá
-Čistá u Litomyšle	Svitavy	49.82571	16.32868	Q28015450	navrh	Wikidata „kostel svatého Mikuláše“, 168 m od bodu obce Čistá
+Čistá	Rakovník	50.02838	13.5706	Q36863177	overeno	Wikidata „kostel svatého Václava“ (Čistá u Rakovníka); souřadnice z mapy (Petr)
+Čistá u Litomyšle	Svitavy	49.82571	16.32868	Q28015450	overeno	Wikidata „kostel svatého Mikuláše“; souřadnice ověřené na mapě
 Čkyně	Prachatice	49.1158	13.82342	Q12030648	navrh	Wikidata „Kostel svaté Máří Magdaleny“, 419 m od bodu obce Čkyně
 Číbuz	Hradec Králové	50.2831	15.8826	Q15230280	navrh	Wikidata „Kostel svatého Václava“, 158 m od bodu obce Číbuz
 Čížkov	Plzeň-jih	49.54053	13.68379	Q36864542	navrh	Wikidata „kostel svatého Jana Křtitele“, 34 m od bodu obce Čížkov
