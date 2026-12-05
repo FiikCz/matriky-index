@@ -1,6 +1,6 @@
 # Přehled indexu
 
-Stav k 4. 12. 2026 (generuje `python tools/prehled.py`).
+Stav k 5. 12. 2026 (generuje `python tools/prehled.py`).
 
 - **2327 knih** (matrika 2199, sčítání lidu 59, pozemková kniha 29, policejní přihlášky 13, indikační skica stabilního katastru 8, soupis poddaných 5, berní rula 3, noviny 3, kniha smluv 3, kmenové listiny (Musterlisten) 1, urbář 1, rejstřík 1, kronika 1, náhrobky 1)
 - **12 859 stran** převedených strojově (PERO OCR), **2 477 251 řádků** strojového textu – nekontrolovaný, slouží k hledání
@@ -2128,6 +2128,17 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Josefský katastr Svatobořice 1787–1789 (MZA D 6, sign. 1899, sada B1872)](https://www.familysearch.org/search/film/105754610) | matrika |  |  |  | 6 (K 6) |
 | [Josefský katastr Vacenovice 1787–1789 (MZA D 6, sada B1877, panství Milotice)](https://www.familysearch.org/search/film/105754625) | matrika |  |  |  | 1 (K 1) |
 
+## ndk (6)
+
+| kniha | druh | roky | OCR stran | OCR řádků | očima |
+|---|---|---|--:|--:|---|
+| [Berní rula 12, Kraj Hradecký, díl I (edice V. Pešák, Praha 1951)](https://ndk.cz/uuid/uuid:a01e9e00-451f-11e2-9b88-005056827e51) | berní rula | 1654 |  |  | 5 (S 5) |
+| [Berní rula 27, Kraj Prácheňský, díl I (edice A. Haas, Praha 1954)](https://ndk.cz/uuid/uuid:b8718900-451e-11e2-b246-005056827e52) | berní rula | 1654 |  |  | 58 (S 58) |
+| [Berní rula 28, Kraj Prácheňský, díl II (edice A. Haas, Praha 1954)](https://ndk.cz/uuid/uuid:0b4b7220-4520-11e2-b246-005056827e52) | berní rula | 1654 |  |  | 79 (S 79) |
+| [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 16 (1804)](https://ndk.cz/view/uuid:b1942b3d-435d-11dd-b505-00145e5790ea) | noviny | 1804 | 24 | 1840 |  |
+| [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 17 (1805)](https://ndk.cz/view/uuid:b1942b3e-435d-11dd-b505-00145e5790ea) | noviny | 1805 | 52 | 3940 |  |
+| [Včela moravská: časopis včelařů moravských, ročník 1911](https://ndk.cz/uuid/uuid:07f526a5-c85d-4af9-bef0-48764dbec38d) | noviny | 1911 |  |  | 1 (J 1) |
+
 ## zaopava (226)
 
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
@@ -2364,17 +2375,6 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | kniha | druh | roky | OCR stran | OCR řádků | očima |
 |---|---|---|--:|--:|---|
 | [Židovský hřbitov Batelov – fotodokumentace náhrobků „Batelov Steinová 2012“ (Židovská obec Brno)](https://cemeteries.zob.cz/batelov) | náhrobky | 1748?–1935 |  |  | 442 (Z 442) |
-
-## ndk (6)
-
-| kniha | druh | roky | OCR stran | OCR řádků | očima |
-|---|---|---|--:|--:|---|
-| [Berní rula 12, Kraj Hradecký, díl I (edice V. Pešák, Praha 1951)](https://ndk.cz/uuid/uuid:a01e9e00-451f-11e2-9b88-005056827e51) | berní rula | 1654 |  |  | 5 (S 5) |
-| [Berní rula 27, Kraj Prácheňský, díl I (edice A. Haas, Praha 1954)](https://ndk.cz/uuid/uuid:b8718900-451e-11e2-b246-005056827e52) | berní rula | 1654 |  |  | 58 (S 58) |
-| [Berní rula 28, Kraj Prácheňský, díl II (edice A. Haas, Praha 1954)](https://ndk.cz/uuid/uuid:0b4b7220-4520-11e2-b246-005056827e52) | berní rula | 1654 |  |  | 79 (S 79) |
-| [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 16 (1804)](https://ndk.cz/view/uuid:b1942b3d-435d-11dd-b505-00145e5790ea) | noviny | 1804 | 24 | 1840 |  |
-| [Kraméryusowy Cýs. k. Pražské Posstowské Nowiny, ročník 17 (1805)](https://ndk.cz/view/uuid:b1942b3e-435d-11dd-b505-00145e5790ea) | noviny | 1805 | 52 | 3940 |  |
-| [Včela moravská: časopis včelařů moravských, ročník 1911](https://ndk.cz/uuid/uuid:07f526a5-c85d-4af9-bef0-48764dbec38d) | noviny | 1911 |  |  | 1 (J 1) |
 
 ## nacr (11)
 
